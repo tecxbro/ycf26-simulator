@@ -70,6 +70,7 @@ export function normalizePrivateRoster(raw: PrivateRosterInput, sourceSampleComp
     const founders = foundersFor(entry, sample);
     return {
       id,
+      ...(typeof entry.layoutOrder === 'number' ? { layoutOrder: entry.layoutOrder } : {}),
       name: text(entry.name),
       summary: text(entry.summary),
       summaryState: text(entry.summaryState),

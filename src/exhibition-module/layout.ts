@@ -24,6 +24,7 @@ export type RosterFounder = Readonly<Record<string, unknown>>;
 
 export type ExhibitionRecord = {
   id: string;
+  layoutOrder?: number;
   name?: string | null;
   summary?: string | null;
   summaryState?: string | null;
@@ -404,6 +405,24 @@ function tableRect(anchor: BoothAnchor): Rect {
   return { x: anchor.x, z: anchor.z, w: anchor.boothWidth ?? 6, d: anchor.boothDepth ?? 1.7 };
 }
 
+function orderRecords(records: readonly ExhibitionRecord[]): ExhibitionRecord[] {
+  const ordered = [...records].sort((a, b) => a.id.localeCompare(b.id));
+  const explicit = ordered.filter(record => record.layoutOrder !== undefined);
+  const ranks = new Set<number>();
+  for (const record of explicit) {
+    const rank = record.layoutOrder;
+    if (!Number.isInteger(rank) || rank! < 0 || rank! >= records.length || ranks.has(rank!)) {
+      throw new RangeError('Explicit booth order values must be unique roster indexes');
+    }
+    ranks.add(rank!);
+  }
+  const result = ordered.filter(record => record.layoutOrder === undefined);
+  for (const record of explicit.sort((a, b) => a.layoutOrder! - b.layoutOrder!)) {
+    result.splice(record.layoutOrder!, 0, record);
+  }
+  return result;
+}
+
 function standRect(anchor: BoothAnchor): Rect {
   return {
     x: anchor.x,
@@ -487,6 +506,7 @@ export function createExhibitionLayouts(
     if (recordById.has(record.id)) throw new Error(`Duplicate company id: ${record.id}`);
     recordById.set(record.id, record);
   }
+  const orderedRecords = orderRecords(records);
 
   const assigned = new Map<string, VenueId>();
   const counts = new Map(configs.map(config => [config.id, 0]));
@@ -520,7 +540,7 @@ export function createExhibitionLayouts(
     const anchorVenue = configs.find(config => config.anchors?.some(anchor => anchor.companyId === record.id));
     if (anchorVenue) assign(record.id, anchorVenue.id);
   }
-  for (const record of [...records].sort((a, b) => a.id.localeCompare(b.id))) {
+  for (const record of orderedRecords) {
     if (assigned.has(record.id)) continue;
     const target = [...configs].sort((a, b) => {
       const spareA = (targetAllocation[a.id] ?? 0) - counts.get(a.id)!;
@@ -530,14 +550,13 @@ export function createExhibitionLayouts(
     assign(record.id, target.id);
   }
 
-  const tableById = new Map([...records].sort((a, b) => a.id.localeCompare(b.id)).map((record, index) => [record.id, String(index + 1).padStart(3, '0')]));
+  const tableById = new Map(orderedRecords.map((record, index) => [record.id, String(index + 1).padStart(3, '0')]));
   const layouts = new Map<VenueId, ExhibitionLayout>();
 
   for (const config of configs) {
-    const venueRecords = records
+    const venueRecords = orderedRecords
       .filter(record => assigned.get(record.id) === config.id)
-      .map(record => normalize(record, config.id))
-      .sort((a, b) => a.id.localeCompare(b.id));
+      .map(record => normalize(record, config.id));
     const anchorsById = new Map((config.anchors ?? []).map(anchor => [anchor.companyId, anchor]));
     const anchorRecords = venueRecords.filter(record => anchorsById.has(record.id));
     const dynamicRecords = venueRecords.filter(record => !anchorsById.has(record.id));

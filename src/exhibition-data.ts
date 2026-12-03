@@ -1,5 +1,6 @@
 import publicRoster from './public-data/exhibition-roster.json';
 import companyWebsites from './public-data/company-websites.json';
+import artworkData from './public-data/exhibition-artwork.json';
 import { normalizePrivateRoster } from './exhibition-module/roster-adapter';
 import { createExhibitionLayouts, buildCompanyBoothIndex } from './exhibition-module/layout';
 import type { ArtworkEntry } from './exhibition-module/renderer';
@@ -13,9 +14,9 @@ export const exhibitionLayouts = createExhibitionLayouts(records.map(record => (
 })));
 export const companyBooths = buildCompanyBoothIndex(exhibitionLayouts);
 export const exhibitionCompanies = [...companyBooths.values()].map(booth => booth.record).sort((a, b) => a.name.localeCompare(b.name));
-export const exhibitionArtwork: ArtworkEntry[] = [];
-export const sourceFounderCount = 0;
-export const sourceFounderCompanyCount = 0;
+export const exhibitionArtwork: ArtworkEntry[] = artworkData.records as ArtworkEntry[];
+export const sourceFounderCount = records.reduce((count, record) => count + (record.founders?.length ?? 0), 0);
+export const sourceFounderCompanyCount = records.filter(record => (record.founders?.length ?? 0) > 0).length;
 
 export function guideDestination(place: VenueId, companyId: string | null) {
   const booth = companyBooths.get(companyId ?? '');

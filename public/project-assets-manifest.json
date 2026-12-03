@@ -1,0 +1,3546 @@
+{
+  "schemaVersion": 1,
+  "rightsBasis": "owner-authorized-public-game-assets",
+  "assets": [
+    {
+      "path": "public/founder-portraits/acyclic-ram-vinjamuri-3653810.jpg",
+      "bytes": 14276,
+      "sha256": "a587cad902497a4ebce9b22398ec94fc21b23f5cac83336f2cbf04ac16a27a15"
+    },
+    {
+      "path": "public/founder-portraits/maritime-aryaman-shrivastava-2682745.jpg",
+      "bytes": 64897,
+      "sha256": "205fa529a22701a51ada24cf78281beb5d2d25804cc7a36313eda2ab55af7bb9"
+    },
+    {
+      "path": "public/founder-portraits/maritime-maria-gorskikh-3118952.jpg",
+      "bytes": 11801,
+      "sha256": "86ba2d9f701d2ed2194ee90d3ecb262f2ee4e0aa898fec2f73f8d4980160ad45"
+    },
+    {
+      "path": "public/founder-portraits/primordiant-benedict-quartey-2759626.jpg",
+      "bytes": 10014,
+      "sha256": "60343304d5b979c25804f8f0c0c4f124b66fa12530f27231259a3600d9af6099"
+    },
+    {
+      "path": "public/founder-portraits/primordiant-cooper-niu-3083156.jpg",
+      "bytes": 17769,
+      "sha256": "18b829bb54d72aa19ab11a5e0c12a1d2441e3ed1a2e37cdce6f0857bbc6ee1ff"
+    },
+    {
+      "path": "public/founder-portraits/primordiant-owen-tower-3125500.jpg",
+      "bytes": 8754,
+      "sha256": "1bfc789229b6587eba25ee16d611fd87fc78a181461f4d3ebd8fef060d771484"
+    },
+    {
+      "path": "public/founder-portraits/proto-maayan-albert-313088.jpg",
+      "bytes": 11502,
+      "sha256": "8e68d535e6692f15d32a0251d0ac2d97d3a0ece192855b1d8e637915f81f1540"
+    },
+    {
+      "path": "public/founder-portraits/quippy-jonathan-li-3767060.jpg",
+      "bytes": 15889,
+      "sha256": "95eb62e50a5bb8b6c1529cd0f7883686b5d2f63df852ca27574039aad77b2616"
+    },
+    {
+      "path": "public/founder-portraits/quivly-ai-chandrika-maheshwari-1833192.jpg",
+      "bytes": 7427,
+      "sha256": "f8bdcb54b92cd9732e4f9c416543e15be86c2f095bb2f66fb90fbe050bb61520"
+    },
+    {
+      "path": "public/founder-portraits/quivly-ai-tanay-agrawal-78328.jpg",
+      "bytes": 7063,
+      "sha256": "03ea784e66658264821ef709ce38494f76783200876bcf2cfdfd81a2e8a03273"
+    },
+    {
+      "path": "public/founder-portraits/ratlog-charlie-weise-3609163.jpg",
+      "bytes": 7727,
+      "sha256": "bc81a63ae7c03acfc86e45d16f9d8708239716cf4d8aa817ab9f1de57ea84110"
+    },
+    {
+      "path": "public/founder-portraits/ratlog-felix-kelm-3682410.jpg",
+      "bytes": 9358,
+      "sha256": "d65ee7db376d0d1e75e4fb98f48045d243f60fa26ba3a6d8b423510fd5ff6d27"
+    },
+    {
+      "path": "public/founder-portraits/ratlog-matty-driesnack-3173499.jpg",
+      "bytes": 10646,
+      "sha256": "401665852e4d071e3ab7a522992752c05eec80fd818e51a30313c84187d3daf3"
+    },
+    {
+      "path": "public/founder-portraits/ratlog-paul-kunhart-3682444.jpg",
+      "bytes": 11321,
+      "sha256": "9649bc091719a944f5ee91a9cab7b33b9a7756ed0b95b70a4775b9c99dc03eb3"
+    },
+    {
+      "path": "public/founder-portraits/ravenphone-isa-usmanov-322102.jpg",
+      "bytes": 8392,
+      "sha256": "4b3758ed0d4319060b58adc976d0f3e1f6a2cf4c0d4149ed67025715768cfa9c"
+    },
+    {
+      "path": "public/founder-portraits/reconero-riwan-azeroual-3396155.jpg",
+      "bytes": 11761,
+      "sha256": "ed331da5efca2c2fe29456c4fc05bb9b67c5f6d7552e8d55979304e10afeead2"
+    },
+    {
+      "path": "public/founder-portraits/redoubt-insurance-andre-beukers-801143.jpg",
+      "bytes": 12657,
+      "sha256": "c05e33bf47b16786205878b30032dc5846c91d83d1d7535f88ba97c24d9b8348"
+    },
+    {
+      "path": "public/founder-portraits/reific-antanas-zilinskas-1322402.jpg",
+      "bytes": 5980,
+      "sha256": "33d46f5e2a78a2d252bf46575d1ceeff522a407758c0674dda15949e32e12ce2"
+    },
+    {
+      "path": "public/founder-portraits/repovive-amir-mostafavi-665348.jpg",
+      "bytes": 7189,
+      "sha256": "66bfc039270d25063e3f3f368d56c75b58e242c5509bce1f52c97b34a9f05303"
+    },
+    {
+      "path": "public/founder-portraits/repovive-shayan-chashm-jahan-2543116.jpg",
+      "bytes": 14288,
+      "sha256": "10065181e3c1bae9d9847d5235d2887bcd791e54e4dde3d716c0299a3c0bffbf"
+    },
+    {
+      "path": "public/founder-portraits/resin-technologies-anmol-jawandha-501763.jpg",
+      "bytes": 14938,
+      "sha256": "8801f1c2ac2c77d9a597b08ed6c834fd54d95050e41b8dd0d183ae6d5bd8fa61"
+    },
+    {
+      "path": "public/founder-portraits/resin-technologies-koosha-rezaiezadeh-3781045.jpg",
+      "bytes": 15178,
+      "sha256": "3afa80c72e6048b057d19c3895ae1117e85b4c000f6183c065367892ebacf35b"
+    },
+    {
+      "path": "public/founder-portraits/rezora-io-aidan-richards-1544893.jpg",
+      "bytes": 9782,
+      "sha256": "fe551c5ea6a3fdd0e4170e78b5b4cb1c49c216a35e9e8052aebee7a4fb6dd015"
+    },
+    {
+      "path": "public/founder-portraits/rezora-io-yevgeniy-matsay-2550999.jpg",
+      "bytes": 10674,
+      "sha256": "f57bd2a60dd9b9606580ef3f1657562e6c34b09163774c1a44271c11a2a144e6"
+    },
+    {
+      "path": "public/founder-portraits/rhem-labs-jacob-shen-1690205.jpg",
+      "bytes": 15103,
+      "sha256": "8620ad06b1c3b078fe16e78fb58f2e45504fd098221da5ddae69ad93966a620a"
+    },
+    {
+      "path": "public/founder-portraits/rightnow-jaber-jaber-1615104.jpg",
+      "bytes": 8530,
+      "sha256": "a7af71dfc27683951dd73a8e18decf26fffe605a7a176b43201a1241606e31cc"
+    },
+    {
+      "path": "public/founder-portraits/rightnow-osama-jaber-3147259.jpg",
+      "bytes": 7703,
+      "sha256": "e816b2f1096090d4f40d461f31c0c27925f782ede45ca9c6aff688a74ef18363"
+    },
+    {
+      "path": "public/founder-portraits/rivereditor-chandler-supple-956498.jpg",
+      "bytes": 47516,
+      "sha256": "eb8c58fee4de6175d882cb2faa74bcab1fe1b8039ab580f15fe0b92f13ff0b6d"
+    },
+    {
+      "path": "public/founder-portraits/rodeo-robotics-colby-duke-2583456.jpg",
+      "bytes": 11938,
+      "sha256": "e24d0378be65b97a53d382c26df8dcbd7bd3dadf8c7424648574b22773232554"
+    },
+    {
+      "path": "public/founder-portraits/rodeo-robotics-michael-hazard-1723748.jpg",
+      "bytes": 8369,
+      "sha256": "9c4d47a5e9cf91ac4dd26e5a92628910032836d9a6e86810fdcbdca5d0786036"
+    },
+    {
+      "path": "public/founder-portraits/roma-cody-osborne-3699419.jpg",
+      "bytes": 7821,
+      "sha256": "c38c8f75f55d1ae30e39d9bcdd0c34625629e4ae13ceb32ec377a9a19a4f4a5f"
+    },
+    {
+      "path": "public/founder-portraits/roma-jan-senderek-24212.jpg",
+      "bytes": 27260,
+      "sha256": "22fbfbeff51d6fad389b7484278da978dd84726084b5abfa701bb9e550fd6214"
+    },
+    {
+      "path": "public/founder-portraits/roma-tobias-eichenwald-38750.jpg",
+      "bytes": 33900,
+      "sha256": "876116b2f1b1afa4e32e6bd6ca5dd9091249423095f8f0e726c9e19471266249"
+    },
+    {
+      "path": "public/founder-portraits/routerplus-alok-bishoyi-857346.jpg",
+      "bytes": 16168,
+      "sha256": "326216bad97f90e1b10cb9a632f337585d211cdb74ab29c359b726a8d2b72e7a"
+    },
+    {
+      "path": "public/founder-portraits/routerplus-lakshmi-narayana-chappidi-3545698.jpg",
+      "bytes": 12263,
+      "sha256": "2e8102df827aa460910696e3570e9a9035d9af053142560dfb9994cc92ffdf1c"
+    },
+    {
+      "path": "public/founder-portraits/runtime-si-chen-peng-3900443.jpg",
+      "bytes": 7905,
+      "sha256": "cb2cf5a5b05bba7f31c52699328f4ab5d8ab60d114cba0e1f58cdf88796853a3"
+    },
+    {
+      "path": "public/founder-portraits/runtime-si-liam-zhong-3133784.jpg",
+      "bytes": 11463,
+      "sha256": "e0c73680580b2a396f122f4fdf6e5dcc58d3c9ebb73832b6c0a619041d154162"
+    },
+    {
+      "path": "public/founder-portraits/runtime-si-yim-ying-3900687.jpg",
+      "bytes": 18372,
+      "sha256": "262c368e8e0f069a5b2f9d3a1d37a6e4f9f68ded038fefcbc2d5cfd0907dc15b"
+    },
+    {
+      "path": "public/founder-portraits/ryhla-sara-el-baghdadi-3332376.jpg",
+      "bytes": 20833,
+      "sha256": "2bc8d92db53e9bc3ee313da3bf74a5cd2a0d2ae0691ec9c60ca467fcf2762a82"
+    },
+    {
+      "path": "public/founder-portraits/ryhla-yassine-guennoun-2796717.jpg",
+      "bytes": 14881,
+      "sha256": "292e86e1516c564b55f50de3366ea80970badd60a781f680d7582c35b90f89de"
+    },
+    {
+      "path": "public/founder-portraits/rystic-evan-whitehouse-1541344.jpg",
+      "bytes": 17549,
+      "sha256": "443f6f63d16cc51c6f7dc78b9ccdd83e50c7f9ba5b00ae46421ffb07e46a35bb"
+    },
+    {
+      "path": "public/founder-portraits/rystic-zachary-kiihne-1758478.jpg",
+      "bytes": 6738,
+      "sha256": "0a551b70bc8d21503c07fb23dda0b6bbbc0ae43117080c59de61aeaef69196f6"
+    },
+    {
+      "path": "public/founder-portraits/saccade-shreyas-bhardwaj-2316918.jpg",
+      "bytes": 11715,
+      "sha256": "f1b28a859c925057363190dc583e77e75ae25abcb1ab06ee56798f7f5c1a7668"
+    },
+    {
+      "path": "public/founder-portraits/se3-labs-conan-yu-1083359.jpg",
+      "bytes": 15456,
+      "sha256": "ac255e74597d0b0e4a24990f3baf51124edcc502f94b130f5d8612d9268a9f18"
+    },
+    {
+      "path": "public/founder-portraits/se3-labs-mark-chen-3953092.jpg",
+      "bytes": 20807,
+      "sha256": "dec3c021767241b28d113a9c17ffe823b2ff6662e2f470c0e01f77563651c47c"
+    },
+    {
+      "path": "public/founder-portraits/se3-labs-paige-xu-1856868.jpg",
+      "bytes": 5539,
+      "sha256": "d15c9f98ef30da7d183cdafa4b4d23b8269db20d166c299cea0f3b2cfaffa819"
+    },
+    {
+      "path": "public/founder-portraits/sentient-os-aditya-vellanki-1546116.jpg",
+      "bytes": 8896,
+      "sha256": "9e51bb44d3fca4a02ad355865169b68b38dd5d5040beb6388b27e53e0c5e89c5"
+    },
+    {
+      "path": "public/founder-portraits/sentient-os-jesai-tarun-2994059.jpg",
+      "bytes": 22931,
+      "sha256": "d8ddd106cb04fad3a9ed662d4bc88ba45b2acfdac07bd526245d73f1b8719bc8"
+    },
+    {
+      "path": "public/founder-portraits/shepherd-robotics-david-fang-778599.jpg",
+      "bytes": 40840,
+      "sha256": "58017cb7fcec1e2f49890e7147473f91cbd63921d459edea7ea86e018da9e6a6"
+    },
+    {
+      "path": "public/founder-portraits/shepherd-robotics-feifei-duan-987072.jpg",
+      "bytes": 10362,
+      "sha256": "2063400450c138f3ca96a86780aec30023bd3fa1b979af4a754533e6ab0ae109"
+    },
+    {
+      "path": "public/founder-portraits/shepherd-robotics-kai-ru-2562853.jpg",
+      "bytes": 12541,
+      "sha256": "326878a1c804b986d556f9bd4ab31a788257ea7a7a1a4b08a461fff81e1f9108"
+    },
+    {
+      "path": "public/founder-portraits/shire-intelligence-alex-tabaku-3133566.jpg",
+      "bytes": 11274,
+      "sha256": "c7926026b702c71739a8c87887c83b3174cb0305cf577db32ed706bdb4a27920"
+    },
+    {
+      "path": "public/founder-portraits/shire-intelligence-cameron-kuperman-3074299.jpg",
+      "bytes": 13180,
+      "sha256": "88d193ac9997baa8f3760de4b173379b477346f9276a8de582a8a0d6d40c6cb9"
+    },
+    {
+      "path": "public/founder-portraits/shire-intelligence-harshith-guduru-3018981.jpg",
+      "bytes": 10316,
+      "sha256": "ecca20ad852b422c668d0f1c731c949283a9fbe10034fb669062f3b5f14dec70"
+    },
+    {
+      "path": "public/founder-portraits/silica-enrico-milletti-730778.jpg",
+      "bytes": 15904,
+      "sha256": "6c066b307c34f9964e6ee2b1fddaa9bd09ca91724e201c35c738f17c293b6ba6"
+    },
+    {
+      "path": "public/founder-portraits/simantic-ahnaf-shahriar-3729139.jpg",
+      "bytes": 19854,
+      "sha256": "bef2fa16d7c750841b05d411f6dc668368259f36877553dd0fb08f3837fdb73c"
+    },
+    {
+      "path": "public/founder-portraits/simantic-seungmin-hong-3082935.jpg",
+      "bytes": 15767,
+      "sha256": "d5f5458b846e95786133acba55505b0243a29b44d0f768b5711e6705f739a8fe"
+    },
+    {
+      "path": "public/founder-portraits/simulithic-ryan-ning-3193634.jpg",
+      "bytes": 8697,
+      "sha256": "509f647ff8893bb609c55f9377b52e9dda8845e0d6cc40951773d5bbe96e9865"
+    },
+    {
+      "path": "public/founder-portraits/simulithic-satyam-singh-3193667.jpg",
+      "bytes": 18632,
+      "sha256": "bb6d8da78a4edd89f9cfc138924cc27f63a7b735c7a7db865fdabc1d1e3130d5"
+    },
+    {
+      "path": "public/founder-portraits/sinter-systems-justin-kwon-2610661.jpg",
+      "bytes": 17973,
+      "sha256": "46878d4085a6174f0da81cab09c6a205dc91e6c43594c78a2b6be99cccd8c665"
+    },
+    {
+      "path": "public/founder-portraits/sinter-systems-oliver-johnson-3253127.jpg",
+      "bytes": 22453,
+      "sha256": "416e0ceb33ebb69ae24a8692976eb0005b92c623a9aad5b2ecec89a099ae2463"
+    },
+    {
+      "path": "public/founder-portraits/sintropix-borja-marquez-de-la-plata-3665700.jpg",
+      "bytes": 11872,
+      "sha256": "36dad12c50a061fa55e4c0df1911b307052045e99d395ba02530b235fd25922e"
+    },
+    {
+      "path": "public/founder-portraits/sona8-anton-hantel-3105161.jpg",
+      "bytes": 6097,
+      "sha256": "b6a36551e5a9d560167bf6fb2f56154e88f612bb4c349ff847f1b4ebb3544329"
+    },
+    {
+      "path": "public/founder-portraits/sona8-madeleine-malmsten-3678831.jpg",
+      "bytes": 19215,
+      "sha256": "4fde2128586bdd9710c799efc874bcee448e8ea299d64bcbb1aad48a1d875abb"
+    },
+    {
+      "path": "public/founder-portraits/sona8-thilo-tamme-3201024.jpg",
+      "bytes": 14924,
+      "sha256": "86aa6e0e4cdd13e4a302e587c50971e0e921297100b7fc0a7f03063b48b3b4d3"
+    },
+    {
+      "path": "public/founder-portraits/spacesheep-michael-makarov-836233.jpg",
+      "bytes": 4993,
+      "sha256": "b9a4f0962903982ab981cf6816d3dde77d0f0fb77af64bf4eb6ccc39f1013285"
+    },
+    {
+      "path": "public/founder-portraits/spine-ece-cokar-4028056.jpg",
+      "bytes": 15253,
+      "sha256": "3ac52709b3bf8e121874e38d8febcb54c5fa09b63e0e0d84e5675a465bdf08cf"
+    },
+    {
+      "path": "public/founder-portraits/spine-onur-kardesler-4019904.jpg",
+      "bytes": 7827,
+      "sha256": "2cea44c1438e4c929fa938fffde962266705ed7420223fbf584de252a8eec49b"
+    },
+    {
+      "path": "public/founder-portraits/stacktrace-micheal-benedict-12339.jpg",
+      "bytes": 14445,
+      "sha256": "b46e04cfb8ea5a316a0b45742530382557002520a8fb99323ad88b6bdcc9da44"
+    },
+    {
+      "path": "public/founder-portraits/stacktrace-prasanth-ganta-4009296.jpg",
+      "bytes": 15112,
+      "sha256": "465b94385082dc1810a49b3dfae800eafcdff2927828371b96f226998bc83729"
+    },
+    {
+      "path": "public/founder-portraits/stacktrace-vinod-kone-3627108.jpg",
+      "bytes": 7465,
+      "sha256": "0c0bcaa5d0f639867799bdaf50dcd589987369ae6f7c7f84176c757ec4296d0e"
+    },
+    {
+      "path": "public/founder-portraits/stasis-neil-goradia-3608551.jpg",
+      "bytes": 12333,
+      "sha256": "85dd322bf94ef8bf3162b2a2eea90e9c69cfc2e051f069d9315bec00cbaeeedc"
+    },
+    {
+      "path": "public/founder-portraits/stasis-soham-chakraborty-4010235.jpg",
+      "bytes": 17426,
+      "sha256": "b94f100a30abc2fa6e033a35eb5ff9156b45a76cb2ba7bded37a95d0917bb8b2"
+    },
+    {
+      "path": "public/founder-portraits/streamline-systems-charlie-jessett-3651924.jpg",
+      "bytes": 26342,
+      "sha256": "649a1f20c96514eae3bffed130cda2aafaa3bf2eb5172e0fd795dd7767fd1e8e"
+    },
+    {
+      "path": "public/founder-portraits/streamline-systems-gabriel-poraj-2263217.jpg",
+      "bytes": 12650,
+      "sha256": "8d1c46295fc2ce9fa6eeaeeb4e21bbe0208918dbf2f0cac56d438f42482db518"
+    },
+    {
+      "path": "public/founder-portraits/summer-engine-marcus-teller-4266926.jpg",
+      "bytes": 5027,
+      "sha256": "567b8045fb7e913f96f0b0488ddf89a10cbfbf289f8e15c17aac8e8308003db3"
+    },
+    {
+      "path": "public/founder-portraits/summer-engine-mathias-heide-1567414.jpg",
+      "bytes": 8069,
+      "sha256": "e3500b7ad5b3973fcad92c34afd961238e0e2ca8585780383fcfb8e0b247ef04"
+    },
+    {
+      "path": "public/founder-portraits/super-powers-mobility-spm-jonathan-powers-1979736.jpg",
+      "bytes": 11293,
+      "sha256": "777070ab31d07843b28a5ff7760b56b053ecf9e0ca2529e28f84a69a8732b254"
+    },
+    {
+      "path": "public/founder-portraits/superserve-pavitra-bhalla-427644.jpg",
+      "bytes": 7828,
+      "sha256": "51888e1535379648f9eaec8c321de4453bf83bc44ddc527b2c6aa245bd8949f7"
+    },
+    {
+      "path": "public/founder-portraits/sutrix-ritvik-panuganti-3672292.jpg",
+      "bytes": 15915,
+      "sha256": "548e7c7a9b8b6199bc14618c48ff11cb1453c52ce5f87f697db0116c86417bd6"
+    },
+    {
+      "path": "public/founder-portraits/sutrix-supratik-panuganti-3047383.jpg",
+      "bytes": 13387,
+      "sha256": "9e7c0909f1e826c5d4a0674f071ac85c1332c313e4547388f28c7d59ffd97fc9"
+    },
+    {
+      "path": "public/founder-portraits/taanai-adithya-rohith-2396279.jpg",
+      "bytes": 15457,
+      "sha256": "bfdc6c9898a39dad5d7a8396bbd9fcb352114ee30687076c5c36fc6093917ffd"
+    },
+    {
+      "path": "public/founder-portraits/taanai-devansh-gupta-2233316.jpg",
+      "bytes": 12847,
+      "sha256": "b47aeabcdac7e6ff2c13c0e13f80431cb837118630970383a267b9011c0d8a4c"
+    },
+    {
+      "path": "public/founder-portraits/talos-us-amitav-kohli-3578807.jpg",
+      "bytes": 10761,
+      "sha256": "b0fd125cef7a32c0b5b70f2ac3f6abf45bc1729cb785f7529c59e4d2efe642a0"
+    },
+    {
+      "path": "public/founder-portraits/talos-us-himani-musku-3099707.jpg",
+      "bytes": 5970,
+      "sha256": "1f5e08741ff011039123bd112262474ea7ab6153cb089927884b187372b7147f"
+    },
+    {
+      "path": "public/founder-portraits/talos-us-kevin-hwang-3599718.jpg",
+      "bytes": 14401,
+      "sha256": "c186be844a999112cc17ed409d66cd493233e73247f1c16e84c669e288e3cb0e"
+    },
+    {
+      "path": "public/founder-portraits/telamont-charles-goulet-3119151.jpg",
+      "bytes": 6372,
+      "sha256": "9ecd5dd255adb2895afd987fa431010fd42b5613402716fa1d498e3e1fc0a26b"
+    },
+    {
+      "path": "public/founder-portraits/the-agentic-data-co-christian-vestergaard-736135.jpg",
+      "bytes": 9516,
+      "sha256": "3e9bc0fbe71a1e3894cbb3e2b7c835d51125022a220807f981e02c6c3a32d3f1"
+    },
+    {
+      "path": "public/founder-portraits/the-agentic-data-co-matias-voldby-drejer-3402778.jpg",
+      "bytes": 8874,
+      "sha256": "58f7edfe856861970656c3ba69d0bb9b7bf653daf9c39a6041290dc5a38c8fa9"
+    },
+    {
+      "path": "public/founder-portraits/the-company-company-julius-lipp-1382706.jpg",
+      "bytes": 9653,
+      "sha256": "a8d86d60de44cadd45dcc4d6a2fba53562bb7a0d8a001cc78713c65ed452cd1d"
+    },
+    {
+      "path": "public/founder-portraits/the-subvocal-company-aarush-yadav-2632951.jpg",
+      "bytes": 4736,
+      "sha256": "c6d929060b578f3f646b800926f5065893cf2c6029be34413d886ac444cea3c2"
+    },
+    {
+      "path": "public/founder-portraits/the-subvocal-company-arnav-kumar-3723374.jpg",
+      "bytes": 6079,
+      "sha256": "06199ebca87210015fbc10345fce76b71f8e5e24dfca0d3a93b2ad019dbba57b"
+    },
+    {
+      "path": "public/founder-portraits/theo-miles-pines-4013716.jpg",
+      "bytes": 10762,
+      "sha256": "6b784b5d1bff0b3e20b5c5d50aa469842dcb210c6ed960561b3b228dfec8f13e"
+    },
+    {
+      "path": "public/founder-portraits/theseus-robotics-kristof-floch-3185593.jpg",
+      "bytes": 15263,
+      "sha256": "c5cd116bcae401dd71be780c302fccb8863e1c17f03daf556c74f8724c4ab551"
+    },
+    {
+      "path": "public/founder-portraits/tilion-abdul-basit-tonmoy-4005998.jpg",
+      "bytes": 8374,
+      "sha256": "449c3bcd82dcc490f511e1e4d612f0feb16013df415c832394190d8b9a1b98ce"
+    },
+    {
+      "path": "public/founder-portraits/tilion-arman-luthra-2899189.jpg",
+      "bytes": 14197,
+      "sha256": "ce650946243e8cc17e59a1f03b7becd96e8e64199736c463088ea707b26e1b8a"
+    },
+    {
+      "path": "public/founder-portraits/tilion-kazi-fardinul-hoque-813280.jpg",
+      "bytes": 12150,
+      "sha256": "39eee057836f62e0e03aadd7c94ab04a43d16fb3370488adf3aba65e2c19a807"
+    },
+    {
+      "path": "public/founder-portraits/tilion-md-shahrier-islam-arham-4010260.jpg",
+      "bytes": 14730,
+      "sha256": "a5ffa0dc86601f8723cd0a6d92c35bd82be9b9980092327da3dab603dfc71e25"
+    },
+    {
+      "path": "public/founder-portraits/tilo-quinten-wolff-3674027.jpg",
+      "bytes": 20825,
+      "sha256": "0b2c40b6b4e95d179fc15217166024c6acd66af9cd940a3bdc3240d730ea3683"
+    },
+    {
+      "path": "public/founder-portraits/tilo-xaver-emmerling-3674518.jpg",
+      "bytes": 19964,
+      "sha256": "c7479ff1fe910729616cd555103d9fdbf65496394ea4fa30375c101f10f5eb10"
+    },
+    {
+      "path": "public/founder-portraits/tire-swing-lucas-irvine-2402276.jpg",
+      "bytes": 16280,
+      "sha256": "a60fb3ecde9b9071c85562235705014b0ea8f32c7a3d0425040cc979fd5c63fd"
+    },
+    {
+      "path": "public/founder-portraits/tire-swing-paul-witten-990814.jpg",
+      "bytes": 7690,
+      "sha256": "a41760370fe91fd9029c4822588cf677d08e43ed3fd0213fe13fcb7e75db4cf6"
+    },
+    {
+      "path": "public/founder-portraits/topos-ryan-min-june-shin-3594286.jpg",
+      "bytes": 12712,
+      "sha256": "fbf3253d1338911182722d1ebd6393587b71c3c7748231df8ffc7604d7267d43"
+    },
+    {
+      "path": "public/founder-portraits/topos-sohum-sukhatankar-2888051.jpg",
+      "bytes": 10832,
+      "sha256": "d5500154835db0e5c937680b15e9cf00bf46df6db6dec793f727b45556544bf5"
+    },
+    {
+      "path": "public/founder-portraits/trepo-matt-taylor-3183689.jpg",
+      "bytes": 12657,
+      "sha256": "c2a7bd2137b36d4376651fe814286e77aa5ea4079221f7d3ac9b84c2abf7d645"
+    },
+    {
+      "path": "public/founder-portraits/trepo-zach-slaughter-3672695.jpg",
+      "bytes": 13109,
+      "sha256": "0e7fd6cd43bb8b4172ead1cd8cd958ab3fcb7e903abbda2b26d8ecb40e4433cf"
+    },
+    {
+      "path": "public/founder-portraits/truemile-harpreet-dhaliwal-3107234.jpg",
+      "bytes": 6675,
+      "sha256": "50e0a21447da536b3a8eae4eb2d36d21d28958322ce838e3931bcca5ee9a009d"
+    },
+    {
+      "path": "public/founder-portraits/trylatent-kunal-ranjan-4244128.jpg",
+      "bytes": 5000,
+      "sha256": "5567d78a2bce77f7ddad2440ac0cfcde248483d0fffc66927d0905801a8faf40"
+    },
+    {
+      "path": "public/founder-portraits/twentyfour26-hemant-mahendru-2845196.jpg",
+      "bytes": 8414,
+      "sha256": "cd4757664215fb02cd311231d62ab688d45398f7a86c0cb45bafdd1d12bcd7d7"
+    },
+    {
+      "path": "public/founder-portraits/twentyfour26-sam-mathew-2724683.jpg",
+      "bytes": 16919,
+      "sha256": "0f480c92b905cc46665acec3987a23daa020b27077fb61d353b3c4a1402e8938"
+    },
+    {
+      "path": "public/founder-portraits/useforward-daniel-yoon-3655224.jpg",
+      "bytes": 8254,
+      "sha256": "9b5bcb13d0922a2cad1205b56e67e9c00fa883a6efaca801e32bb01b5992e7c2"
+    },
+    {
+      "path": "public/founder-portraits/useforward-darryl-luo-4021700.jpg",
+      "bytes": 6535,
+      "sha256": "b4d44353dc7c9f9e538852cfafce2f187e6142e48dab56e578732fcd239603de"
+    },
+    {
+      "path": "public/founder-portraits/useforward-riley-janjis-4021734.jpg",
+      "bytes": 9435,
+      "sha256": "1ee1709ef6906ec4f3639e857b9259e08936e528e71ebdd65485d6409626fd07"
+    },
+    {
+      "path": "public/founder-portraits/useterse-olivier-simard-morissette-4004194.jpg",
+      "bytes": 13205,
+      "sha256": "68f9151bc9d6c624c5b0dfffe0a96be090dbf738558329d245e9e19288bf55ff"
+    },
+    {
+      "path": "public/founder-portraits/useterse-thomas-elias-karatzas-213528.jpg",
+      "bytes": 7549,
+      "sha256": "71064438af56e36dfef53210e87a9ed350a5cbcd3e3fd2fcbb4ca72edc100c59"
+    },
+    {
+      "path": "public/founder-portraits/uxduck-ben-butterworth-358054.jpg",
+      "bytes": 5240,
+      "sha256": "6f2cc155f3c760f48c0acb3e872bcbc88df77845a0ab28098e8accc935abeef8"
+    },
+    {
+      "path": "public/founder-portraits/veeza-ai-aly-moursy-578651.jpg",
+      "bytes": 10613,
+      "sha256": "1a3b8af68719f092986c64f4032d433562891150fcb639089e6b73b68394fc76"
+    },
+    {
+      "path": "public/founder-portraits/verdun-sonny-tai-233941.jpg",
+      "bytes": 11733,
+      "sha256": "6b77e0259040176c8aea4f386e5534b14744240fe2e47f149e911f0a27ee4282"
+    },
+    {
+      "path": "public/founder-portraits/verdun-tung-thanh-hoang-3663890.jpg",
+      "bytes": 16420,
+      "sha256": "8653c0993e8e45219374cdc7c7db5463f68930e172ec6faf0f3af425c77ac2ce"
+    },
+    {
+      "path": "public/founder-portraits/verno-oliver-wesche-3999430.jpg",
+      "bytes": 18370,
+      "sha256": "418b850fa83bae7bafb645cfbb404adf5fe0afd167ee358fde669ad86f18885e"
+    },
+    {
+      "path": "public/founder-portraits/verno-ujjawal-madan-4012705.jpg",
+      "bytes": 9893,
+      "sha256": "316e093ac8f890d5b546d002b20392eef28eac67933200c2e2c5d99fe2c1be0d"
+    },
+    {
+      "path": "public/founder-portraits/versine-harshith-latchupatula-556446.jpg",
+      "bytes": 14318,
+      "sha256": "8a8e60678fec2183ec5ebb09cfe70467c8b47a4486dd2e7c7d1b68e803477f46"
+    },
+    {
+      "path": "public/founder-portraits/versine-param-thakkar-1178249.jpg",
+      "bytes": 16015,
+      "sha256": "f5607c549894d6ee6ec5d1bc620de65310201537a745bafa8ca2c3847e6a4488"
+    },
+    {
+      "path": "public/founder-portraits/versine-vishnudev-poil-4081872.jpg",
+      "bytes": 10240,
+      "sha256": "3e7d0ba99b6cd827f076ca5a23dbcf2525067085e5083fffc1f7a8059e056ee1"
+    },
+    {
+      "path": "public/founder-portraits/vexo-farqaleet-kiani-4000265.jpg",
+      "bytes": 10585,
+      "sha256": "cf63b467b6e306dab8982882a3f1eab6d5c549530bdabd5de0e4da893af2ce8a"
+    },
+    {
+      "path": "public/founder-portraits/vexo-haris-malik-1123245.jpg",
+      "bytes": 21856,
+      "sha256": "801a04228553b0455b8190d29cbbd9d2c5c4d07d629266da52755fd6caeea284"
+    },
+    {
+      "path": "public/founder-portraits/vexo-vikram-narra-2442542.jpg",
+      "bytes": 11009,
+      "sha256": "f41db596244b5f0a1b1032f3a2a749912f518406fb65ab742cd3ab44db89c382"
+    },
+    {
+      "path": "public/founder-portraits/viraj-aero-joseph-risson-2942294.jpg",
+      "bytes": 8365,
+      "sha256": "518c9dc24d4a90c4d765530ed8338e9c11d75f37f6d23aa57800e61d6552dae8"
+    },
+    {
+      "path": "public/founder-portraits/viraj-aero-mathilde-bouilloux-2942250.jpg",
+      "bytes": 31164,
+      "sha256": "d3619140392798a15af8493005b5c8b39e7c043f7059aa0ca40a43212b510a2b"
+    },
+    {
+      "path": "public/founder-portraits/volaren-akshat-mittal-2699061.jpg",
+      "bytes": 7108,
+      "sha256": "56e183fa70c1486e41dc3a7014e1ddb0ddaaad6637a0855a4afbca126c71741b"
+    },
+    {
+      "path": "public/founder-portraits/volaren-martin-pestana-3534379.jpg",
+      "bytes": 27008,
+      "sha256": "f88838f63ca58916e169a6033a70de157b8ad090b5bdf95e46533e26d7eb02ae"
+    },
+    {
+      "path": "public/founder-portraits/vorelios-daniel-mcneil-3436435.jpg",
+      "bytes": 14768,
+      "sha256": "217a9b4440031ad1b51e35ac920b637aa6e5c34ee77bdf4926b243aba3d4face"
+    },
+    {
+      "path": "public/founder-portraits/vorelios-krish-kapadia-3674969.jpg",
+      "bytes": 15548,
+      "sha256": "96268d7568ca29a282fe241b8a37054f9de40574634b9689342ab1717f8bb160"
+    },
+    {
+      "path": "public/founder-portraits/vorflux-anant-nag-371546.jpg",
+      "bytes": 12459,
+      "sha256": "fb6c455371dca446958ed0cae522c3dee966d7489119185844ff1ad35e62c797"
+    },
+    {
+      "path": "public/founder-portraits/vorflux-haritha-elango-2770758.jpg",
+      "bytes": 7298,
+      "sha256": "31afb71b5e74d5a764d3b812db9783230281e35f4e7223e519b4b6989a61d303"
+    },
+    {
+      "path": "public/founder-portraits/vorflux-prasanna-s-1403.jpg",
+      "bytes": 14905,
+      "sha256": "f393385af03f4aa88eafc3c10f456b7a4cdd54c614803fefa3ef783e34a02371"
+    },
+    {
+      "path": "public/founder-portraits/vouchwealth-arnav-ghatiwala-1694264.jpg",
+      "bytes": 20582,
+      "sha256": "732bf83455bcfcc6a5da13c43bcfebaebf41cb76c1137e39be01d56bb82debfe"
+    },
+    {
+      "path": "public/founder-portraits/voyager-anvisha-pai-128290.jpg",
+      "bytes": 41938,
+      "sha256": "13c760d33b23d2a7b4ee7b785a644e45dd836d9dd0170d0781ea193c3d7caf26"
+    },
+    {
+      "path": "public/founder-portraits/voyager-john-holliman-421690.jpg",
+      "bytes": 12755,
+      "sha256": "d9228e8f0fb87018d1464f83038ea27b6c4896664f95b24b0534be6e47fc6355"
+    },
+    {
+      "path": "public/founder-portraits/voyager-ravi-parikh-40916.jpg",
+      "bytes": 22443,
+      "sha256": "725f62e0eee71ecc51b2b6435d660ceb1a779f5e7c9b0a1a7fc742b2d51acd1a"
+    },
+    {
+      "path": "public/founder-portraits/vyra-caleb-pong-2829833.jpg",
+      "bytes": 7545,
+      "sha256": "4a234080423989fcffffd9dbb3604583b77298731c97dfc325d1b99f3a689443"
+    },
+    {
+      "path": "public/founder-portraits/vyra-sulan-zhang-3090217.jpg",
+      "bytes": 18149,
+      "sha256": "cd2e5dfeb980c4cd52c3fb071cb8e3d3ab91e6f8d4db890dac191c5809e40f82"
+    },
+    {
+      "path": "public/founder-portraits/wingman-law-nicholas-le-4133831.jpg",
+      "bytes": 12799,
+      "sha256": "aeb83462e925fd56e70f6cbb195e52a35fb7597cd5284805268e9d6d81082449"
+    },
+    {
+      "path": "public/founder-portraits/wingman-law-sun-woo-lee-1045396.jpg",
+      "bytes": 17775,
+      "sha256": "611139a1ceb4876861ef1801094fc9b921f8c2f79e3f88be8582fe38e5b0d17d"
+    },
+    {
+      "path": "public/founder-portraits/workers-io-chaitanya-choudhary-3410079.jpg",
+      "bytes": 15748,
+      "sha256": "1f73b8f13e3c57177ef153f3634621a9bb4142e19ef5d32408f6a1c00ae864a1"
+    },
+    {
+      "path": "public/founder-portraits/yam-crystal-shan-354341.jpg",
+      "bytes": 14128,
+      "sha256": "8e2ece5904e1e15d892f5c7ef8e601dfd378ffc0a0d25a47073ab4fd6f412701"
+    },
+    {
+      "path": "public/founder-portraits/yam-shan-zhong-352249.jpg",
+      "bytes": 13756,
+      "sha256": "cd4ff3c3fb74d244fd29c9e7ea8ded9896b3fce0d75c7dc3d285d834442fe4b3"
+    },
+    {
+      "path": "public/founder-portraits/yc-0security-yc-founder-3533500.jpg",
+      "bytes": 16615,
+      "sha256": "bc4b59fab2f2f28ec6b71fecb1f30bf1005e735857f757c9678a86bc2bbcbf72"
+    },
+    {
+      "path": "public/founder-portraits/yc-0security-yc-founder-3869625.jpg",
+      "bytes": 10373,
+      "sha256": "5792a4be0b7ea82349c9a6b2982960cc63bdecfa2f23f3fcb565b67037b0cc09"
+    },
+    {
+      "path": "public/founder-portraits/yc-acyclic-yc-founder-2012796.jpg",
+      "bytes": 17457,
+      "sha256": "c14bed42176af3f673954e5255c3da823b4362b040122ba7ebb3caa6b0edb526"
+    },
+    {
+      "path": "public/founder-portraits/yc-adalat-ai-yc-founder-1104623.jpg",
+      "bytes": 49774,
+      "sha256": "f436c076c334bafc955b684474554dc8f0e08a8062a1f09c10b1d1fd423f0b71"
+    },
+    {
+      "path": "public/founder-portraits/yc-adalat-ai-yc-founder-1700529.jpg",
+      "bytes": 24539,
+      "sha256": "3bff405390c7aa6b6c1cea8a46e989bb28d6efca3b581880322050bf6d939734"
+    },
+    {
+      "path": "public/founder-portraits/yc-adsideai-yc-founder-1962152.jpg",
+      "bytes": 16321,
+      "sha256": "f4c0bc5e3f99e8b2c3fa4173fa0d4af7819c2751809baae0066369befc559d33"
+    },
+    {
+      "path": "public/founder-portraits/yc-adsideai-yc-founder-406206.jpg",
+      "bytes": 13162,
+      "sha256": "5f313e297cd9113574953640efaf1beca9dfc0d7adfa0890105b211864c214a0"
+    },
+    {
+      "path": "public/founder-portraits/yc-agent-37-yc-founder-316679.jpg",
+      "bytes": 8958,
+      "sha256": "f27107ddfab03c0852faef4692a85a9326af7016e6107e476f490723211f514b"
+    },
+    {
+      "path": "public/founder-portraits/yc-agent-relay-yc-founder-50117.jpg",
+      "bytes": 15470,
+      "sha256": "501239a24f77c8c387b4b30467fe12075a0a7068cae035c1bed8c01f08bef202"
+    },
+    {
+      "path": "public/founder-portraits/yc-agent-relay-yc-founder-50118.jpg",
+      "bytes": 9665,
+      "sha256": "c97677f1a4726f5ad48a9bdd73b6e7a0356ad20c1eb3081401298b0985a407e7"
+    },
+    {
+      "path": "public/founder-portraits/yc-ageospatial-yc-founder-2973429.jpg",
+      "bytes": 14396,
+      "sha256": "93f431730958c15345c94128f98700e03867939ea2062bf79af83fbd6f02397e"
+    },
+    {
+      "path": "public/founder-portraits/yc-aikido-technologies-yc-founder-4234546.jpg",
+      "bytes": 12537,
+      "sha256": "a3197138e3e29b7be2ea8cd739ce86214782b3ea5b183cd0e7adbcf1038770d3"
+    },
+    {
+      "path": "public/founder-portraits/yc-aikido-technologies-yc-founder-4273813.jpg",
+      "bytes": 6063,
+      "sha256": "6f4c01971b467cd36d3f3e39a122c590cb5ce81cfe764fe445bba40058fa6522"
+    },
+    {
+      "path": "public/founder-portraits/yc-aikido-technologies-yc-founder-523370.jpg",
+      "bytes": 13015,
+      "sha256": "fa2434225d720e6993bf1145590ee1c10b492c64b444e76ef55982a2111d1bdc"
+    },
+    {
+      "path": "public/founder-portraits/yc-ailit-yc-founder-2764007.jpg",
+      "bytes": 7401,
+      "sha256": "e4f9bf3ed9b6fdceae0e9a5b6a397741e749659023b2beeb306eb3d821477d43"
+    },
+    {
+      "path": "public/founder-portraits/yc-ailit-yc-founder-4024487.jpg",
+      "bytes": 18931,
+      "sha256": "d70ed61d7e42fc1485b801d3b07ec9a5dfd59dc6da8c2d15bf4b397df57a78e6"
+    },
+    {
+      "path": "public/founder-portraits/yc-alkera-ai-yc-founder-3652826.jpg",
+      "bytes": 15428,
+      "sha256": "5e0638dc1ad743331837c0e421a1be836b35715bd2182891b5874b937104a375"
+    },
+    {
+      "path": "public/founder-portraits/yc-alkera-ai-yc-founder-3673412.jpg",
+      "bytes": 19249,
+      "sha256": "eef4aa15ee6c3a8ef6037a511501a344199c75408cbdcda690d278a3d07e0e89"
+    },
+    {
+      "path": "public/founder-portraits/yc-altair-health-yc-founder-2750568.jpg",
+      "bytes": 14637,
+      "sha256": "5ffe21ec646350f258317d4840805b22f1c9a6d84af1b9c5eb28885819a5d604"
+    },
+    {
+      "path": "public/founder-portraits/yc-altair-health-yc-founder-3133483.jpg",
+      "bytes": 34668,
+      "sha256": "5ddd192011ec88d03b6bc8a34126f9988f642f5f399e3ad097404794929db6a7"
+    },
+    {
+      "path": "public/founder-portraits/yc-ample-computer-yc-founder-108405.jpg",
+      "bytes": 9936,
+      "sha256": "cde80b97d685c1b6a582afd94e5ad044e9c11b151d624c56a9044ee1986164d8"
+    },
+    {
+      "path": "public/founder-portraits/yc-ample-computer-yc-founder-427042.jpg",
+      "bytes": 39312,
+      "sha256": "8fec65ab5bcd0459758fd3e460f64911e43a58c6e0aa2ef9ee52680b5e5e58d3"
+    },
+    {
+      "path": "public/founder-portraits/yc-antimattr-yc-founder-3579391.jpg",
+      "bytes": 5998,
+      "sha256": "72de60c04806a31e25e6b82c2acb9bfe062984da59eaf9f1ea941664aba10661"
+    },
+    {
+      "path": "public/founder-portraits/yc-antimattr-yc-founder-3675155.jpg",
+      "bytes": 16001,
+      "sha256": "71f1bc7e814cbc797261e9a9f45962ac0b0666e6423091996b95109335c27a4a"
+    },
+    {
+      "path": "public/founder-portraits/yc-antropi-robotics-yc-founder-2771579.jpg",
+      "bytes": 12133,
+      "sha256": "6cb86e3135337c44b78363b7e7d8f761f516b77f73e3a45bf07b3d3f5fe28eda"
+    },
+    {
+      "path": "public/founder-portraits/yc-antropi-robotics-yc-founder-2771603.jpg",
+      "bytes": 27008,
+      "sha256": "d9aaa203e21941af340ff8d0396d8db916b6e33f818a8a81a369647e8875d0fd"
+    },
+    {
+      "path": "public/founder-portraits/yc-anyalpha-yc-founder-1353596.jpg",
+      "bytes": 13255,
+      "sha256": "f8e402c43d04b9745d2014adac952971cb821334ae52c6a1707ba20520161b49"
+    },
+    {
+      "path": "public/founder-portraits/yc-anyalpha-yc-founder-2970583.jpg",
+      "bytes": 34295,
+      "sha256": "354a7b66ad54e8527132cb4a17b8ba0b39f503847af4104f79a41e64c48c5ab7"
+    },
+    {
+      "path": "public/founder-portraits/yc-anywhere-yc-founder-3750645.jpg",
+      "bytes": 8969,
+      "sha256": "b2be1c0dd272f9503d41f39cc0902d652ab46d2988ccd16a201117c20a0a41c8"
+    },
+    {
+      "path": "public/founder-portraits/yc-applied-kinetics-yc-founder-2724300.jpg",
+      "bytes": 27085,
+      "sha256": "4c42abf07ffa0c48d4dc2dc40148e15a86c6784617aea92871033fb5a74434fe"
+    },
+    {
+      "path": "public/founder-portraits/yc-applied-kinetics-yc-founder-3088791.jpg",
+      "bytes": 11637,
+      "sha256": "3922c382645254b7d0123fa6da7cca3e11619351eeef7f155302052da771973c"
+    },
+    {
+      "path": "public/founder-portraits/yc-archangel-health-yc-founder-3080178.jpg",
+      "bytes": 18047,
+      "sha256": "9fc4058503348cf3b1b9757ecc075425d806a903d2203e1996fcd0b251e7580a"
+    },
+    {
+      "path": "public/founder-portraits/yc-archgen-labs-yc-founder-3338872.jpg",
+      "bytes": 15540,
+      "sha256": "6373ac413b2896065d2e9574e71f0060581fcee2c6a1c7fcfa3c6c52fc3659a9"
+    },
+    {
+      "path": "public/founder-portraits/yc-archgen-labs-yc-founder-3342660.jpg",
+      "bytes": 12296,
+      "sha256": "63b1a20afbcc3e40714d6583180e7e67575bcfaf8463b992befe1ce64d4b452e"
+    },
+    {
+      "path": "public/founder-portraits/yc-armorer-labs-yc-founder-2650696.jpg",
+      "bytes": 3986,
+      "sha256": "86982fccacbf75aca7f5e3d3ddf69e029ca5ae4f894719c566d5f8a927d54e1d"
+    },
+    {
+      "path": "public/founder-portraits/yc-armorer-labs-yc-founder-3565232.jpg",
+      "bytes": 8900,
+      "sha256": "b997d13ee9d87774303dc462a9fb359edb80d2bf15b75f93c11723f5ee602a5f"
+    },
+    {
+      "path": "public/founder-portraits/yc-asakana-yc-founder-2103989.jpg",
+      "bytes": 10032,
+      "sha256": "a22e01dca3b20e0a03ac6ad949327eb08132f1a888c2332f21748b473ac7d48c"
+    },
+    {
+      "path": "public/founder-portraits/yc-asakana-yc-founder-2626949.jpg",
+      "bytes": 20116,
+      "sha256": "62e5f5209366abf036cb395df33fefc04e7535035f0b8699b30fffb1fae74b42"
+    },
+    {
+      "path": "public/founder-portraits/yc-ascenix-yc-founder-2282911.jpg",
+      "bytes": 14929,
+      "sha256": "ab5916231468b56d0b694be4260b7d17d8ec727de97944ab5ba45561c9d30d26"
+    },
+    {
+      "path": "public/founder-portraits/yc-ascenix-yc-founder-320011.jpg",
+      "bytes": 12829,
+      "sha256": "5de0e8f0a9d3927924cba9e05ee704e4a7b56d43cd4d58d952dade419d6327c9"
+    },
+    {
+      "path": "public/founder-portraits/yc-asim-group-yc-founder-2289752.jpg",
+      "bytes": 19755,
+      "sha256": "d1e72dde4eeaa9f6629e45038751ebf718c216576b3778207935e3c9194e7d06"
+    },
+    {
+      "path": "public/founder-portraits/yc-asim-group-yc-founder-3700934.jpg",
+      "bytes": 12218,
+      "sha256": "81acc3de5979e783659ff82af441629ed67e48821ab65807fbe7935ec01f7ec8"
+    },
+    {
+      "path": "public/founder-portraits/yc-asim-group-yc-founder-3700982.jpg",
+      "bytes": 14831,
+      "sha256": "212ae8d56b9b63d64020955dbea1760016f640963e4f1f3938420e4cf7c1e0d3"
+    },
+    {
+      "path": "public/founder-portraits/yc-asim-group-yc-founder-3703237.jpg",
+      "bytes": 11467,
+      "sha256": "15f147d8bb4095a80cfdc863d5167d93dd725aa4acd5cf6b8dc3613efcb2cbdd"
+    },
+    {
+      "path": "public/founder-portraits/yc-aucert-yc-founder-3822644.jpg",
+      "bytes": 8091,
+      "sha256": "80239b2e9f8b48d55bdb0f44b8463bb436f5d1a76d9965912c05ea231f750dbe"
+    },
+    {
+      "path": "public/founder-portraits/yc-aucert-yc-founder-3984253.jpg",
+      "bytes": 13973,
+      "sha256": "0c5d46610239fcc517d905a0b8db53c235effb469480c132949c4f733a63245f"
+    },
+    {
+      "path": "public/founder-portraits/yc-audora-yc-founder-2838702.jpg",
+      "bytes": 15347,
+      "sha256": "d4333363711bce75b82711cc720fde8554859575c51072f80f6fe58f65677e67"
+    },
+    {
+      "path": "public/founder-portraits/yc-aviern-yc-founder-3391574.jpg",
+      "bytes": 53841,
+      "sha256": "34f4a9273549cbcafbafe7f8d8fd9ea671ab5f2d595375c36585db56100f7b02"
+    },
+    {
+      "path": "public/founder-portraits/yc-aviern-yc-founder-4004645.jpg",
+      "bytes": 11965,
+      "sha256": "8ffef4adfff193cbbea9686ce185c7f4aad1bedfaacc8f74c52d84d2f0b86161"
+    },
+    {
+      "path": "public/founder-portraits/yc-axiomat-yc-founder-3579010.jpg",
+      "bytes": 9527,
+      "sha256": "d440bcdc866eb7ac2da9c9fcfbb952fb75ebc5e3137529e6aa757a8a0979abe5"
+    },
+    {
+      "path": "public/founder-portraits/yc-axiomat-yc-founder-3879641.jpg",
+      "bytes": 16495,
+      "sha256": "89795f41d7d92f241ca515142a089c63a4dea1607972c093e99c846864b2b629"
+    },
+    {
+      "path": "public/founder-portraits/yc-axiomat-yc-founder-4028907.jpg",
+      "bytes": 11661,
+      "sha256": "0c3a683d91059b394d47079add8a456e4a9cb5c08e84f4798d8b86731fcd3b9c"
+    },
+    {
+      "path": "public/founder-portraits/yc-axonnic-yc-founder-2010370.jpg",
+      "bytes": 11721,
+      "sha256": "c0fb0c0e7808cd7f3b0b37a549c2b37fd3dd89cfa1d3fabee9b61f8ed5261c31"
+    },
+    {
+      "path": "public/founder-portraits/yc-axonnic-yc-founder-3348643.jpg",
+      "bytes": 13683,
+      "sha256": "803536f67dd718bb27fb503a0f385005a03d752f46b56d88eeedf74d1aba5f02"
+    },
+    {
+      "path": "public/founder-portraits/yc-bayworks-yc-founder-1854955.jpg",
+      "bytes": 4364,
+      "sha256": "a8fd03f0afe2522e63d4209ee7c3e3b9a6e38a2c678581aa106e0fa8c2bab285"
+    },
+    {
+      "path": "public/founder-portraits/yc-bayworks-yc-founder-1942087.jpg",
+      "bytes": 13950,
+      "sha256": "20a7979019c71e996e89a6c304e4fc67f4082b10c9e61441b4d72cc537de4c06"
+    },
+    {
+      "path": "public/founder-portraits/yc-biodelivera-yc-founder-2898180.jpg",
+      "bytes": 8043,
+      "sha256": "34287d5e630982427bcde162638f8d32b6c88a758672f9da10a5154fd6c18fd6"
+    },
+    {
+      "path": "public/founder-portraits/yc-biodelivera-yc-founder-3183262.jpg",
+      "bytes": 13030,
+      "sha256": "326cc3cf2a8dfe45697bd8e62417fd1c7555a3483989ae4a73c5170454ed6c1f"
+    },
+    {
+      "path": "public/founder-portraits/yc-biomes-yc-founder-2355557.jpg",
+      "bytes": 11287,
+      "sha256": "f5ffce1794091faeb88593696cc2ad7c2fede399399f6fc325e9d39c12768880"
+    },
+    {
+      "path": "public/founder-portraits/yc-biomes-yc-founder-3686625.jpg",
+      "bytes": 12251,
+      "sha256": "93b99ea25844831f20cea610b2d1c235b9cd89e4dd818c414e670b6049b99c90"
+    },
+    {
+      "path": "public/founder-portraits/yc-blinka-yc-founder-1186566.jpg",
+      "bytes": 5635,
+      "sha256": "ff0695d5604064ab7f8d768d8a9540caa8ed26f8f19fcecea1c359189489247e"
+    },
+    {
+      "path": "public/founder-portraits/yc-blinka-yc-founder-1928217.jpg",
+      "bytes": 14014,
+      "sha256": "e9c0719906384e37ad9bd6996f474bf60e55a270566ef1a1a4fea336198d40e2"
+    },
+    {
+      "path": "public/founder-portraits/yc-boat-yc-founder-4016415.jpg",
+      "bytes": 9429,
+      "sha256": "5372fc744140736ccab91d8e3d872fe0a39479d5b37ded80c003a1d39a53b0a6"
+    },
+    {
+      "path": "public/founder-portraits/yc-boat-yc-founder-918787.jpg",
+      "bytes": 11365,
+      "sha256": "55c979be052ab8facc33b2cd588ce4749ea910111ecd803099d3479115f9ff86"
+    },
+    {
+      "path": "public/founder-portraits/yc-boxesdev-yc-founder-195662.jpg",
+      "bytes": 8456,
+      "sha256": "2746db66f8ee532213dddf876a576a0e9cd66ca471603a1f1ccfecdba2d16f8f"
+    },
+    {
+      "path": "public/founder-portraits/yc-boxesdev-yc-founder-295276.jpg",
+      "bytes": 20180,
+      "sha256": "939d88f725287f9da244fee42af638b609b35c268586e430e56ce50307e7d014"
+    },
+    {
+      "path": "public/founder-portraits/yc-byteask-yc-founder-2563559.jpg",
+      "bytes": 11277,
+      "sha256": "3b7266056c486cd445c407ceddf56aabd00c0d395b94e59bbe99f2b2f923fd7b"
+    },
+    {
+      "path": "public/founder-portraits/yc-byteask-yc-founder-2695229.jpg",
+      "bytes": 15481,
+      "sha256": "55f58c0ea11bdc382a57f27d9392f9282e7a8af6a20fd53193e8f5bdccc7e116"
+    },
+    {
+      "path": "public/founder-portraits/yc-caladh-yc-founder-3880244.jpg",
+      "bytes": 11021,
+      "sha256": "3a5445e14c7d2728482ac48ea90d6dabee59fdcabb5c3553f4488d3ce8add1e5"
+    },
+    {
+      "path": "public/founder-portraits/yc-canos-yc-founder-3670537.jpg",
+      "bytes": 14854,
+      "sha256": "b6f368e762f94689ee7203341c2c570a81b07ee1de6e1c5779f7d62ae2cf912f"
+    },
+    {
+      "path": "public/founder-portraits/yc-capveon-yc-founder-2096098.jpg",
+      "bytes": 12669,
+      "sha256": "b263d62b979041ca65edd657057ab80ca4ce79cb500e5fda4af1c270a153021c"
+    },
+    {
+      "path": "public/founder-portraits/yc-capveon-yc-founder-2765999.jpg",
+      "bytes": 12602,
+      "sha256": "6af6b1f7e7a6ab1cbb1c438010a7af4b9ab40531790838788bc6c645faf3acea"
+    },
+    {
+      "path": "public/founder-portraits/yc-caveman-yc-founder-2662707.jpg",
+      "bytes": 9353,
+      "sha256": "aaf253dc87eda76e3870e499c4c0d3ede9428c7689f8ab57c4bd252e8e05d3fa"
+    },
+    {
+      "path": "public/founder-portraits/yc-central-blue-yc-founder-4022476.jpg",
+      "bytes": 18762,
+      "sha256": "3f4d0659984527f2d93256559bee52999135fdac4945b7d4246e2239ac8a1432"
+    },
+    {
+      "path": "public/founder-portraits/yc-central-blue-yc-founder-740114.jpg",
+      "bytes": 3933,
+      "sha256": "281877a12fd570f27ad6e550dc91f5a424988453d77582e9f3ec63d549fdbb88"
+    },
+    {
+      "path": "public/founder-portraits/yc-cesara-yc-founder-1550618.jpg",
+      "bytes": 9255,
+      "sha256": "bf704b867a8fb23e60523a4eb3a74173f8525182dcce9d8801d1aefc8af66967"
+    },
+    {
+      "path": "public/founder-portraits/yc-cesara-yc-founder-768398.jpg",
+      "bytes": 10623,
+      "sha256": "37c30771c730f82ad05009079400ac4ae84874faa173f15a0e3d6d56cba3f584"
+    },
+    {
+      "path": "public/founder-portraits/yc-championeffect-inc-yc-founder-116587.jpg",
+      "bytes": 14353,
+      "sha256": "6af9213f8b5e957e7a61f1bb115afa5c8423f3546e781e792729c54e5e1f6ee1"
+    },
+    {
+      "path": "public/founder-portraits/yc-championeffect-inc-yc-founder-56520.jpg",
+      "bytes": 16039,
+      "sha256": "33d6e4cfea1d38f875645b6ea8e64d2b5583be6edb0a29085404eb1b8dc4c5bb"
+    },
+    {
+      "path": "public/founder-portraits/yc-chempilotai-yc-founder-4000868.jpg",
+      "bytes": 12911,
+      "sha256": "4702b5cbae78ca5e2ed179c9e72536b81f83715b3e2ad735f5d7076f1cc28173"
+    },
+    {
+      "path": "public/founder-portraits/yc-chempilotai-yc-founder-4003220.jpg",
+      "bytes": 12454,
+      "sha256": "3e7359948486bb5a70919e757de476d43d7f0e42bab5f82eb9866768c2de6540"
+    },
+    {
+      "path": "public/founder-portraits/yc-chempilotai-yc-founder-4006886.jpg",
+      "bytes": 18546,
+      "sha256": "addf8592ca537a704f5d9c12fc69f59adbedee32a12706403dc1f23854108c75"
+    },
+    {
+      "path": "public/founder-portraits/yc-claimkit-yc-founder-2552276.jpg",
+      "bytes": 9089,
+      "sha256": "4e78b01b01c2fda27c67dfb395c845712da763f727149ae49b10f32836031b5d"
+    },
+    {
+      "path": "public/founder-portraits/yc-claimkit-yc-founder-2829318.jpg",
+      "bytes": 27319,
+      "sha256": "a497cfbdfa486ee4c9d8581daa4ea9ddea0b6f64598586f53f057ddce0604413"
+    },
+    {
+      "path": "public/founder-portraits/yc-clean-yc-founder-2916283.jpg",
+      "bytes": 13418,
+      "sha256": "ed3ccfa7e48ff914c6935c39c1002cd5a04122bd74f1937d4446cd92c699cd42"
+    },
+    {
+      "path": "public/founder-portraits/yc-clean-yc-founder-2964872.jpg",
+      "bytes": 14057,
+      "sha256": "df731f95a11da54e139ed15cb32b7d7defb304062041762975f00c36d6d751b1"
+    },
+    {
+      "path": "public/founder-portraits/yc-clean-yc-founder-3147882.jpg",
+      "bytes": 15852,
+      "sha256": "892b72b7ac0102eb82971e049d1bd6af6d980a1c575e0b57ab75e01704fc8e0f"
+    },
+    {
+      "path": "public/founder-portraits/yc-clean-yc-founder-3158345.jpg",
+      "bytes": 16034,
+      "sha256": "ac3c72ad32c627cf45765500cf19f586d13441d02454d8e2ce0e21507a97bc88"
+    },
+    {
+      "path": "public/founder-portraits/yc-collar-yc-founder-1147891.jpg",
+      "bytes": 12915,
+      "sha256": "18d765c34446055bb831635465eeb163d0ed405b629325a4e4951cff1185a62a"
+    },
+    {
+      "path": "public/founder-portraits/yc-collar-yc-founder-527234.jpg",
+      "bytes": 10284,
+      "sha256": "839f56e7bfb19f52a315e12017386ec248dddf5e7424121c1fc3d66a2a526c88"
+    },
+    {
+      "path": "public/founder-portraits/yc-composal-yc-founder-239422.jpg",
+      "bytes": 21446,
+      "sha256": "0012b3f5450caf99ce654eb208b450b55c86870b0b527c7caacc3f5a64f39bb4"
+    },
+    {
+      "path": "public/founder-portraits/yc-composal-yc-founder-858028.jpg",
+      "bytes": 8557,
+      "sha256": "8d63b121da61ba25c5bab04bf02695e2133d8c4807105ad1385e942d3783c336"
+    },
+    {
+      "path": "public/founder-portraits/yc-confetti-yc-founder-2606179.jpg",
+      "bytes": 9111,
+      "sha256": "8b5406729d138606d5c6dbb0fda9de1984805c0b66f11c802e6dd159375a5816"
+    },
+    {
+      "path": "public/founder-portraits/yc-confetti-yc-founder-3626703.jpg",
+      "bytes": 15890,
+      "sha256": "e657ce14bfc29c2bfa92d01742597abef69837d309ed12d97ec51269abbf065a"
+    },
+    {
+      "path": "public/founder-portraits/yc-constor-yc-founder-2884968.jpg",
+      "bytes": 7548,
+      "sha256": "ab4517f5230dc42a3de7e4ab769dbd778fb554c41f317726320c53350f89e97b"
+    },
+    {
+      "path": "public/founder-portraits/yc-constor-yc-founder-3643923.jpg",
+      "bytes": 17374,
+      "sha256": "bada1af48702102f2e9118050bb2103ab7939081a61c7dabe4c6e86ef50dd3fe"
+    },
+    {
+      "path": "public/founder-portraits/yc-contourholdings-yc-founder-4120356.jpg",
+      "bytes": 7228,
+      "sha256": "8f4d0f8f0db21df99aca0ebb9f26b13b56428f6ff0b7be7f396c0647b4e3b847"
+    },
+    {
+      "path": "public/founder-portraits/yc-contourholdings-yc-founder-4120357.jpg",
+      "bytes": 14014,
+      "sha256": "0fb3c2e5d0166fa764b1f590fe82cb6b37e2a2f73ff56a75e00e31a562396e72"
+    },
+    {
+      "path": "public/founder-portraits/yc-contourholdings-yc-founder-4120381.jpg",
+      "bytes": 10783,
+      "sha256": "558ee9b89913f9cd832c7fda5cf3addb1e1a3ca7f28d02728af38b65d7d4a0b7"
+    },
+    {
+      "path": "public/founder-portraits/yc-contourholdings-yc-founder-4224054.jpg",
+      "bytes": 3719,
+      "sha256": "9827c936e3a4e6bbcbc43af5e6464c6ea75ebb02d5e436401fe9eb043996c7c2"
+    },
+    {
+      "path": "public/founder-portraits/yc-conus-yc-founder-3347806.jpg",
+      "bytes": 11363,
+      "sha256": "cd20f5b0ed2f1851fbf6b08713b9c3da9467213e3d21c53e9271d753136c0f4a"
+    },
+    {
+      "path": "public/founder-portraits/yc-conus-yc-founder-3356259.jpg",
+      "bytes": 9088,
+      "sha256": "f60095f970eef802a78668a74fe03a3b3567d66e280fa0756375291b899f5211"
+    },
+    {
+      "path": "public/founder-portraits/yc-conus-yc-founder-3356311.jpg",
+      "bytes": 12016,
+      "sha256": "2f2f2314e9714bbd95dc6d1dca59120cb45e20a4978f808139d941bee678ed5e"
+    },
+    {
+      "path": "public/founder-portraits/yc-covera-yc-founder-3982969.jpg",
+      "bytes": 7722,
+      "sha256": "bb80836beadf54f873419c201d7fd15d1909d21732ab5c4934d81281bab0b384"
+    },
+    {
+      "path": "public/founder-portraits/yc-covera-yc-founder-3987641.jpg",
+      "bytes": 33827,
+      "sha256": "d2d6cdee2d82f4596b524f73ed1a7570d76fe911dafe03f0b1477c37c1979175"
+    },
+    {
+      "path": "public/founder-portraits/yc-cyclon-yc-founder-1322666.jpg",
+      "bytes": 13284,
+      "sha256": "5038e08b1f6a0205cebdbbf6ebabd6c6aee803f226ab6385dec4bdd3f00daa83"
+    },
+    {
+      "path": "public/founder-portraits/yc-cyclon-yc-founder-2623955.jpg",
+      "bytes": 11876,
+      "sha256": "791f36d4e8394f974cb7e1e22658bee20b81542facd7c0f48db1eb5f328e05a8"
+    },
+    {
+      "path": "public/founder-portraits/yc-databuddy-yc-founder-2755916.jpg",
+      "bytes": 6590,
+      "sha256": "2b85e0781032a159914c4947b6fce518f1e6fb587da99d32f9549a0c3e715d72"
+    },
+    {
+      "path": "public/founder-portraits/yc-decent-com-yc-founder-103060.jpg",
+      "bytes": 15985,
+      "sha256": "4026322da1dd4c6e79bf604c289d68e4dbe1e912d23d343d6925c7d4fc6d1b31"
+    },
+    {
+      "path": "public/founder-portraits/yc-decent-com-yc-founder-3997688.jpg",
+      "bytes": 10709,
+      "sha256": "7662705d5383741cb0ce736393d3e42315d34915f565ef1b056d91abb6450520"
+    },
+    {
+      "path": "public/founder-portraits/yc-deepmark-yc-founder-2023960.jpg",
+      "bytes": 8000,
+      "sha256": "54aff89ed5fdf6413cfca8e53d037aa958208eb0ceb9901bfc30c0d68c475ac5"
+    },
+    {
+      "path": "public/founder-portraits/yc-deepmark-yc-founder-2547276.jpg",
+      "bytes": 5617,
+      "sha256": "318ba7340dd9a7d8a1479816a7e40568cb970ce4aaa4d6547cde60083ee92fde"
+    },
+    {
+      "path": "public/founder-portraits/yc-degla-inc-yc-founder-1869155.jpg",
+      "bytes": 10884,
+      "sha256": "3400dfb1d5a146091e540fe24a3b20320a6a3fd61ae1d8a691ede762985639c6"
+    },
+    {
+      "path": "public/founder-portraits/yc-degla-inc-yc-founder-2524051.jpg",
+      "bytes": 9104,
+      "sha256": "d40d5632932f8b884569610842916ded76ff30aff2b3533bbe5e3e0ef3a0c638"
+    },
+    {
+      "path": "public/founder-portraits/yc-deploy-yc-founder-3445935.jpg",
+      "bytes": 16552,
+      "sha256": "21fbaf4ad3f9aface19e14eab2e9510ddc29b086408e3da9bf2449464301c84b"
+    },
+    {
+      "path": "public/founder-portraits/yc-deploy-yc-founder-3593535.jpg",
+      "bytes": 10109,
+      "sha256": "1dd900c6e5e9a3482a7cf1b0d59f3610028134b31f5eac15ba6997c50a4742bd"
+    },
+    {
+      "path": "public/founder-portraits/yc-dreamscale-labs-yc-founder-1446496.jpg",
+      "bytes": 8641,
+      "sha256": "3e983e54b2c187fddd4e3939d357af7eccd9efd76e3587904a1f33c5dc1ed32e"
+    },
+    {
+      "path": "public/founder-portraits/yc-dreamscale-labs-yc-founder-2226354.jpg",
+      "bytes": 13251,
+      "sha256": "525c1d72ebae4336d028cd78d208388e6139e8103657691fe742b797e29be256"
+    },
+    {
+      "path": "public/founder-portraits/yc-dreamscale-labs-yc-founder-3499827.jpg",
+      "bytes": 16944,
+      "sha256": "b40730e861ddc00ee2a50271618c74e52999a92f0a6b1bd30f0d5115b61d6807"
+    },
+    {
+      "path": "public/founder-portraits/yc-dreamscale-labs-yc-founder-3612640.jpg",
+      "bytes": 8734,
+      "sha256": "9bd60aeb1f416b1a0d2f3f30abd3382535af9bacd06db65c37ca02de1eb32b63"
+    },
+    {
+      "path": "public/founder-portraits/yc-dualizer-yc-founder-2132061.jpg",
+      "bytes": 17179,
+      "sha256": "e23aa5a17aa6c9e925f904252062eb07e13083368779a2beb8ebb0a7f8fc7c3e"
+    },
+    {
+      "path": "public/founder-portraits/yc-dualizer-yc-founder-2886718.jpg",
+      "bytes": 9712,
+      "sha256": "d39625e2ed4568a1640c9ce97291111837e069c2a0cb6993ac1cd09601edb141"
+    },
+    {
+      "path": "public/founder-portraits/yc-dualizer-yc-founder-3685218.jpg",
+      "bytes": 6295,
+      "sha256": "abd86b4a91d97087aad9e1589956b77031e067d7e9b15fd2ba824bb4b01ead43"
+    },
+    {
+      "path": "public/founder-portraits/yc-dydema-yc-founder-1675405.jpg",
+      "bytes": 22653,
+      "sha256": "4349b19b3549cd08c65b6cd053681312ca1f8e882d4e6f6cfbe48cda4bbac17e"
+    },
+    {
+      "path": "public/founder-portraits/yc-dydema-yc-founder-2801705.jpg",
+      "bytes": 21166,
+      "sha256": "fb27d741b3d6dde0a732eca7b07a3dc8c0e894647a4497d7491e37e08dced864"
+    },
+    {
+      "path": "public/founder-portraits/yc-elimentary-yc-founder-2760758.jpg",
+      "bytes": 9161,
+      "sha256": "c539b0ac600b1a952e78936a1137361a1aa1d658db54c3239b0c693b05b85ae7"
+    },
+    {
+      "path": "public/founder-portraits/yc-elimentary-yc-founder-2760773.jpg",
+      "bytes": 14380,
+      "sha256": "01cb80bf352366d3b7c868968c8e01e52411a7ad6930404be36873b7191a1871"
+    },
+    {
+      "path": "public/founder-portraits/yc-elimentary-yc-founder-3181292.jpg",
+      "bytes": 6220,
+      "sha256": "02c5abcfe03eba391f61cabd4d2f769a7d2726a6508a60c91d33d37ea9809c3c"
+    },
+    {
+      "path": "public/founder-portraits/yc-elithia-yc-founder-3625074.jpg",
+      "bytes": 28808,
+      "sha256": "e6c6d4cf9d95b027a7b2c21d52637933531bd9cd4e46ae315bd2447b0ccc5ad2"
+    },
+    {
+      "path": "public/founder-portraits/yc-epsilab-com-yc-founder-1104501.jpg",
+      "bytes": 11556,
+      "sha256": "72279308134ba2c370e94487df50cf5656fe4b02ea5b85c55499ce67756f7896"
+    },
+    {
+      "path": "public/founder-portraits/yc-epsilab-com-yc-founder-1139029.jpg",
+      "bytes": 57247,
+      "sha256": "071b36a90939cec6a95d7c1e80b9da91efb299d10e400e40824fa964b306be18"
+    },
+    {
+      "path": "public/founder-portraits/yc-epsilab-com-yc-founder-1285307.jpg",
+      "bytes": 17045,
+      "sha256": "256a1a737f062d021842a41a46b41f7656177b38386812c69323e95d9c97a556"
+    },
+    {
+      "path": "public/founder-portraits/yc-epsilab-com-yc-founder-691418.jpg",
+      "bytes": 3112,
+      "sha256": "3f6948c9b3ba8083a6ae20d5665045d7765ae2d4b540c97fd56eef984744407b"
+    },
+    {
+      "path": "public/founder-portraits/yc-ergodex-ai-yc-founder-2708369.jpg",
+      "bytes": 11712,
+      "sha256": "2cff7f1ec34550ca669d726f1933dc74255f2e7d0595872a25a6a1435050711d"
+    },
+    {
+      "path": "public/founder-portraits/yc-ernd-yc-founder-1753517.jpg",
+      "bytes": 11771,
+      "sha256": "a5afe7888326e2a849219af2fd45b435a99b4eb243fa0ee469485690d16e926f"
+    },
+    {
+      "path": "public/founder-portraits/yc-ernd-yc-founder-2474086.jpg",
+      "bytes": 22160,
+      "sha256": "67ecf001a839a12894ded6bce0a26e68195bbc3730cab4118737976b00b7872a"
+    },
+    {
+      "path": "public/founder-portraits/yc-ernd-yc-founder-3071323.jpg",
+      "bytes": 12412,
+      "sha256": "9c4dfa14cf174eec29d4f8b4f450c5a8e911efc9d796d03df234dccfb6c081bf"
+    },
+    {
+      "path": "public/founder-portraits/yc-evardi-yc-founder-2002846.jpg",
+      "bytes": 14866,
+      "sha256": "66c45179c3910afdd71496d993b3cb9faffcb080fac44bfcb4049843091d610b"
+    },
+    {
+      "path": "public/founder-portraits/yc-evardi-yc-founder-2597203.jpg",
+      "bytes": 13958,
+      "sha256": "d57e79dcdb7aaf073292c46d3f907799437737de894b52399cad1cd85353bf82"
+    },
+    {
+      "path": "public/founder-portraits/yc-everyapp-yc-founder-475238.jpg",
+      "bytes": 14013,
+      "sha256": "5051f8d8e4ecf8b492fbfdc10eecd2b99da46348a3d9d2c19abc3038d2286cd7"
+    },
+    {
+      "path": "public/founder-portraits/yc-evident-machines-yc-founder-1420688.jpg",
+      "bytes": 13495,
+      "sha256": "2d906ba0481b2fa269a7de15a164dd41052afd11fe553d641a82098f46b70edc"
+    },
+    {
+      "path": "public/founder-portraits/yc-evident-machines-yc-founder-949567.jpg",
+      "bytes": 10430,
+      "sha256": "07c4ca2d42181f93bde6496bb0c0b714fe7abe53499333af0659aa84a8dbe019"
+    },
+    {
+      "path": "public/founder-portraits/yc-faraday-yc-founder-1518911.jpg",
+      "bytes": 41667,
+      "sha256": "4037b55551ac549e6e94b3d57492d9626c1bcd89dfe7954c9042e682137707db"
+    },
+    {
+      "path": "public/founder-portraits/yc-faraday-yc-founder-3675557.jpg",
+      "bytes": 9124,
+      "sha256": "18beda0017fbc23e3ffc42881ba92524f3a61d0c54386260408b7a3f257abd3e"
+    },
+    {
+      "path": "public/founder-portraits/yc-fire-wallet-yc-founder-185495.jpg",
+      "bytes": 7077,
+      "sha256": "96ad65b36d35c1c3bcbf159ddbedd4ce1cf057c293cd04349c6af6111013e1bf"
+    },
+    {
+      "path": "public/founder-portraits/yc-fire-wallet-yc-founder-3550580.jpg",
+      "bytes": 16210,
+      "sha256": "b4416538119c6597f2cdbd2f4436dc61e44811398cb0a2540b8e4afc2e4dac36"
+    },
+    {
+      "path": "public/founder-portraits/yc-fire-wallet-yc-founder-3567227.jpg",
+      "bytes": 12215,
+      "sha256": "3ac5fe52b78c47e28a61ee11705a067489e96c3bd10ef78057420d3dc395fdf0"
+    },
+    {
+      "path": "public/founder-portraits/yc-flashdrive-yc-founder-3185776.jpg",
+      "bytes": 10133,
+      "sha256": "f7c8681433140f26c9c2682f6988f60c020a3fadaaf3e196c95d770835692bab"
+    },
+    {
+      "path": "public/founder-portraits/yc-flashdrive-yc-founder-3195577.jpg",
+      "bytes": 10853,
+      "sha256": "3ff335277f05650b58cba2530bcdd381e39855ccb257c58fa90ae424613d3f98"
+    },
+    {
+      "path": "public/founder-portraits/yc-fleety-yc-founder-1701704.jpg",
+      "bytes": 15752,
+      "sha256": "50b30a1949ea8c41d2b3ca66d3255d3a4bc399af3c2709f6953eaff1bdfdff85"
+    },
+    {
+      "path": "public/founder-portraits/yc-fleety-yc-founder-3023284.jpg",
+      "bytes": 4799,
+      "sha256": "3142529e245ab2d8cd97d9fa47f71f4f31586764a1a38bd675bd4712cbda1f7c"
+    },
+    {
+      "path": "public/founder-portraits/yc-foreshadow-industries-yc-founder-3942055.jpg",
+      "bytes": 23524,
+      "sha256": "ea415938a1a1abc13c882510049b08e52cb55924d8e075df53488408ea6ad06c"
+    },
+    {
+      "path": "public/founder-portraits/yc-frontrunner-yc-founder-1114108.jpg",
+      "bytes": 52838,
+      "sha256": "7803522e299ee2100b853c7a735879a2298d71b4bc01db673b15de7a9f59c453"
+    },
+    {
+      "path": "public/founder-portraits/yc-frontrunner-yc-founder-3975671.jpg",
+      "bytes": 9202,
+      "sha256": "654aff3a312a4c80215c8e05456515e9c4ef0dcc935cea81259ccb4266e778d1"
+    },
+    {
+      "path": "public/founder-portraits/yc-gatherhq-yc-founder-1823180.jpg",
+      "bytes": 8880,
+      "sha256": "0afd49c936b2c98b10cca6ceec802af42af748fe6cbf4f8527c94c21c45d7e95"
+    },
+    {
+      "path": "public/founder-portraits/yc-godhands-yc-founder-3245390.jpg",
+      "bytes": 12753,
+      "sha256": "52de9a6561e466054e1687df7b512a73ee0937382fe9fafca8361777a243f65d"
+    },
+    {
+      "path": "public/founder-portraits/yc-godhands-yc-founder-905009.jpg",
+      "bytes": 3831,
+      "sha256": "c723c3dbdc367faf73e9d2032fbdd42b3ab91f58c2e63c7f32760d9c3e4cf64c"
+    },
+    {
+      "path": "public/founder-portraits/yc-gradon-yc-founder-1301156.jpg",
+      "bytes": 13194,
+      "sha256": "1cd350ea02fd6d4af740d8dcfaf56f8a750682067a86cec2b91b75df8c26b039"
+    },
+    {
+      "path": "public/founder-portraits/yc-gradon-yc-founder-1631562.jpg",
+      "bytes": 23965,
+      "sha256": "fcb0a2806618c1162cfe6c91999b29c249b482f42c0ff1f0139650d920dcb58f"
+    },
+    {
+      "path": "public/founder-portraits/yc-gradon-yc-founder-2705364.jpg",
+      "bytes": 36043,
+      "sha256": "c5ce39d822b4cb53c5562c8b9f3e0e586aa8193a723f75e94c9702d2844be031"
+    },
+    {
+      "path": "public/founder-portraits/yc-graphide-yc-founder-3181407.jpg",
+      "bytes": 15005,
+      "sha256": "ddd430b7a2664d96d628b3dcb0e3c00bcfd7fa548d1ff199b70729717b480dbc"
+    },
+    {
+      "path": "public/founder-portraits/yc-graphide-yc-founder-4059215.jpg",
+      "bytes": 14002,
+      "sha256": "ed219789a4a5b102ee19efd76a27d1f418b52562021261399d7e5bbf852698b0"
+    },
+    {
+      "path": "public/founder-portraits/yc-graypass-yc-founder-1531836.jpg",
+      "bytes": 10824,
+      "sha256": "d1458f5d282219b56be378844bd3b140b747ccfbfe49cd11ae638f20ded66dc3"
+    },
+    {
+      "path": "public/founder-portraits/yc-graypass-yc-founder-3483494.jpg",
+      "bytes": 45521,
+      "sha256": "9cd8f1b711a46bb845bf621dc2b5df6442e1d7dd48eff844e9c56aa8cfd661df"
+    },
+    {
+      "path": "public/founder-portraits/yc-grep-ai-yc-founder-21987.jpg",
+      "bytes": 9097,
+      "sha256": "dc2d29b1c2fbf1e7f8a2a63bf707b142e0ea5ba69fcdfe90ea0b498bde669b98"
+    },
+    {
+      "path": "public/founder-portraits/yc-habu-yc-founder-1280882.jpg",
+      "bytes": 8776,
+      "sha256": "98fad356bdc93d8240853da5d7d5c377f8669a52a317f6fa4b1226b4fb9f8022"
+    },
+    {
+      "path": "public/founder-portraits/yc-habu-yc-founder-680227.jpg",
+      "bytes": 4972,
+      "sha256": "1ff15922e7f69af5e229a70e0ebf993068746798bd8efa828f179b2f78f32903"
+    },
+    {
+      "path": "public/founder-portraits/yc-halmos-labs-yc-founder-3654952.jpg",
+      "bytes": 20175,
+      "sha256": "54f3f97e177c5229b1b8d35b7dfed820823f1e06c7350782840cc68670e55d95"
+    },
+    {
+      "path": "public/founder-portraits/yc-halmos-labs-yc-founder-3682661.jpg",
+      "bytes": 50862,
+      "sha256": "a75ee473f4a86ea0ef634536b328a85af01aee47f08258b7a1af4309bc9a432b"
+    },
+    {
+      "path": "public/founder-portraits/yc-helios-intelligence-yc-founder-170938.jpg",
+      "bytes": 9391,
+      "sha256": "7dca1e7e84c8285438063aed439aed4d27f4c678171cb697f0885940373540cc"
+    },
+    {
+      "path": "public/founder-portraits/yc-helios-intelligence-yc-founder-33203.jpg",
+      "bytes": 8338,
+      "sha256": "0278e4981c3e02c92fc5ed5a14f8934fad687606b75b7a272fb81bab60af1661"
+    },
+    {
+      "path": "public/founder-portraits/yc-hemlock-yc-founder-2947535.jpg",
+      "bytes": 9852,
+      "sha256": "2bceee0a473405e93bb3736edf118dffd0c568036ba31287c9a00d09c51e8792"
+    },
+    {
+      "path": "public/founder-portraits/yc-herdr-yc-founder-926257.jpg",
+      "bytes": 10583,
+      "sha256": "656c8f8efc1699a95a1ac1540101860082e08f987427e60f30904fd81826e34f"
+    },
+    {
+      "path": "public/founder-portraits/yc-hesper-ai-yc-founder-559900.jpg",
+      "bytes": 15539,
+      "sha256": "570585aacf4c87ef33f0fb851e29e643e5edab02ac4d26f6384486af7370d551"
+    },
+    {
+      "path": "public/founder-portraits/yc-hesper-ai-yc-founder-675827.jpg",
+      "bytes": 9898,
+      "sha256": "f9862ea379a62c8884f4eabb9cf9d1abd3863990e8b2027f1ce4930de7bd720c"
+    },
+    {
+      "path": "public/founder-portraits/yc-hickory-and-company-yc-founder-374939.jpg",
+      "bytes": 9264,
+      "sha256": "d8498871c303a7382f2a70759068142527e1e91520c916e6805ddcc1d701e79a"
+    },
+    {
+      "path": "public/founder-portraits/yc-hillstar-yc-founder-3702114.jpg",
+      "bytes": 5568,
+      "sha256": "eaa4e5dbf232497848305e3b5ec6eda94274b892767e880e7bd7b0c01d36f996"
+    },
+    {
+      "path": "public/founder-portraits/yc-hillstar-yc-founder-73280.jpg",
+      "bytes": 16690,
+      "sha256": "c70aa5fc4be587025cfdeb841289630d090ed7f01c499679ac82897f882ef7ea"
+    },
+    {
+      "path": "public/founder-portraits/yc-hopper-yc-founder-2168649.jpg",
+      "bytes": 18064,
+      "sha256": "405b130a1d8c40e79386ffb43b38b9131234a2280f7b8e3993102fb43afcb911"
+    },
+    {
+      "path": "public/founder-portraits/yc-hopper-yc-founder-612777.jpg",
+      "bytes": 9965,
+      "sha256": "edc13d15070ab6af4b4afb02efe133b3eacaa04cff5abeae981b7df21db8e887"
+    },
+    {
+      "path": "public/founder-portraits/yc-horizontal-yc-founder-1250819.jpg",
+      "bytes": 15476,
+      "sha256": "def8f06422e6c61347e39ff022d30987d0e658eed429ac9a8357630f90315918"
+    },
+    {
+      "path": "public/founder-portraits/yc-horizontal-yc-founder-3099266.jpg",
+      "bytes": 11830,
+      "sha256": "754872ab71e4e0f9860fc16828eee768a5b3f5b38e37d09344377660696bdd69"
+    },
+    {
+      "path": "public/founder-portraits/yc-hue-yc-founder-1000179.jpg",
+      "bytes": 11288,
+      "sha256": "4d3ff6d1e226dfb692dbc94738c54cb712226096fa302c3c6cb5751aadf78365"
+    },
+    {
+      "path": "public/founder-portraits/yc-hue-yc-founder-3905409.jpg",
+      "bytes": 23400,
+      "sha256": "cd1cb2373e34471304fce54d9a55042569707769d225b5b4525e4658d603dfac"
+    },
+    {
+      "path": "public/founder-portraits/yc-hundred-yc-founder-317644.jpg",
+      "bytes": 21642,
+      "sha256": "5a59ca74129fcf879fe2fbc86e9a322d56953efe7ae8c814073f161f1f24ee90"
+    },
+    {
+      "path": "public/founder-portraits/yc-hundred-yc-founder-3535016.jpg",
+      "bytes": 12008,
+      "sha256": "a87aac62f5d6acbf08e06991a0d279cb34789e27b5483f0dee736bc185e272df"
+    },
+    {
+      "path": "public/founder-portraits/yc-hundred-yc-founder-4149004.jpg",
+      "bytes": 11587,
+      "sha256": "3e91c568cbf3b458c9b1126f8dc3439c33ee253013ee3a38dbe8ea2cbd6c7274"
+    },
+    {
+      "path": "public/founder-portraits/yc-hyperbench-yc-founder-1253486.jpg",
+      "bytes": 23037,
+      "sha256": "194bb152410f64771bcc14a5d47f79a9c27f623c9dff2c214ef23f40a4eed188"
+    },
+    {
+      "path": "public/founder-portraits/yc-hyperbench-yc-founder-3916322.jpg",
+      "bytes": 11328,
+      "sha256": "4822f220d6aa2024c5f398fec7ca7fa67f80388320fdd6938ae10ae461fdf61c"
+    },
+    {
+      "path": "public/founder-portraits/yc-ignition-benefits-yc-founder-765651.jpg",
+      "bytes": 5120,
+      "sha256": "b1b55ae4cb2d880e1734ee19b2d15fda5d765d3f2d0b2ce99038678ab4c34f46"
+    },
+    {
+      "path": "public/founder-portraits/yc-index-law-yc-founder-3181735.jpg",
+      "bytes": 17692,
+      "sha256": "68ef25fddbd908d250ad6ec017a343fae6e8039b9626062caeebbad49ee9e1de"
+    },
+    {
+      "path": "public/founder-portraits/yc-inflection-space-systems-yc-founder-2135107.jpg",
+      "bytes": 6728,
+      "sha256": "83ce40cef0a1c5a3100dd257af384a363112c93569181102a95ee5ccad23fa48"
+    },
+    {
+      "path": "public/founder-portraits/yc-inflection-space-systems-yc-founder-2951855.jpg",
+      "bytes": 13776,
+      "sha256": "754565d95e5821fe2de1086968840a94a52d1047a853a259178fbe1139c9036e"
+    },
+    {
+      "path": "public/founder-portraits/yc-invertix-yc-founder-2057026.jpg",
+      "bytes": 11829,
+      "sha256": "4ae7aea0d07be3202071d176a96b188e3730d26f35b00bca60508d706edb1a91"
+    },
+    {
+      "path": "public/founder-portraits/yc-invertix-yc-founder-2234234.jpg",
+      "bytes": 34676,
+      "sha256": "ef6876837c198b73750fb5aac9cd99d94a062549b37e7736152133c2e52c4144"
+    },
+    {
+      "path": "public/founder-portraits/yc-isoquant-yc-founder-355672.jpg",
+      "bytes": 7385,
+      "sha256": "f56275110f9282f882dcb2c81a28db13dcb1661cc6dfe6dccc00a1dd58edce91"
+    },
+    {
+      "path": "public/founder-portraits/yc-isoquant-yc-founder-606411.jpg",
+      "bytes": 9821,
+      "sha256": "a90fa08396f0ca92c9d6e5cd52ba6196fa0e5d2c8d4a7b577b370f08fb226bc8"
+    },
+    {
+      "path": "public/founder-portraits/yc-jinko-yc-founder-2360238.jpg",
+      "bytes": 8036,
+      "sha256": "7260fc23e0f847c2a1de23134c677b931537e8e2bf84f2c265c05f75a02251e1"
+    },
+    {
+      "path": "public/founder-portraits/yc-jinko-yc-founder-2758789.jpg",
+      "bytes": 11423,
+      "sha256": "d2a3671beea5d39c531412c90fa2219f4c98903c294f94c36c57fd40546a28fe"
+    },
+    {
+      "path": "public/founder-portraits/yc-jinko-yc-founder-2758814.jpg",
+      "bytes": 12867,
+      "sha256": "5230397bc7e1a89ac303b6c8fddfe3426c4a1307684124171751bf20897fa8fb"
+    },
+    {
+      "path": "public/founder-portraits/yc-kailash-labs-yc-founder-2326582.jpg",
+      "bytes": 9809,
+      "sha256": "cff0efaf3d31d7e357afe38cf9a687c2baf0e267f20d83926bd06c90704c4478"
+    },
+    {
+      "path": "public/founder-portraits/yc-kairos-health-yc-founder-2064089.jpg",
+      "bytes": 10258,
+      "sha256": "50eca866ece8b08e682622c8c48a0b55cb84f6ab4fd2163fbe7870aad3c75703"
+    },
+    {
+      "path": "public/founder-portraits/yc-kairos-health-yc-founder-2414502.jpg",
+      "bytes": 14878,
+      "sha256": "bd14fd9a23bf2dab221be7d61486aa07c822e447a93853385888bb2e2aa63963"
+    },
+    {
+      "path": "public/founder-portraits/yc-kairos-health-yc-founder-3126375.jpg",
+      "bytes": 11707,
+      "sha256": "d0e7f267c19e9212a304901a2a9190756c0a4295c66bb3d5df4583860eeda0bd"
+    },
+    {
+      "path": "public/founder-portraits/yc-kairos-health-yc-founder-3686279.jpg",
+      "bytes": 8339,
+      "sha256": "5d8dc96db894034095673273b3a48c40d3982f9d04d78eb3d40e56c18c7ecf10"
+    },
+    {
+      "path": "public/founder-portraits/yc-kairox-systems-yc-founder-3801968.jpg",
+      "bytes": 12522,
+      "sha256": "28e175611e392b9315b13b81c4cfbf974cf61021dbbb87d605984c936ab540da"
+    },
+    {
+      "path": "public/founder-portraits/yc-kairox-systems-yc-founder-3814524.jpg",
+      "bytes": 16851,
+      "sha256": "56d768a45358f9e378864e6487087084d92a729748c713c1d5a6e160c9fa5cd1"
+    },
+    {
+      "path": "public/founder-portraits/yc-kairox-systems-yc-founder-3828163.jpg",
+      "bytes": 14549,
+      "sha256": "b92b6dbe2365e67f945d38f93256d437f6b07a77f3d7dbff97675b888718d0b4"
+    },
+    {
+      "path": "public/founder-portraits/yc-keres-yc-founder-4191532.jpg",
+      "bytes": 13916,
+      "sha256": "257ce5f07264a33848f2f8ca45ad4ea89dba45eda864e36413d19e7d2620c681"
+    },
+    {
+      "path": "public/founder-portraits/yc-keres-yc-founder-4193367.jpg",
+      "bytes": 9032,
+      "sha256": "e29bad53b68088905e4bf3f735bd0dedbac825bb1c824873285f3231f83ff552"
+    },
+    {
+      "path": "public/founder-portraits/yc-kiwi-yc-founder-1678005.jpg",
+      "bytes": 11250,
+      "sha256": "6de1f4081d806455e8b0e0de5961196579bfa51d2e21cc90a3e321417211dc46"
+    },
+    {
+      "path": "public/founder-portraits/yc-kiwi-yc-founder-454513.jpg",
+      "bytes": 9928,
+      "sha256": "418722de6442b65bd711b9de22945a10a2faeb659f3187905390cc013fec4518"
+    },
+    {
+      "path": "public/founder-portraits/yc-lantern-ai-yc-founder-3085542.jpg",
+      "bytes": 10067,
+      "sha256": "4575b96c70cfc29422c0a745ff9f1e21e2c05f8d33bf4d88632a1762c1be9506"
+    },
+    {
+      "path": "public/founder-portraits/yc-lantern-ai-yc-founder-409305.jpg",
+      "bytes": 15045,
+      "sha256": "fc2aad4cba7f073575ccdfae85f835c48348ce0850fa605cd5b8fcab864bed33"
+    },
+    {
+      "path": "public/founder-portraits/yc-lark-2-yc-founder-3433862.jpg",
+      "bytes": 9335,
+      "sha256": "42bd5bff9a7a263c56b46cabfd263a07ecc1552c3a636e71a8904dd1842f9fdb"
+    },
+    {
+      "path": "public/founder-portraits/yc-lark-2-yc-founder-3950020.jpg",
+      "bytes": 15562,
+      "sha256": "21a5a6136eed166c7f45383488bf325759216e7fadc1508b7a864b150426640b"
+    },
+    {
+      "path": "public/founder-portraits/yc-libra-robotics-yc-founder-2782328.jpg",
+      "bytes": 11522,
+      "sha256": "fbf19dc01c94e8ab17249e7f337a7afa31f78169ad999736bfb41065e35886e1"
+    },
+    {
+      "path": "public/founder-portraits/yc-libra-robotics-yc-founder-3178817.jpg",
+      "bytes": 10287,
+      "sha256": "6e5ac0281cf457e7180de89a8114e0513ea7c6cd25803641385b0da6cd7fe09f"
+    },
+    {
+      "path": "public/founder-portraits/yc-light-anchor-yc-founder-396406.jpg",
+      "bytes": 13567,
+      "sha256": "a7aaa7f0334e24db9e4083a095b692b0bc98f099abe823763ea5d77f6ba570c0"
+    },
+    {
+      "path": "public/founder-portraits/yc-liquid-energy-yc-founder-211481.jpg",
+      "bytes": 15925,
+      "sha256": "3beed178116ef344430a1113cb273a6a692168a47efe15c034f45f386a3101b9"
+    },
+    {
+      "path": "public/founder-portraits/yc-liquid-energy-yc-founder-3675596.jpg",
+      "bytes": 16494,
+      "sha256": "1ab06661f0c4e14cff07eaeaa2dab1067bb338eb0d9159ebd5ea4d60f5e1e433"
+    },
+    {
+      "path": "public/founder-portraits/yc-liquid-energy-yc-founder-3679461.jpg",
+      "bytes": 23376,
+      "sha256": "22d7f44d627695297b68e2b9b084130026920f6df003679258dbaeb666fcf95e"
+    },
+    {
+      "path": "public/founder-portraits/yc-lux-foods-yc-founder-4029961.jpg",
+      "bytes": 6486,
+      "sha256": "68763207d1782cf1a4a943b944cf4ac1f4030e880c4b6c52ce3a9280b0f4dabd"
+    },
+    {
+      "path": "public/founder-portraits/yc-lyon-yc-founder-1690305.jpg",
+      "bytes": 20199,
+      "sha256": "0794d86a13a8570f492570f28c3c3d22ed3fb3bd4d5b1c76da52f42e58ac6b44"
+    },
+    {
+      "path": "public/founder-portraits/yc-lyon-yc-founder-4301042.jpg",
+      "bytes": 8679,
+      "sha256": "dbdda43bb69781fffdd8283c9c71da90480f2b0539e79b1a51dcd1414fb49e8b"
+    },
+    {
+      "path": "public/founder-portraits/yc-mantle-machines-yc-founder-1159251.jpg",
+      "bytes": 9975,
+      "sha256": "60b962311e37cbb10e8603d9386df15741e4a05520c7c5857e5514a2d0aa1cde"
+    },
+    {
+      "path": "public/founder-portraits/yc-mantle-machines-yc-founder-3268116.jpg",
+      "bytes": 11983,
+      "sha256": "142fb6e471cd911cdb69fe191727c581172d3b6879c999eecfb2d139b93638a5"
+    },
+    {
+      "path": "public/founder-portraits/yc-melty-gg-yc-founder-3401761.jpg",
+      "bytes": 9024,
+      "sha256": "c8858b3f17b5f6f1f723513723d29eb1add3a3d3794c247c73f0c75940395b9f"
+    },
+    {
+      "path": "public/founder-portraits/yc-metalcraft-yc-founder-29407.jpg",
+      "bytes": 15054,
+      "sha256": "3928174a939b158c785b8278ce7ff6b497bfae149118c68a8479f5ff2081f114"
+    },
+    {
+      "path": "public/founder-portraits/yc-metalcraft-yc-founder-3809162.jpg",
+      "bytes": 15277,
+      "sha256": "9c5e4bb55de5e4bca7cc09d6fa77c9b2aa912dc1fd4fd77d8d2773203ae1f0d9"
+    },
+    {
+      "path": "public/founder-portraits/yc-micora-yc-founder-1408286.jpg",
+      "bytes": 11309,
+      "sha256": "e35175136f46bac82f7ecae0c509645b6de507d847179295b639d69ef50fa0f4"
+    },
+    {
+      "path": "public/founder-portraits/yc-micora-yc-founder-3916660.jpg",
+      "bytes": 16704,
+      "sha256": "dc627feab906e66fca85623c86690fd074c96e97de9946e15de4db26588ff00e"
+    },
+    {
+      "path": "public/founder-portraits/yc-micora-yc-founder-4235384.jpg",
+      "bytes": 10470,
+      "sha256": "7696b10e8eefac679e6c8f0a8daf45a9d01e74a9eac38d6a5e516e9d8dbc8ccd"
+    },
+    {
+      "path": "public/founder-portraits/yc-mirrors-yc-founder-2651108.jpg",
+      "bytes": 4952,
+      "sha256": "39dd19b7a82695b7c4d572edadf6331f40392335c1ee648a9f1c62717d8164ba"
+    },
+    {
+      "path": "public/founder-portraits/yc-mirrors-yc-founder-3174410.jpg",
+      "bytes": 22798,
+      "sha256": "cb66009dcaff6c5065aefbe61cc9c1e1b329331a899b339a6a79788608557e92"
+    },
+    {
+      "path": "public/founder-portraits/yc-mnemonic-labs-yc-founder-3993735.jpg",
+      "bytes": 16422,
+      "sha256": "c107e7bad416a2c2103b24cf309c4593546e324087c56ddcce64ed2fb09fa488"
+    },
+    {
+      "path": "public/founder-portraits/yc-mnemonic-labs-yc-founder-852204.jpg",
+      "bytes": 18907,
+      "sha256": "b894f649e1ecf8be63a1650594e99eb714405bef893b55134bcf051575daffc3"
+    },
+    {
+      "path": "public/founder-portraits/yc-munito-ai-yc-founder-2088690.jpg",
+      "bytes": 16584,
+      "sha256": "b4c07eaad5716e07117e2ae3846fa28c1b1afb8cf289201fa330597231faafe2"
+    },
+    {
+      "path": "public/founder-portraits/yc-native-yc-founder-1927747.jpg",
+      "bytes": 6751,
+      "sha256": "ebd0b8a027e06ce6b989f2f0b9f509d747300b145f8fff92b9f35d85970c61dc"
+    },
+    {
+      "path": "public/founder-portraits/yc-native-yc-founder-1927795.jpg",
+      "bytes": 9925,
+      "sha256": "5a6052800f35dbce7f6de0d46e0e056e814b2a5cfa3b44b2e01132ab11fde70f"
+    },
+    {
+      "path": "public/founder-portraits/yc-native-yc-founder-2244185.jpg",
+      "bytes": 9295,
+      "sha256": "96206a601f9389facab877a1b9ed8ab48a44a6e1ea84c4da1de5c8eb3b294359"
+    },
+    {
+      "path": "public/founder-portraits/yc-neomatter-yc-founder-1374397.jpg",
+      "bytes": 11334,
+      "sha256": "2dc2772e897f076ba8694b5b6e7c8b9d47d6072fffe00f84303bd922dd0becbf"
+    },
+    {
+      "path": "public/founder-portraits/yc-neomatter-yc-founder-1633544.jpg",
+      "bytes": 12399,
+      "sha256": "d7230415c61712a4cc91f6439015c8e5a338abc80850cc26fc4e3a9f2652d733"
+    },
+    {
+      "path": "public/founder-portraits/yc-nines-yc-founder-1033991.jpg",
+      "bytes": 13597,
+      "sha256": "0889bf123c2ad7ef368cd06fef577f9070a16893f62393d8bf5a2c2bb78a061b"
+    },
+    {
+      "path": "public/founder-portraits/yc-nines-yc-founder-659497.jpg",
+      "bytes": 13461,
+      "sha256": "f6b573236aaf8ab2bb01f0c26f652a5db5c3851828eed3fb5e5ed19aae0bf58d"
+    },
+    {
+      "path": "public/founder-portraits/yc-nitroduck-yc-founder-2808867.jpg",
+      "bytes": 15250,
+      "sha256": "5dbe6c600e9bcfbae35c42f7f149b13e940da6d7358deacdf5002eb48631e458"
+    },
+    {
+      "path": "public/founder-portraits/yc-nitroduck-yc-founder-2851389.jpg",
+      "bytes": 38382,
+      "sha256": "3508d871a011014a6203b608301a6caf56746abb929a54c1eb917afb9f024831"
+    },
+    {
+      "path": "public/founder-portraits/yc-nitroduck-yc-founder-2959701.jpg",
+      "bytes": 12097,
+      "sha256": "7ad5e07a3b84aa9a96d74482d1efa79b693595d4bbcd95f44dbe79234e2de040"
+    },
+    {
+      "path": "public/founder-portraits/yc-nodus-compute-yc-founder-1792661.jpg",
+      "bytes": 9761,
+      "sha256": "63f21730c01a4fb6de2a6378e25a9253baefcd834dcde3ce5c9d83c6b0f20bce"
+    },
+    {
+      "path": "public/founder-portraits/yc-nodus-compute-yc-founder-2410885.jpg",
+      "bytes": 21563,
+      "sha256": "818f95eaadc78ffd4c29f5fa1e2d29211fe5ffeb846f495f2d658a82e3c97fc5"
+    },
+    {
+      "path": "public/founder-portraits/yc-nxtcure-labs-yc-founder-2627237.jpg",
+      "bytes": 8988,
+      "sha256": "3a15e27d6fa4ac94ba849c440ca63ae50890cf5bcad9fe7fc5a1fe9d1304adb3"
+    },
+    {
+      "path": "public/founder-portraits/yc-oasive-yc-founder-2395902.jpg",
+      "bytes": 18135,
+      "sha256": "682fe4d9bbc3a1b63a2751b6a2d8f550572e83065577c0776eccf8c4aaad700c"
+    },
+    {
+      "path": "public/founder-portraits/yc-obia-yc-founder-2619707.jpg",
+      "bytes": 7509,
+      "sha256": "9a1b9c9a89717b84c611a8d52097bb726b435252c39fb43a72b81337adfa0991"
+    },
+    {
+      "path": "public/founder-portraits/yc-obia-yc-founder-2939014.jpg",
+      "bytes": 11132,
+      "sha256": "4576af4e0747c7b43715627edb44c1c9395b5065877d2814a9de7b87dfb9e9ed"
+    },
+    {
+      "path": "public/founder-portraits/yc-obsessiondb-yc-founder-1006862.jpg",
+      "bytes": 9656,
+      "sha256": "4ec02fe32400c4953d12b499d4cd5bfb62215f5080e4e133c9542299154c9fbd"
+    },
+    {
+      "path": "public/founder-portraits/yc-obsessiondb-yc-founder-364520.jpg",
+      "bytes": 13351,
+      "sha256": "acc89dc411abaac8656e5f7311af7bba84d3dfc921b5ebd9565cddf8997b6b30"
+    },
+    {
+      "path": "public/founder-portraits/yc-obsessiondb-yc-founder-3960852.jpg",
+      "bytes": 25893,
+      "sha256": "9f2764a78f8841e888f1cd3f76ab7f4698962a0383b03185ee506175f7adcb79"
+    },
+    {
+      "path": "public/founder-portraits/yc-odin-robotics-yc-founder-3340308.jpg",
+      "bytes": 7133,
+      "sha256": "5d35e345fa4a3bda429f7c50eabddd9b459ccbb722350c377a212e33e630b81d"
+    },
+    {
+      "path": "public/founder-portraits/yc-odin-robotics-yc-founder-3760526.jpg",
+      "bytes": 11643,
+      "sha256": "f70ef0bb352bb51ed60a46729076bcb1fea2d43e91fe3f1bf6d07f640c98f570"
+    },
+    {
+      "path": "public/founder-portraits/yc-open-actuation-yc-founder-1253977.jpg",
+      "bytes": 10704,
+      "sha256": "99ea65f4623eb8799d3892bf83f828f2f85b4b38cc1c0ea408b80454eaee6d0f"
+    },
+    {
+      "path": "public/founder-portraits/yc-opencrawl-yc-founder-3222420.jpg",
+      "bytes": 17919,
+      "sha256": "5b6d2861a195fcd2bbd451147258a898b21fac520a73b40239d2ff3cb12df777"
+    },
+    {
+      "path": "public/founder-portraits/yc-opencrawl-yc-founder-497538.jpg",
+      "bytes": 9133,
+      "sha256": "aad6f2bb5ff55000eaea91c1bb5623181a2f0fdca48286d04cd074aff9a86e44"
+    },
+    {
+      "path": "public/founder-portraits/yc-openhack-yc-founder-318539.jpg",
+      "bytes": 9756,
+      "sha256": "05f765e6466bf6243d25c81b6416087c5f361568594b35a0700f95ed30b93c4f"
+    },
+    {
+      "path": "public/founder-portraits/yc-openlake-technologies-yc-founder-1781887.jpg",
+      "bytes": 10107,
+      "sha256": "d4b96ef67bfbdd3d0c67f9adc5308ed882839c4ae6d847b51271899e0e61869c"
+    },
+    {
+      "path": "public/founder-portraits/yc-openscaffold-yc-founder-2584915.jpg",
+      "bytes": 10528,
+      "sha256": "f8353b005302ab2c21057816cbe6279a92c49d745de1811db578b85fc19679a1"
+    },
+    {
+      "path": "public/founder-portraits/yc-openscaffold-yc-founder-2797579.jpg",
+      "bytes": 18945,
+      "sha256": "b977b6dd4afbc2d2522b6fb3630dd41a0436d201b7ed7fdaef96b3e7ba2e7310"
+    },
+    {
+      "path": "public/founder-portraits/yc-opera-yc-founder-1203077.jpg",
+      "bytes": 15009,
+      "sha256": "e4dc4f9f2e03e13325cd00afbffd45c5cc42cff379b3507da59f0a4c948872e3"
+    },
+    {
+      "path": "public/founder-portraits/yc-opera-yc-founder-3843970.jpg",
+      "bytes": 12956,
+      "sha256": "50244c167f151414de6e2d600526a2deca344719a3c8d19db4e8b275264f3ccf"
+    },
+    {
+      "path": "public/founder-portraits/yc-orca-aerospace-yc-founder-2936461.jpg",
+      "bytes": 5154,
+      "sha256": "8c3a56adb1f7f5abab4adb132c732f341b930697c24c30c571889c3dce9a5b7d"
+    },
+    {
+      "path": "public/founder-portraits/yc-orca-aerospace-yc-founder-4003515.jpg",
+      "bytes": 6095,
+      "sha256": "995e77c7cbf2f06b0566db200b561b969cc8f2883b159019f59a84ee4763647b"
+    },
+    {
+      "path": "public/founder-portraits/yc-ordo-labs-yc-founder-1765148.jpg",
+      "bytes": 23813,
+      "sha256": "120b9a6ddc62c6f8bec4b91e3652eca0122526aca1a91939d00458c76bab4e47"
+    },
+    {
+      "path": "public/founder-portraits/yc-ordo-labs-yc-founder-3352553.jpg",
+      "bytes": 9525,
+      "sha256": "85c1f41b8cc4895f375f56feee29e9008882f914dee94f66b45257917e11eb8d"
+    },
+    {
+      "path": "public/founder-portraits/yc-ordo-labs-yc-founder-3366294.jpg",
+      "bytes": 14160,
+      "sha256": "1177e1c60773215a10eba67d2d87cef46564b6c53118bf370f0562741b46d641"
+    },
+    {
+      "path": "public/founder-portraits/yc-organizely-yc-founder-2969147.jpg",
+      "bytes": 43143,
+      "sha256": "376e0058b614d01b9021316c26254d70b7bf9c7252ebf5ca84b1fe0cc03028f8"
+    },
+    {
+      "path": "public/founder-portraits/yc-organizely-yc-founder-2980932.jpg",
+      "bytes": 10199,
+      "sha256": "903d2441f74954fa17874a1b82d438c1f4f8ee38dd440be789cd7b1f2b08176b"
+    },
+    {
+      "path": "public/founder-portraits/yc-orgo-yc-founder-1335153.jpg",
+      "bytes": 13666,
+      "sha256": "644e88f3836334369aabf075dd6c8103619bcd27a1a14c9486872609476ba59f"
+    },
+    {
+      "path": "public/founder-portraits/yc-orgo-yc-founder-1351160.jpg",
+      "bytes": 12496,
+      "sha256": "e72fd31f92c3e6c88e0b8a4c826cc3f0224366a1d11fb8cf28a927fd4793764f"
+    },
+    {
+      "path": "public/founder-portraits/yc-orgo-yc-founder-3656742.jpg",
+      "bytes": 5643,
+      "sha256": "2b44a71c3c3859198659d0787124d0ea949378a970365fdd9e87eb6ee1208697"
+    },
+    {
+      "path": "public/founder-portraits/yc-oro-ai-yc-founder-1611976.jpg",
+      "bytes": 12650,
+      "sha256": "e56c005cfc4d36e37a5c5175decc980ae8a8a9e05f96f9983cbe161cf9735444"
+    },
+    {
+      "path": "public/founder-portraits/yc-oro-ai-yc-founder-3911452.jpg",
+      "bytes": 7872,
+      "sha256": "61b4b1d529fa24caae1b085f25c7302bb1c2d2a5d201433f14d75a1abf59ce89"
+    },
+    {
+      "path": "public/founder-portraits/yc-outworld-labs-yc-founder-3727308.jpg",
+      "bytes": 7401,
+      "sha256": "21d12500ccc326d4683bc154492de9b9b5971b2c7f60c65f638ee7f537c75adb"
+    },
+    {
+      "path": "public/founder-portraits/yc-outworld-labs-yc-founder-3924082.jpg",
+      "bytes": 16752,
+      "sha256": "ba6fe1eac4ddbb06d3b3686c443e832bd0a6fe747104c81310b8849bed4e2445"
+    },
+    {
+      "path": "public/founder-portraits/yc-papaya-yc-founder-2135001.jpg",
+      "bytes": 9839,
+      "sha256": "e88fd1a151527958d02d4dd09c35a72c3d4dfe5e21e0eb9d3b7d55a8c1c2776c"
+    },
+    {
+      "path": "public/founder-portraits/yc-papaya-yc-founder-3166801.jpg",
+      "bytes": 12200,
+      "sha256": "51298aa22be94245a73d91c5108135fd438362fa69d4dd1c44200077d2cc05d0"
+    },
+    {
+      "path": "public/founder-portraits/yc-papaya-yc-founder-48440.jpg",
+      "bytes": 11956,
+      "sha256": "ff7151aff00abee52d0ec6bf7e83529d84241fdf560cfe88b2c3c3650d786a99"
+    },
+    {
+      "path": "public/founder-portraits/yc-particularity-yc-founder-1197548.jpg",
+      "bytes": 20250,
+      "sha256": "756c118154e0f53c00769d2718119f00ebbf560cc9dd2b25a5334664dfaccb6c"
+    },
+    {
+      "path": "public/founder-portraits/yc-particularity-yc-founder-927340.jpg",
+      "bytes": 10484,
+      "sha256": "854f8e7e72edf63859bc3650c9e5d98aa3037543f75efbb3d4b2e39f8821a9e3"
+    },
+    {
+      "path": "public/founder-portraits/yc-perceptual-labs-yc-founder-1018569.jpg",
+      "bytes": 14077,
+      "sha256": "d8386915a81b6c4533e9aa93849b4a13f79de7dc3b4385e3a1940b0b236a7c47"
+    },
+    {
+      "path": "public/founder-portraits/yc-perceptual-labs-yc-founder-308334.jpg",
+      "bytes": 13852,
+      "sha256": "fd048f191c824dbfcf67064edfcdf637f5cef8f63d0f17b0365affaaaa1f2d08"
+    },
+    {
+      "path": "public/founder-portraits/yc-peritai-yc-founder-1996169.jpg",
+      "bytes": 17227,
+      "sha256": "ab186e3dba6df51feccebc6f675e540058ace22cb5e2dae3df4c2bff94b1212a"
+    },
+    {
+      "path": "public/founder-portraits/yc-peritai-yc-founder-3416920.jpg",
+      "bytes": 17222,
+      "sha256": "6bcaffc1de89a0ed9aef9dc245aaa2402f952fbe86c4735dfeda6a54ab730b3d"
+    },
+    {
+      "path": "public/founder-portraits/yc-petrichor-yc-founder-3617571.jpg",
+      "bytes": 20776,
+      "sha256": "555baaab1b5b84e8d9a52b756eba069b92f3ad799b2aa81f33d5c6658dbc3574"
+    },
+    {
+      "path": "public/founder-portraits/yc-petrichor-yc-founder-3624555.jpg",
+      "bytes": 12092,
+      "sha256": "7c103269330e56b5ad4fa07eee189b64420d1f93689917388c15016fdc191b02"
+    },
+    {
+      "path": "public/founder-portraits/yc-phone-harness-yc-founder-2048642.jpg",
+      "bytes": 13660,
+      "sha256": "2322aebc263caa80fe6e02015fbdb667ca90c71cb941b2acc9fdb996f832ebbf"
+    },
+    {
+      "path": "public/founder-portraits/yc-plek-ai-yc-founder-2500498.jpg",
+      "bytes": 11284,
+      "sha256": "0ae3c3d52124f310b8246652a6fba0050aca9a02502acbaebabac4a37d645490"
+    },
+    {
+      "path": "public/founder-portraits/yc-ploid-yc-founder-2606122.jpg",
+      "bytes": 14035,
+      "sha256": "13903d6af6f5c0ed5356b48bb1940b10cd224a216b2d31557c94f51ba86092c8"
+    },
+    {
+      "path": "public/founder-portraits/yc-ploid-yc-founder-3200378.jpg",
+      "bytes": 31912,
+      "sha256": "df145fc4044be60b23e953d25a9078c80bd25be9ac656764a60a80c13123bc71"
+    },
+    {
+      "path": "public/founder-portraits/yc-plover-labs-yc-founder-1445382.jpg",
+      "bytes": 28574,
+      "sha256": "375573ee0e8249a8d1b274091a82630cb967358dac15fd090954ce03c7c40505"
+    },
+    {
+      "path": "public/founder-portraits/yc-plover-labs-yc-founder-997867.jpg",
+      "bytes": 9033,
+      "sha256": "93457e7474f483331373e197ad8bb3a0bce04c37ecf888edc1790551c45cd4c0"
+    },
+    {
+      "path": "public/founder-portraits/yc-pomerado-yc-founder-2657756.jpg",
+      "bytes": 18576,
+      "sha256": "bc8545291c7a3fc0575281e6984805aa04d635cdb7ecc6694482d03aac7bd947"
+    },
+    {
+      "path": "public/founder-portraits/yc-pomerado-yc-founder-4166436.jpg",
+      "bytes": 25894,
+      "sha256": "1b6ccb641bee1330e19226fa3240c5dc254036e8baf65265b43022df713dd58d"
+    },
+    {
+      "path": "public/founder-portraits/yc-praxis-yc-founder-1081032.jpg",
+      "bytes": 17443,
+      "sha256": "4bd9fbaa9dca24e6be8733cf8f5d0f0b31be37b8223bc579496b8c601761e76c"
+    },
+    {
+      "path": "public/founder-portraits/yc-praxis-yc-founder-2657898.jpg",
+      "bytes": 8338,
+      "sha256": "ca21273f83aae5560d9b7e98a3400e2b221a308d29ad2993b8d9c5b75eadc9c9"
+    },
+    {
+      "path": "public/founder-portraits/yc-preload-yc-founder-2592358.jpg",
+      "bytes": 18492,
+      "sha256": "af262cc8738d7600f7d3498033a58ab75770bed308f1602decb76e9cceccf98c"
+    },
+    {
+      "path": "public/founder-portraits/yc-preload-yc-founder-3611501.jpg",
+      "bytes": 15641,
+      "sha256": "514332f29f96769827abc88700c0fb397c610031717c1fcb02d55029a18bf643"
+    },
+    {
+      "path": "public/founder-portraits/yc-preload-yc-founder-381888.jpg",
+      "bytes": 8848,
+      "sha256": "d912fc47372795ed09e41162700e04449bd619125ce40831d84aec6848034acc"
+    },
+    {
+      "path": "public/founder-portraits/yc-reason-machines-yc-founder-1868530.jpg",
+      "bytes": 8199,
+      "sha256": "53f45a250d64a26d64ca68f7ca612f271cfc16074911a378a67990b13617925d"
+    },
+    {
+      "path": "public/founder-portraits/yc-reason-machines-yc-founder-3131989.jpg",
+      "bytes": 5992,
+      "sha256": "6df618de3fe1199fe253b06274b91d51025a728c33e7b7ea9a17dfb2ad72785c"
+    },
+    {
+      "path": "public/founder-portraits/yc-sintropix-yc-founder-3532201.jpg",
+      "bytes": 6336,
+      "sha256": "d9b5cf1b1ef06442556a009af96cc8bfdd0bd79ab9d4dc71acc6ed0d1ca19120"
+    },
+    {
+      "path": "public/founder-portraits/yc-telamont-yc-founder-3169754.jpg",
+      "bytes": 22037,
+      "sha256": "c927333b4b3029d109821a2b9b7a2affd8d07dc280a00215856583956f189798"
+    },
+    {
+      "path": "public/founder-portraits/yc-theseus-robotics-yc-founder-4027568.jpg",
+      "bytes": 14927,
+      "sha256": "e102d0048380b124cc687f7a7e1bd9ee7f1e6fd74bff4d478ff7aaff1a301cbf"
+    },
+    {
+      "path": "public/exhibitor-art/0security.png",
+      "bytes": 104528,
+      "sha256": "48e10a56f6ce372c0d01bdf50571d8e3ecf781a580e70acf44155cc95151ecf0"
+    },
+    {
+      "path": "public/exhibitor-art/acyclic.png",
+      "bytes": 101753,
+      "sha256": "6af18bd38d399af3aa004252e3cc034b9df2bc9d00c7b61bda0822f4da7b83c1"
+    },
+    {
+      "path": "public/exhibitor-art/adalat-ai.png",
+      "bytes": 1322044,
+      "sha256": "85e4f8aa8120f63a61f994017e3ec9a2bf89acc96f07809aff928b08b4d2d73b"
+    },
+    {
+      "path": "public/exhibitor-art/adsideai.png",
+      "bytes": 572160,
+      "sha256": "09bb822b687bad90d464e6c1a2ac3b971ddafcfb38c053fc7b06b90dac7dd06c"
+    },
+    {
+      "path": "public/exhibitor-art/agent-37.png",
+      "bytes": 75483,
+      "sha256": "8010e43a971d03712aad6772e1f1a8f0ea3582e36b1554f044ac3f8175c59aa6"
+    },
+    {
+      "path": "public/exhibitor-art/agent-relay.png",
+      "bytes": 122623,
+      "sha256": "a0a3308b677a2b22109545d64cc651bda906f8bf92a6d79f591c86237143e06d"
+    },
+    {
+      "path": "public/exhibitor-art/ageospatial.png",
+      "bytes": 844575,
+      "sha256": "bfcb344836c053f4ed38b5f2051d5a300c4416a8317cca4892e965628c3a29a3"
+    },
+    {
+      "path": "public/exhibitor-art/aikido-technologies.png",
+      "bytes": 426041,
+      "sha256": "81acd7f0e39b7dd1d398825a03f562e4465e2651d4463a323e064a3a9f203931"
+    },
+    {
+      "path": "public/exhibitor-art/ailit.png",
+      "bytes": 458982,
+      "sha256": "713357112cbf154a42f6dab677768eae20442a972fb58f1dac0e20c94685068c"
+    },
+    {
+      "path": "public/exhibitor-art/alkera-ai.png",
+      "bytes": 344836,
+      "sha256": "d927709f0be368874df61cb77487f31d02fe19ded03145fd42c7e22af423d30c"
+    },
+    {
+      "path": "public/exhibitor-art/altair-health.png",
+      "bytes": 415233,
+      "sha256": "4ecade55d6f618a1f996e25f0a05325a1def486e9ea1fe7026009b7718cdd5ae"
+    },
+    {
+      "path": "public/exhibitor-art/ample-computer.png",
+      "bytes": 96633,
+      "sha256": "9cca06bc9d9d622f8e426fe5bdd07ba1bef37c7c506ed55264b7a452981776f6"
+    },
+    {
+      "path": "public/exhibitor-art/antimattr.png",
+      "bytes": 112924,
+      "sha256": "4b2562c782eb32cc2f91e9660dad0259bebbd0edc1ad34d6c54b32374b73e8c8"
+    },
+    {
+      "path": "public/exhibitor-art/antropi-robotics.png",
+      "bytes": 439706,
+      "sha256": "ff54d5c581227782c3fe5f14be083205b7d76077ffc18ab03ea88ba2b8b9d404"
+    },
+    {
+      "path": "public/exhibitor-art/anyalpha.png",
+      "bytes": 639913,
+      "sha256": "1d552898b6e566ad88bfd2aa6db375d602a0685c55024b2f46c73f2cd8399746"
+    },
+    {
+      "path": "public/exhibitor-art/anywhere.png",
+      "bytes": 472973,
+      "sha256": "37e221be569f27bd69335812335fd6b1ba1c5ca85b051258e9aac99f3c70cca7"
+    },
+    {
+      "path": "public/exhibitor-art/applied-kinetics.png",
+      "bytes": 680951,
+      "sha256": "a1fdba639e59e0d366c72945509ead959dcd930ea968f343446c01c9e96017ac"
+    },
+    {
+      "path": "public/exhibitor-art/archangel-health.png",
+      "bytes": 916268,
+      "sha256": "e8a8923e8a2d04676b6e82e2257cfec3bc968d81394a9b60c9fe87aeb1a420b3"
+    },
+    {
+      "path": "public/exhibitor-art/archgen-labs.png",
+      "bytes": 107893,
+      "sha256": "3bffcc3989aac5db053fc1fc7549c3c2523e120a358191a8f8808af9742968d3"
+    },
+    {
+      "path": "public/exhibitor-art/armorer-labs.png",
+      "bytes": 112196,
+      "sha256": "d552055fb7c2f16a39a3260298a62250b98a4d77e64d8c4c5c91bd7fcfc8f9df"
+    },
+    {
+      "path": "public/exhibitor-art/asakana.png",
+      "bytes": 729497,
+      "sha256": "d016f9418febc06b365a72ebdf4f9a17ee74c5d2435bca01662fcbae5b45b2c5"
+    },
+    {
+      "path": "public/exhibitor-art/ascenix.png",
+      "bytes": 920779,
+      "sha256": "19d0692e9f55f1d5af83b6ec646f113fbef36cf4aa389478e0e1ff49d8ac337e"
+    },
+    {
+      "path": "public/exhibitor-art/asim-group.png",
+      "bytes": 1661002,
+      "sha256": "8687a1d713a042447df85429d3c085e5a2bc70f1285b3103787ac3d374ba6eb9"
+    },
+    {
+      "path": "public/exhibitor-art/aucert.png",
+      "bytes": 270661,
+      "sha256": "9aa71fbd997c1a3da8a8efbc681ca206084c79572a3407e89e5814659d17d2de"
+    },
+    {
+      "path": "public/exhibitor-art/audora.png",
+      "bytes": 2755014,
+      "sha256": "dad2def346c28c0add71b995b50ec2112c47aa18f89bb8844088636c0c52767b"
+    },
+    {
+      "path": "public/exhibitor-art/aviern.png",
+      "bytes": 84586,
+      "sha256": "58e17bfc955a69eee143aaee095867fef692e4247c37d68bd4e45a18d2f64e50"
+    },
+    {
+      "path": "public/exhibitor-art/avout.png",
+      "bytes": 2368633,
+      "sha256": "fff7a3f632ce6b92c5a2163ef1beeec885539282895482ffe1880787a83ec2d2"
+    },
+    {
+      "path": "public/exhibitor-art/axiomat.png",
+      "bytes": 288506,
+      "sha256": "c4c657d986917c11921ca0db9799187e5245730f1e695deda7958ee1fa7026fd"
+    },
+    {
+      "path": "public/exhibitor-art/axonnic.png",
+      "bytes": 114335,
+      "sha256": "6b42b1f9fd5dc8c1e9c7f7554bbf49e97c14ca5c376c2a6a6f4bf553d99897dd"
+    },
+    {
+      "path": "public/exhibitor-art/bayworks.png",
+      "bytes": 1950628,
+      "sha256": "29fc9838b88f27f62589372c8825e372651d3d7accf85e17b7bbf3a2ae5038f9"
+    },
+    {
+      "path": "public/exhibitor-art/biodelivera.png",
+      "bytes": 551607,
+      "sha256": "3eb1e660f3484192414c0d2e2dadbf8ccd4577b35f76e426b7258d8c45c98e7d"
+    },
+    {
+      "path": "public/exhibitor-art/biomes.png",
+      "bytes": 98254,
+      "sha256": "812925143aafe3b46cf2b2f2c72a2c5f2b12476f6cc8df291981037dc2704a2b"
+    },
+    {
+      "path": "public/exhibitor-art/blinka.png",
+      "bytes": 1026140,
+      "sha256": "4f9698c9113cfb34d2111b589a73c015f8769d4d3334a6acfebc929ca2037fc8"
+    },
+    {
+      "path": "public/exhibitor-art/boat.png",
+      "bytes": 288241,
+      "sha256": "6d8c3c94a0bb17728aa9b8e954d61eb4c0145a9764634a7b5b1977713efb6564"
+    },
+    {
+      "path": "public/exhibitor-art/boxesdev.png",
+      "bytes": 1025105,
+      "sha256": "68707b7a6126d3964d6be7d40d3ab1bcfa1aa8e21570941ba1c6174d996d959f"
+    },
+    {
+      "path": "public/exhibitor-art/byteask.png",
+      "bytes": 148487,
+      "sha256": "d6193f8eb44639a1c1aa76552743c48a14795ab036800ed4dfb1c8b5396b63e0"
+    },
+    {
+      "path": "public/exhibitor-art/caladh.png",
+      "bytes": 1293147,
+      "sha256": "e66cc0d73c112b86ef20d7fb614f950c47852c47fe0a43a13070c8a44998375c"
+    },
+    {
+      "path": "public/exhibitor-art/canos.png",
+      "bytes": 730746,
+      "sha256": "10e8cf8915ff9453b642040758d03a81ba73ec419ce76f71a038be86f2bfb37c"
+    },
+    {
+      "path": "public/exhibitor-art/capveon.png",
+      "bytes": 401295,
+      "sha256": "ecd77fe6c6f047a45a85d4ff69a541db868f091d122ca1541a1c2e5b9bf30e03"
+    },
+    {
+      "path": "public/exhibitor-art/caveman.png",
+      "bytes": 171405,
+      "sha256": "cf060f3940da90133154e3de458006ebccc0f57df3f666b188eee6029f762c9d"
+    },
+    {
+      "path": "public/exhibitor-art/central-blue.png",
+      "bytes": 777059,
+      "sha256": "303ee69dab5bcdf59cfad0e3c290ca5f702eac02b4a13d2f581d776aaeefbc1f"
+    },
+    {
+      "path": "public/exhibitor-art/cesara.png",
+      "bytes": 938005,
+      "sha256": "35624aca13249d10a56cf4a11fa5ccf703a53b185d835b7f7031027cb4bcc0c4"
+    },
+    {
+      "path": "public/exhibitor-art/championeffect-inc.png",
+      "bytes": 157588,
+      "sha256": "2aa103ee7d51f8b7da1fbe8ecf4ee229d0903b47ede3ac675516ec2b3cd59a7a"
+    },
+    {
+      "path": "public/exhibitor-art/chempilotai.png",
+      "bytes": 1206940,
+      "sha256": "f020cd8060d1e2935f3bd743454e1cf68c4c99f5de6703db1ae5b16d14aef344"
+    },
+    {
+      "path": "public/exhibitor-art/claimkit.png",
+      "bytes": 172270,
+      "sha256": "1b8944b3b2d96b524c87984560bd3f86a93f5d485c75bbafcf94d248cfdd3dcf"
+    },
+    {
+      "path": "public/exhibitor-art/clean.png",
+      "bytes": 310223,
+      "sha256": "8af2526e20f0946e23c22cf908872557293b82445aadf16a341a12f547ac081c"
+    },
+    {
+      "path": "public/exhibitor-art/collar.png",
+      "bytes": 293084,
+      "sha256": "fd50dcab015a15b2087cd5ecd8e770e72db89d15573be3e304522c48855474d4"
+    },
+    {
+      "path": "public/exhibitor-art/composal.png",
+      "bytes": 467615,
+      "sha256": "1cd675478dabba3d041fd4de4ebed1e479b2265312500a2e309f531498295a4e"
+    },
+    {
+      "path": "public/exhibitor-art/confetti.png",
+      "bytes": 126188,
+      "sha256": "c2c262c82c0dac4ae9ba44d4873100d170963bbbd81a88d266a625c195f5b5c6"
+    },
+    {
+      "path": "public/exhibitor-art/constor.png",
+      "bytes": 312303,
+      "sha256": "da636b11477133dfef0876fa16db38246776c818ac75cf9ad46a952b6cec0d7d"
+    },
+    {
+      "path": "public/exhibitor-art/contourholdings.png",
+      "bytes": 680752,
+      "sha256": "35aea642e5af9bbc490508ccd753bc7f5892f1cfb626e88dbe920d31c5930b93"
+    },
+    {
+      "path": "public/exhibitor-art/conus.png",
+      "bytes": 285240,
+      "sha256": "a407e1173bf562b0a9f3ca142feb6d257d36b15f61ee829a28cc9f9d1295831f"
+    },
+    {
+      "path": "public/exhibitor-art/covera.png",
+      "bytes": 138543,
+      "sha256": "36238827aedff3a32aa8aae715b3c2804e1823e616e32bda2fc3a0251c7b052f"
+    },
+    {
+      "path": "public/exhibitor-art/cyclon.png",
+      "bytes": 1662136,
+      "sha256": "366c792861524b26c01368eacf5610cec22068285f0dba2347b3ac2425a53bc8"
+    },
+    {
+      "path": "public/exhibitor-art/databuddy.png",
+      "bytes": 219491,
+      "sha256": "7de1bb9db6095154446e6896c721fa8a9c7343e808418aff5f309f16d10137c7"
+    },
+    {
+      "path": "public/exhibitor-art/decent-com.png",
+      "bytes": 853507,
+      "sha256": "7c5b3b38a1dd81caf84cb386620f41b1867b0b2572e122604a5d59675be2e907"
+    },
+    {
+      "path": "public/exhibitor-art/deepmark.png",
+      "bytes": 159184,
+      "sha256": "08f6881d3792af3846c2804172fcf08436b384550ca321990001111d2664b67f"
+    },
+    {
+      "path": "public/exhibitor-art/degla-inc.png",
+      "bytes": 1917475,
+      "sha256": "34627dfaa4036caf61fe3b96f07a51518bb0d91f84173e297a6f16b492f96686"
+    },
+    {
+      "path": "public/exhibitor-art/deploy.png",
+      "bytes": 1590787,
+      "sha256": "c1be04d3f6a306b7fdfe250dfbdfd5ab302be486e3f63f2410219a4e7e84eb10"
+    },
+    {
+      "path": "public/exhibitor-art/dreamscale-labs.png",
+      "bytes": 398859,
+      "sha256": "9aa87e202fb7e7087770c56fdffa38cbaa3103a314b2b65c9691fec66c17bf27"
+    },
+    {
+      "path": "public/exhibitor-art/dualizer.png",
+      "bytes": 242323,
+      "sha256": "17f81a11a42b262fb1070cdc3f1d594369f576eb682345ef4a13408c5fd69388"
+    },
+    {
+      "path": "public/exhibitor-art/dydema.png",
+      "bytes": 461639,
+      "sha256": "232b12c511439c17fdf8c5f504179dbf6c7f72ea8e3f1e7d68808a1a87e67390"
+    },
+    {
+      "path": "public/exhibitor-art/elimentary.png",
+      "bytes": 193195,
+      "sha256": "1fa490d9e5d38cdbfd2d5a4f732a11d6e4dea97d6daf68b0e61bb82010f6e38e"
+    },
+    {
+      "path": "public/exhibitor-art/elithia.png",
+      "bytes": 382538,
+      "sha256": "5d5ea57bcf32b96c71cec4b40a22199501b4dd6964e55cec4f8b66d8e412a4a3"
+    },
+    {
+      "path": "public/exhibitor-art/epsilab-com.png",
+      "bytes": 266126,
+      "sha256": "c165786f207aaabc87ab94f21106cdc998e6e38001380761a6b42a35ec4d4b82"
+    },
+    {
+      "path": "public/exhibitor-art/ergodex-ai.png",
+      "bytes": 145045,
+      "sha256": "17cedc45081faebffd61a6cd44a25af62176fa42c7aa56c1cad49267a39463b4"
+    },
+    {
+      "path": "public/exhibitor-art/ernd.png",
+      "bytes": 958688,
+      "sha256": "654891c7e22b648cb5305ff3cc29a5c7bf2dc0c96e29a4483367a303d933c834"
+    },
+    {
+      "path": "public/exhibitor-art/evardi.png",
+      "bytes": 76384,
+      "sha256": "5bea36648b67787c468f55916af70e760923d03595a06bda284a4576ba7849df"
+    },
+    {
+      "path": "public/exhibitor-art/everyapp.png",
+      "bytes": 75973,
+      "sha256": "0153372a04b6482460f989f4b06b607bb8fe3f26f9bf277bb87684adb1d357ec"
+    },
+    {
+      "path": "public/exhibitor-art/evident-machines.png",
+      "bytes": 75195,
+      "sha256": "03dfbb91a7fa5df1fcf6d5f2a4e40933d4710740d5c6eabfa3ca7e70df384146"
+    },
+    {
+      "path": "public/exhibitor-art/faraday.png",
+      "bytes": 250884,
+      "sha256": "bb0840d6ed95dd1ebf2b9d8a759219e50cdf36d38114197da8e8789ddb165f69"
+    },
+    {
+      "path": "public/exhibitor-art/fire-wallet.png",
+      "bytes": 896727,
+      "sha256": "36769975d6c651b91ed3b990b5b3a13848108956928d8ac22f6652927e7a009d"
+    },
+    {
+      "path": "public/exhibitor-art/flashdrive.png",
+      "bytes": 137750,
+      "sha256": "b37f9b444b3e7ce4da890afb74d45fd62c1f545dd3fbb08a9222c209f6605543"
+    },
+    {
+      "path": "public/exhibitor-art/fleety.png",
+      "bytes": 896425,
+      "sha256": "fce6eea387db9d848af168473b70e833061c7d1d1409666bddc94782d61e683f"
+    },
+    {
+      "path": "public/exhibitor-art/foreshadow-industries.png",
+      "bytes": 512662,
+      "sha256": "2588e061ccd3d3fc782c90b3ab9add7294d1c6309da87cd65c5c3bdb98d11289"
+    },
+    {
+      "path": "public/exhibitor-art/frontrunner.png",
+      "bytes": 534024,
+      "sha256": "e592f212636fd5c85a59a540dfb98298f234e8cc43289d8076cbcaf054e82f71"
+    },
+    {
+      "path": "public/exhibitor-art/gatherhq.png",
+      "bytes": 274822,
+      "sha256": "fcdbaca3292128d4ad99702069b76be9a46ff8b07ecba3cbfebb3e999443593d"
+    },
+    {
+      "path": "public/exhibitor-art/godhands.png",
+      "bytes": 118076,
+      "sha256": "8bd3f27b4220f0dcb61a481c3f84c3de0a225ea060d612b2a83c7bf65c9a1805"
+    },
+    {
+      "path": "public/exhibitor-art/gradon.png",
+      "bytes": 497949,
+      "sha256": "1b0256ab273008a1559d86f9a8e033820baf0a4798563b214c9bb6b415f208ee"
+    },
+    {
+      "path": "public/exhibitor-art/graphide.png",
+      "bytes": 312543,
+      "sha256": "5258540a882e2da55a45753c0c3d81ca3948c2972007a995ed9e2513b8b3ce8c"
+    },
+    {
+      "path": "public/exhibitor-art/graypass.png",
+      "bytes": 389177,
+      "sha256": "6d7957cbbe79c6f8d9200c83453ee291b15cac54c30ba43a287200b4b573a083"
+    },
+    {
+      "path": "public/exhibitor-art/grep-ai.png",
+      "bytes": 172989,
+      "sha256": "accb643deaf4ee4bd0846a8a1dd8ee89032836775862f74e8ab57996aa6402f4"
+    },
+    {
+      "path": "public/exhibitor-art/habu.png",
+      "bytes": 273583,
+      "sha256": "988979f4d3070c2c15aa1b278745252a4b82b65c82d5bf15bd556942e7dab94e"
+    },
+    {
+      "path": "public/exhibitor-art/halmos-labs.png",
+      "bytes": 34002,
+      "sha256": "0500c086460abf68c9019a5df56f11d41e3783dc2ec7a8f94df8f5a728afab0c"
+    },
+    {
+      "path": "public/exhibitor-art/helios-intelligence.png",
+      "bytes": 673493,
+      "sha256": "a90c748657bfc5793f2b2adecbefa9b80feb0ba47f9332e44f9d824268e5a253"
+    },
+    {
+      "path": "public/exhibitor-art/hemlock.png",
+      "bytes": 480552,
+      "sha256": "52965d89998a99f2993cc973f43b717ac551c6e680d3bdfa42f263d44d23342e"
+    },
+    {
+      "path": "public/exhibitor-art/herdr.png",
+      "bytes": 703963,
+      "sha256": "c88ecc97e19fcfde6a5028b2f442f3f47d7bcf15bfc2c7b662e1df5236f980f9"
+    },
+    {
+      "path": "public/exhibitor-art/hesper-ai.png",
+      "bytes": 418256,
+      "sha256": "aab5f9705b602b340faf24daec37b70035ba9983c9b3a2c4ccde0d5c208a836a"
+    },
+    {
+      "path": "public/exhibitor-art/hickory-and-company.png",
+      "bytes": 418815,
+      "sha256": "c97c8064b5d3b28c18b2453b4ef1ebd07969f7a4a39d021a1e29b64e883c1d77"
+    },
+    {
+      "path": "public/exhibitor-art/hillstar.png",
+      "bytes": 101407,
+      "sha256": "3bb48d20d2b754cead3d996b1963421d3b035318ff552c78750538d3c853d3c7"
+    },
+    {
+      "path": "public/exhibitor-art/hopper.png",
+      "bytes": 729351,
+      "sha256": "1fde04a38f7117be94072e8ca62b22cab90866fde8c37c7c89c06473f3057021"
+    },
+    {
+      "path": "public/exhibitor-art/horizontal.png",
+      "bytes": 84070,
+      "sha256": "62cd303b7b979549056fe224880e520d7ade3d3b01057b5a6d5c8888a2f677c7"
+    },
+    {
+      "path": "public/exhibitor-art/hue.png",
+      "bytes": 24005,
+      "sha256": "67be071229409fce24bee3d8da43a80602eeeb95c1d27218fea852433b8e6b64"
+    },
+    {
+      "path": "public/exhibitor-art/hundred.png",
+      "bytes": 224164,
+      "sha256": "92c40499ee703bfb19c8e08aea8559efcf37e3215e5b25a0b46ea4910c85561e"
+    },
+    {
+      "path": "public/exhibitor-art/hyperbench.png",
+      "bytes": 176507,
+      "sha256": "f10fb0866ddb94d1cc12ae0f7b4c67be3e43aacf65b1b2d3bf778a7228abac4d"
+    },
+    {
+      "path": "public/exhibitor-art/ignition-benefits.png",
+      "bytes": 248993,
+      "sha256": "a5deaea0b3db4759cf5967ed2aef72ffdd2e1fb425497135988e94a7fff166ac"
+    },
+    {
+      "path": "public/exhibitor-art/index-law.png",
+      "bytes": 99322,
+      "sha256": "906f37e5d77ed0960da235ca9e6c64e2a60690dfac900f76fa434f1a213d19b0"
+    },
+    {
+      "path": "public/exhibitor-art/inflection-space-systems.png",
+      "bytes": 900819,
+      "sha256": "0793db7a7e8607ba8afcb94131b052fa5232627ab448dea553dd4476a742eaa1"
+    },
+    {
+      "path": "public/exhibitor-art/invertix.png",
+      "bytes": 1835059,
+      "sha256": "048ef42142d4395ac71e95688bb1d6c7bbf7c73da64417b4b8a7660266459c45"
+    },
+    {
+      "path": "public/exhibitor-art/isoquant.png",
+      "bytes": 902320,
+      "sha256": "450e1fade31ac4159e8df4fcaf3ffada3ceaa0309d238f498d787db682124a87"
+    },
+    {
+      "path": "public/exhibitor-art/jinko.png",
+      "bytes": 801906,
+      "sha256": "26657fda73830ec00c3b251daa9d21e1ca08e20d76bd26fa1f0420410b01d728"
+    },
+    {
+      "path": "public/exhibitor-art/kailash-labs.png",
+      "bytes": 165049,
+      "sha256": "7955941b65181ed76a2de79b5d792c6bf67c8944a6b57e10fc3399c4f7e2c008"
+    },
+    {
+      "path": "public/exhibitor-art/kairos-health.png",
+      "bytes": 799474,
+      "sha256": "cc40cfbfe6df2661514c95039b865dfe72417a6ee51b79603f92f15a7835d8f0"
+    },
+    {
+      "path": "public/exhibitor-art/kairox-systems.png",
+      "bytes": 504636,
+      "sha256": "3d39914079c5d9898862481a8e99c5e8493331dda1fec92d9808d6088f3bdefa"
+    },
+    {
+      "path": "public/exhibitor-art/kanopy.png",
+      "bytes": 9789,
+      "sha256": "82e1ac08a5db7a6dcd49d6656266268a47f98dc3069e4eed12bc95577b911922"
+    },
+    {
+      "path": "public/exhibitor-art/keres.png",
+      "bytes": 122870,
+      "sha256": "9405c179f6c2971ace84692d414b79572e08b40d21a136bad15765661ade6ce7"
+    },
+    {
+      "path": "public/exhibitor-art/kiwi.png",
+      "bytes": 82589,
+      "sha256": "8cf3065d8cf8bda9b4eebf949a01aedb6550dbbf47cc5f50111b860d385a4b2b"
+    },
+    {
+      "path": "public/exhibitor-art/lantern-ai.png",
+      "bytes": 484713,
+      "sha256": "db791e714fe042ce8c91dbe4da60776052465c66d41c644a0263be80d467620e"
+    },
+    {
+      "path": "public/exhibitor-art/lark-2.png",
+      "bytes": 111067,
+      "sha256": "883bb63664ee0efa21b46b0af502b2fbe1e13d32caeef8784dd8ad952a08c077"
+    },
+    {
+      "path": "public/exhibitor-art/letter-dev.png",
+      "bytes": 540014,
+      "sha256": "6e5656e30213fce3d2f68283e8347f26582187d33acc45408df6ae02c122e560"
+    },
+    {
+      "path": "public/exhibitor-art/libra-robotics.png",
+      "bytes": 472339,
+      "sha256": "4ef31f1daf7902874a6990d5aed26758b7704d7aca6f9aeb8339294339b1472d"
+    },
+    {
+      "path": "public/exhibitor-art/light-anchor.png",
+      "bytes": 87691,
+      "sha256": "9e0d7aae87198a5274482b86b5ceaeb4f2ddb9bd3b6a195f1604602bbfb50556"
+    },
+    {
+      "path": "public/exhibitor-art/limnion.png",
+      "bytes": 191020,
+      "sha256": "9b9de011ff8924d61221babac875b2d096d008910cb154a8fd708e543e632065"
+    },
+    {
+      "path": "public/exhibitor-art/liquid-energy.png",
+      "bytes": 444258,
+      "sha256": "dad4da7ff34a435d2d6a669d014b217535c8642700d45d1b31fa9fce1f004e46"
+    },
+    {
+      "path": "public/exhibitor-art/lux-foods.png",
+      "bytes": 423487,
+      "sha256": "4168699671a4d2c66acdd4d1c5ef95b29d1e6957eb0f44890a7d0bc8575d776e"
+    },
+    {
+      "path": "public/exhibitor-art/lyon.png",
+      "bytes": 86845,
+      "sha256": "bd271a67d45d21818b7167a0346fe2afebca8c753211c2d87c6e5c39edb553fd"
+    },
+    {
+      "path": "public/exhibitor-art/mantle-machines.png",
+      "bytes": 412954,
+      "sha256": "a2693ec5cb148bc3d3ed415e14f646018e81e359863566f606d3c85ba2a28a4b"
+    },
+    {
+      "path": "public/exhibitor-art/maritime.png",
+      "bytes": 242271,
+      "sha256": "2a94eefff708db26d899950446be71ce99bd073f1095f9e82e7d39904bd98590"
+    },
+    {
+      "path": "public/exhibitor-art/melty-gg.png",
+      "bytes": 637971,
+      "sha256": "08b3dc8a5b475d25d13f12fb802e1bd9e8e4a87707081e0e3a5032fc8ba00509"
+    },
+    {
+      "path": "public/exhibitor-art/metalcraft.png",
+      "bytes": 94636,
+      "sha256": "1046eaaa301b559d4f532f2567aa36803c2054f97f095e1ef6bbbf3cded2b012"
+    },
+    {
+      "path": "public/exhibitor-art/micora.png",
+      "bytes": 774830,
+      "sha256": "2a6557f36dba83f6c0bec90a4eb55e611f9b01cd2b488a7bf6e92d928b9d46c1"
+    },
+    {
+      "path": "public/exhibitor-art/mirrors.png",
+      "bytes": 421115,
+      "sha256": "afb8428d7b1ebf7452a01036001d0dba765f4d9f80591c1a10c39b4e1661473d"
+    },
+    {
+      "path": "public/exhibitor-art/mnemonic-labs.png",
+      "bytes": 333480,
+      "sha256": "aaed6090137a3d19ae26e74526093de98b49a87dfc374a4d4fbb08e75f79df47"
+    },
+    {
+      "path": "public/exhibitor-art/munito-ai.png",
+      "bytes": 1068561,
+      "sha256": "879eaf6aa9a3ee8cb18cb0abf17fad78478cac4d0f9a00206f66d9ef1a707203"
+    },
+    {
+      "path": "public/exhibitor-art/native.png",
+      "bytes": 970144,
+      "sha256": "4fb8746b64a0567c833f64a0a1cb34088aa3201d0da4cdd60b85db199264dbc8"
+    },
+    {
+      "path": "public/exhibitor-art/neomatter.png",
+      "bytes": 214202,
+      "sha256": "4defc800fa2e0134b0d31732c63b6ba5c8c6c443814ab45751c884cdda40d042"
+    },
+    {
+      "path": "public/exhibitor-art/nines.png",
+      "bytes": 1070663,
+      "sha256": "faf0c26a077e73665cc1f3c996727da97260affdfa0b498339e94cd5ef9f78c1"
+    },
+    {
+      "path": "public/exhibitor-art/nitroduck.png",
+      "bytes": 485257,
+      "sha256": "3ef84a2e9e9dfd3b816bad9a69696fd4c312b5c8999335b64ef12967c1eff182"
+    },
+    {
+      "path": "public/exhibitor-art/nodus-compute.png",
+      "bytes": 1077048,
+      "sha256": "d64c07189bdd74f3cb8ecd4f0ff681e4dd94220bc32924e4117577f062de4f09"
+    },
+    {
+      "path": "public/exhibitor-art/nxtcure-labs.png",
+      "bytes": 275895,
+      "sha256": "d2bd6dba47f711745b4ebd2b7f74b17c196fcd98f58f5124767fecb5ac56f940"
+    },
+    {
+      "path": "public/exhibitor-art/oasive.png",
+      "bytes": 194421,
+      "sha256": "c9484274c3507385b392acaee4ad86f4630b8ea423cf4999af84826a3639965e"
+    },
+    {
+      "path": "public/exhibitor-art/obia.png",
+      "bytes": 946472,
+      "sha256": "c7d467b78dbbf77c6fe4f802ca2676541596a21a032d0f84c86979d6ed420c59"
+    },
+    {
+      "path": "public/exhibitor-art/obsessiondb.png",
+      "bytes": 259300,
+      "sha256": "e134031c8038364e0d0e0c6db7a850a4caa7eff249bf54f9900855102b957408"
+    },
+    {
+      "path": "public/exhibitor-art/odin-robotics.png",
+      "bytes": 346739,
+      "sha256": "e139cf18ba367c775844eb6bdf29ff03e18a0ba26872799eafefe091bce33648"
+    },
+    {
+      "path": "public/exhibitor-art/open-actuation.png",
+      "bytes": 489500,
+      "sha256": "f8e5e1403694d5b43db40774217edb96d57d4d7f809394100f0fb7e05d126dc8"
+    },
+    {
+      "path": "public/exhibitor-art/opencrawl.png",
+      "bytes": 197284,
+      "sha256": "e65610afd41698eca51f495f076a8bdaa83116d2bb3b75c4cb68d36edf306efb"
+    },
+    {
+      "path": "public/exhibitor-art/openhack.png",
+      "bytes": 329681,
+      "sha256": "3fe0bbebf97da9fd55b2ad56471ccf4e26a4a1fb59a351d8e5c82ba5f3969cc0"
+    },
+    {
+      "path": "public/exhibitor-art/openlake-technologies.png",
+      "bytes": 97787,
+      "sha256": "80596cb131beb157edeaaf9541fbdb6ec748efef38395307266e59a3eb0f4abd"
+    },
+    {
+      "path": "public/exhibitor-art/openscaffold.png",
+      "bytes": 37613,
+      "sha256": "ad428568ce0c6efde877d8c2169cd5457b866215ac995cc52d88c496060711d6"
+    },
+    {
+      "path": "public/exhibitor-art/opera.png",
+      "bytes": 417686,
+      "sha256": "9b911140b2e5a62fdff552c6ecce8f6d6e9f51d0eea174f5a5bf80a44e19918e"
+    },
+    {
+      "path": "public/exhibitor-art/orca-aerospace.png",
+      "bytes": 533534,
+      "sha256": "b11e5791bba2b686755fa10f83d2f21d394d67f805f0ad446ec211f7ac0c7c9e"
+    },
+    {
+      "path": "public/exhibitor-art/ordo-labs.png",
+      "bytes": 485298,
+      "sha256": "310bcd6efac951e9fc2036452b7ef105556ccb45a110c4022fc5fc00544b8718"
+    },
+    {
+      "path": "public/exhibitor-art/organizely.png",
+      "bytes": 146593,
+      "sha256": "13f0f386761271a5e7ecbd1ec9d4d7101198821abbaecf42a1198a40002bb6dc"
+    },
+    {
+      "path": "public/exhibitor-art/orgo.png",
+      "bytes": 73495,
+      "sha256": "5d64fb27df639391fe96a74573fdd601f0578fa468066635ad1b6bfa1d59e825"
+    },
+    {
+      "path": "public/exhibitor-art/oro-ai.png",
+      "bytes": 290930,
+      "sha256": "7ee73ee5b730a1f1a493728aa5482c566b792784430df2efded2d412877fe32c"
+    },
+    {
+      "path": "public/exhibitor-art/outworld-labs.png",
+      "bytes": 73314,
+      "sha256": "20a153ace24e484dff314e459cb13eb12ce36b42c7edd149b4710ae6e10ead6c"
+    },
+    {
+      "path": "public/exhibitor-art/papaya.png",
+      "bytes": 204354,
+      "sha256": "d4ca2011a2cfca9c0ed184c6e108b8f00f32df84e2369af0ba14f6339b07cf6c"
+    },
+    {
+      "path": "public/exhibitor-art/particularity.png",
+      "bytes": 139024,
+      "sha256": "74e2d3efc3a557d1ad1b0fba82229c34874c167d4cfe19b5473a3866d4d864ef"
+    },
+    {
+      "path": "public/exhibitor-art/perceptual-labs.png",
+      "bytes": 564724,
+      "sha256": "deebfba1d11ffea19b03d5a1ab99d099a7f62a2aba159f70110a70d782072341"
+    },
+    {
+      "path": "public/exhibitor-art/peritai.png",
+      "bytes": 155981,
+      "sha256": "ade88b4c82bee633271518d208e7cb829e7d989bca8f6e9eda30cf8f9ee94b2f"
+    },
+    {
+      "path": "public/exhibitor-art/petrichor.png",
+      "bytes": 814421,
+      "sha256": "334c29c7a80670ce7b79f71370fbf2dc06923d8e35f8f83813b60fdd13d8b9c2"
+    },
+    {
+      "path": "public/exhibitor-art/phone-harness.png",
+      "bytes": 201511,
+      "sha256": "b06e55500dee9cbbd857a9e23449f6ec343e7f9328d9bb6df0350fa9d711b7d0"
+    },
+    {
+      "path": "public/exhibitor-art/plek-ai.png",
+      "bytes": 1048801,
+      "sha256": "e61302899334e47a1b442e1450cc72f765801bf37a3b67da50bd90fd5d23eed8"
+    },
+    {
+      "path": "public/exhibitor-art/ploid.png",
+      "bytes": 177089,
+      "sha256": "22de3113e53996670d848cecc35bafcd9cf55d69670867b71fecf7bf77dadc0e"
+    },
+    {
+      "path": "public/exhibitor-art/plover-labs.png",
+      "bytes": 51580,
+      "sha256": "e70f46a13248f5ccc5f7171793d4910a046d0df97ae0d8bb9a51fbbaa955333d"
+    },
+    {
+      "path": "public/exhibitor-art/polemos-industries.png",
+      "bytes": 939916,
+      "sha256": "842750fbcfd0c0f4ec5cb117428b492aeb57d61c883f9564d6339f7ab7655525"
+    },
+    {
+      "path": "public/exhibitor-art/pomerado.png",
+      "bytes": 119439,
+      "sha256": "adfed0e9a8d8a1fbfc8102c9e9cc56bcd363083ce702ff978fef904998d5265a"
+    },
+    {
+      "path": "public/exhibitor-art/praxis.png",
+      "bytes": 787160,
+      "sha256": "13775aaef93fa287c439d496895d70556c9f9873eecdb1e086fbdaedc883e8e2"
+    },
+    {
+      "path": "public/exhibitor-art/preload.png",
+      "bytes": 43153,
+      "sha256": "8a3ed7b0e6c2d5b7503e4035a577bc5b8e7f47665031f55a217d3ee2c4fa35f8"
+    },
+    {
+      "path": "public/exhibitor-art/primordiant.png",
+      "bytes": 1487672,
+      "sha256": "5ecffb782bb1ea89000f050f3075764d08b40fdba8c2a7ef94172df226a5b472"
+    },
+    {
+      "path": "public/exhibitor-art/proto.png",
+      "bytes": 266816,
+      "sha256": "9506be26af139b4fe7f1cc8f367d7dc045b131d03aad2c291dc241963c396634"
+    },
+    {
+      "path": "public/exhibitor-art/quippy.png",
+      "bytes": 734501,
+      "sha256": "8913b935ccbc87d72d9be4f2af513ad841aef2ce9c2e1c00e18e716a4325ae70"
+    },
+    {
+      "path": "public/exhibitor-art/quivly-ai.png",
+      "bytes": 1030857,
+      "sha256": "00c16f27b2b8579ae6789086c1143d4bfee228345cc83aa2e2e71c7cf44c4b41"
+    },
+    {
+      "path": "public/exhibitor-art/ratlog.png",
+      "bytes": 52076,
+      "sha256": "4df4ca3e3178a656b4bbf3cbcd2ae598849e6d6e43f616c2b21f37f02639a32b"
+    },
+    {
+      "path": "public/exhibitor-art/ravenphone.png",
+      "bytes": 140918,
+      "sha256": "27619cf8bee2508b0c6864225458c2ac252882a20a0effb7c13e32c3efc44bcf"
+    },
+    {
+      "path": "public/exhibitor-art/reason-machines.png",
+      "bytes": 276894,
+      "sha256": "7ab1230eb1794b663f27b7a5116286b4960874aab70327544b02038e6d00890c"
+    },
+    {
+      "path": "public/exhibitor-art/reconero.png",
+      "bytes": 915405,
+      "sha256": "bb1e71bc3c772eb949c064de85c18aad9ebf6edbf1ef7dad2650fd591ee03e85"
+    },
+    {
+      "path": "public/exhibitor-art/redoubt-insurance.png",
+      "bytes": 197641,
+      "sha256": "38451a6cf5a5bb9cdcf12783b49e2f17faf0960731911d503cbd91687525eec9"
+    },
+    {
+      "path": "public/exhibitor-art/reific.png",
+      "bytes": 95911,
+      "sha256": "07de7a2bea46be51d2ab9d220aa8840417fa019451dde8a4568bcc1978146586"
+    },
+    {
+      "path": "public/exhibitor-art/repovive.png",
+      "bytes": 258131,
+      "sha256": "90ee38ab7f19ee3d1c9b5f8d27ad8c21166e915b8bbf325aa17299c1f900422a"
+    },
+    {
+      "path": "public/exhibitor-art/resin-technologies.png",
+      "bytes": 454434,
+      "sha256": "3e84facea4303a34e31cf75f726a21fe7c90f68d014558f595195305ce5c099c"
+    },
+    {
+      "path": "public/exhibitor-art/rezora-io.png",
+      "bytes": 267058,
+      "sha256": "b67f9c75061262956e5623fbd70a587a842c3edee31e10ce07bad9bdd61c356c"
+    },
+    {
+      "path": "public/exhibitor-art/rhem-labs.png",
+      "bytes": 1317315,
+      "sha256": "ab68c6e89d8f34c77a170d50fd9fc33cc3475118491f6c224605bef48d576719"
+    },
+    {
+      "path": "public/exhibitor-art/rightnow.png",
+      "bytes": 97930,
+      "sha256": "1c8e27fa4e2efa046a5bf7ec789436afb1411717aec92f92264388117694d1af"
+    },
+    {
+      "path": "public/exhibitor-art/rivereditor.png",
+      "bytes": 45516,
+      "sha256": "af4154863068c4bfec6b9be9e2647afa68449e4e14c1a7d9787020cfaf4da9de"
+    },
+    {
+      "path": "public/exhibitor-art/rodeo-robotics.png",
+      "bytes": 577702,
+      "sha256": "53a953bee25f5a3f49643e405e042c08e4d7d6947a49d84e8fa3e472a50af175"
+    },
+    {
+      "path": "public/exhibitor-art/roma.png",
+      "bytes": 78310,
+      "sha256": "6a857b3364efc3eb325bf3e1d467313ec5fd2167121b5982a73e4041971db1dd"
+    },
+    {
+      "path": "public/exhibitor-art/routant.png",
+      "bytes": 133912,
+      "sha256": "b0636ce5f1e75bdb247ee371af165a00abcb20b2e89a6f34b1db711e00962cec"
+    },
+    {
+      "path": "public/exhibitor-art/routerplus.png",
+      "bytes": 265936,
+      "sha256": "b043d5791d3f7dae3a81df90a3062cd32a77394a6fcf4eafbc0031eadf98ccda"
+    },
+    {
+      "path": "public/exhibitor-art/runtime-si.png",
+      "bytes": 108078,
+      "sha256": "616a8fe19f9e6ef06855d6ac7683980267f13ae94e23fcc46ed14c91f4caf144"
+    },
+    {
+      "path": "public/exhibitor-art/ryhla.png",
+      "bytes": 1828092,
+      "sha256": "583a5121194c488d68428fe4a5dd4205852d98ae1074a041933e36cfe79c8c35"
+    },
+    {
+      "path": "public/exhibitor-art/rystic.png",
+      "bytes": 65908,
+      "sha256": "5769fd72a612711479ac7c9ae23f8eb840fcaca5ca8fe8b4cd8dd6027136d16f"
+    },
+    {
+      "path": "public/exhibitor-art/saccade.png",
+      "bytes": 1280002,
+      "sha256": "1ba080564148865d3c0deecef535bb67c2a55bec090af45a26f838699deb75ce"
+    },
+    {
+      "path": "public/exhibitor-art/se3-labs.png",
+      "bytes": 345929,
+      "sha256": "ea6ca7fa4ed60f249fb6dc6b32980e291dd065b879ccc3e133a837cae01bf720"
+    },
+    {
+      "path": "public/exhibitor-art/sentient-os.png",
+      "bytes": 15823,
+      "sha256": "62a486116a120ee8c437c2c8bf240bafbd57b3627302fbae24d61a50536acdcb"
+    },
+    {
+      "path": "public/exhibitor-art/shepherd-robotics.png",
+      "bytes": 536911,
+      "sha256": "852570d48e941d539f0233c5bae7f26ad8d759cbe4bc7373f8646bfa15b3bf8f"
+    },
+    {
+      "path": "public/exhibitor-art/shire-intelligence.png",
+      "bytes": 657524,
+      "sha256": "66cdd7ac81c131c1f9862cf9ebd63550c0b02c4be5b61286aaf1a89043af7bb4"
+    },
+    {
+      "path": "public/exhibitor-art/silica.png",
+      "bytes": 38032,
+      "sha256": "42a198d7becdfd64ba386956dfd4cf2879333a11441f1ff157fadc1c398afe23"
+    },
+    {
+      "path": "public/exhibitor-art/simantic.png",
+      "bytes": 252266,
+      "sha256": "95e2257b8d6205974fae652effaaa9df5f617a2fefcb80825d4f7193f830c720"
+    },
+    {
+      "path": "public/exhibitor-art/simulithic.png",
+      "bytes": 195908,
+      "sha256": "83ba52cd8e153f7b88340bb0cbf6a9202b3f51c56fc71ebd6c8b1a440a3d2ca7"
+    },
+    {
+      "path": "public/exhibitor-art/sinter-systems.png",
+      "bytes": 340750,
+      "sha256": "6bab4f77d2c1351eb03a327088fe167e2b81df7132948cd1d89303099265ccc1"
+    },
+    {
+      "path": "public/exhibitor-art/sintropix.png",
+      "bytes": 224666,
+      "sha256": "60f730f55dc74d521cfbc306d94b00620c16e5fc26b1c387decb89c19e4e4665"
+    },
+    {
+      "path": "public/exhibitor-art/sona8.png",
+      "bytes": 308605,
+      "sha256": "0ac6f8e4b4ccbb6800b737d189cb4cf78e9e03e34a72d229048fef33a68a8f78"
+    },
+    {
+      "path": "public/exhibitor-art/spacesheep.png",
+      "bytes": 176502,
+      "sha256": "bfdacc312338b38b9b6f3b720a0025a40ea7b01dd9b1fe0b01b3ac9d3e30717c"
+    },
+    {
+      "path": "public/exhibitor-art/spine.png",
+      "bytes": 750808,
+      "sha256": "51673583ebd99a1fb76a672dbcc76e38dfc7fa99e6af368e9e392d862dd8bfd8"
+    },
+    {
+      "path": "public/exhibitor-art/stacktrace.png",
+      "bytes": 544760,
+      "sha256": "784af5b6437948935480def8e307f9fa9e411e35c004c32cb81a3d8f63307960"
+    },
+    {
+      "path": "public/exhibitor-art/stasis.png",
+      "bytes": 773420,
+      "sha256": "814b6f3ffbb417fba5a311f92f4f4565cbdad953f6a736b0e4e6992e9e9efceb"
+    },
+    {
+      "path": "public/exhibitor-art/streamline-systems.png",
+      "bytes": 645504,
+      "sha256": "ac89a53d070e6757dc96a359f81592392f3fa52ef7a5932f1dd4725c975dc5e0"
+    },
+    {
+      "path": "public/exhibitor-art/summer-engine.png",
+      "bytes": 279004,
+      "sha256": "0674c16afb1534892a4f7348284e7fa6ff75bcecdf3ff3a3357102d8fc7f939e"
+    },
+    {
+      "path": "public/exhibitor-art/super-powers-mobility-spm.png",
+      "bytes": 1048461,
+      "sha256": "2c848833fc69d383eaae1850177a22b7f0d1a4b76d3fd1e7ff7b84b8cc9e9883"
+    },
+    {
+      "path": "public/exhibitor-art/superserve.png",
+      "bytes": 160407,
+      "sha256": "d4e1e61e0b070ba55aa69e2057125746deeb6d687b437544a9423ea7a51b8d52"
+    },
+    {
+      "path": "public/exhibitor-art/sutrix.png",
+      "bytes": 316098,
+      "sha256": "c26c4bbff254d986ca9a2f819a712f828cf5f247b05a0f5b286eb3e3e482ff88"
+    },
+    {
+      "path": "public/exhibitor-art/synara.png",
+      "bytes": 806890,
+      "sha256": "a811f67c35978ca2dfd0cee4180eb323546932290d35ab1938417e572241bf4f"
+    },
+    {
+      "path": "public/exhibitor-art/taanai.png",
+      "bytes": 2227375,
+      "sha256": "9c0b4914520748119f111285517214235ed8fc54816d533376c791feb28035ee"
+    },
+    {
+      "path": "public/exhibitor-art/talos-us.png",
+      "bytes": 1269723,
+      "sha256": "e790e7e5dd530bc8e1d4b1de22241674a23a92349b501b712188c6afa7ef0526"
+    },
+    {
+      "path": "public/exhibitor-art/telamont.png",
+      "bytes": 919987,
+      "sha256": "8f535c62167d3b4290f5ffc4e0e6ea7e76e42b8551aba7e343ccf87aa1fb6e12"
+    },
+    {
+      "path": "public/exhibitor-art/the-agentic-data-co.png",
+      "bytes": 331729,
+      "sha256": "840f556d254244a638f347630e67ea4c2479ec70aff4ef6fcf04ffada76bbf8a"
+    },
+    {
+      "path": "public/exhibitor-art/the-company-company.png",
+      "bytes": 322314,
+      "sha256": "f9d076eea4eaf702143965b18a3a8bd954778194d06c65bcc91a322747b3c932"
+    },
+    {
+      "path": "public/exhibitor-art/the-subvocal-company.png",
+      "bytes": 952928,
+      "sha256": "486b7e2408086a84efaeb56a360e449434563c5f5d6768e9dcaecf29594c68b6"
+    },
+    {
+      "path": "public/exhibitor-art/theo.png",
+      "bytes": 119416,
+      "sha256": "26aad8844f900dfa0da47bbe4aa22a94031c6231d0d03dd4854929a0e0e2face"
+    },
+    {
+      "path": "public/exhibitor-art/theseus-robotics.png",
+      "bytes": 1115209,
+      "sha256": "9c1201cc59907318339cec2d98c218557f1d58a498d660456b2c8c7a9ff7b672"
+    },
+    {
+      "path": "public/exhibitor-art/tilion.png",
+      "bytes": 403925,
+      "sha256": "b013e18b6f548fe513ab3f2e363cbe924bc3661b7510fb5c052ed3f941fe5090"
+    },
+    {
+      "path": "public/exhibitor-art/tilo.png",
+      "bytes": 793114,
+      "sha256": "05e7208c5d9d9bc68b1a5ec559863b41606e25cefa5e8ce5d2a6c804f4e9671a"
+    },
+    {
+      "path": "public/exhibitor-art/tire-swing.png",
+      "bytes": 334890,
+      "sha256": "a2c982b6cf07bfa7a6b7d203ed857e554df51ae89a6f1af0e573a84ddace8c94"
+    },
+    {
+      "path": "public/exhibitor-art/topos.png",
+      "bytes": 104881,
+      "sha256": "6e4c156e98f2fbef8593d0f64c4dfff50badaed4f131d8c2f11285dfd18e53ba"
+    },
+    {
+      "path": "public/exhibitor-art/trepo.png",
+      "bytes": 344802,
+      "sha256": "aee0bb0e9303f3a08894d78884c456741e28c7081c0245aade533c4b739e7d4f"
+    },
+    {
+      "path": "public/exhibitor-art/truemile.png",
+      "bytes": 719576,
+      "sha256": "d6d628c4456150d4d73b83b5ecb65b4baa1ec4b44742e1abb6aa20401778f1e1"
+    },
+    {
+      "path": "public/exhibitor-art/trylatent.png",
+      "bytes": 468914,
+      "sha256": "9920be114aa825f44913f9e1a16440ae8ea6db7464cc1b43806d1a5ead727675"
+    },
+    {
+      "path": "public/exhibitor-art/twentyfour26.png",
+      "bytes": 122901,
+      "sha256": "11f2438f8d5320210e86bb2fa335771c129cba48e27c6748afc45fda85be5260"
+    },
+    {
+      "path": "public/exhibitor-art/useforward.png",
+      "bytes": 4038266,
+      "sha256": "73f071f4757dc53238acf3087dc50648977fed0ee9554e997f78b5cafc36e127"
+    },
+    {
+      "path": "public/exhibitor-art/useterse.png",
+      "bytes": 187329,
+      "sha256": "d90f3ea6ae79a98617396820a27464504478370279f333ae602ea9972563ddcf"
+    },
+    {
+      "path": "public/exhibitor-art/uxduck.png",
+      "bytes": 522835,
+      "sha256": "694414a936339fac874e05aba4ce0c83ad0caf248cd8f4252df86b75948875b5"
+    },
+    {
+      "path": "public/exhibitor-art/veeza-ai.png",
+      "bytes": 693557,
+      "sha256": "a0a3730b46f37cc09691749e92d449ced2b21e8c97da75f6bb7110456fbbc8ec"
+    },
+    {
+      "path": "public/exhibitor-art/verdun.png",
+      "bytes": 1486722,
+      "sha256": "4dfe178bf6aba7960f51ef22852c509922a9830332617c7fbbba57d11825146f"
+    },
+    {
+      "path": "public/exhibitor-art/verno.png",
+      "bytes": 358227,
+      "sha256": "529e693cfc6a662a27e100624834da21c3c33412a31e9dea3d2e1404b00ac1ae"
+    },
+    {
+      "path": "public/exhibitor-art/versine.png",
+      "bytes": 374247,
+      "sha256": "5e4751349f5641559e3c76a76ccdecaa4f78b45f9e40900e3a5a5f649548b02b"
+    },
+    {
+      "path": "public/exhibitor-art/vexo.png",
+      "bytes": 948866,
+      "sha256": "e696c4f10e08953b539578c09f6c9f46dfa69d8798287bd719445be3ec128d71"
+    },
+    {
+      "path": "public/exhibitor-art/viraj-aero.png",
+      "bytes": 264071,
+      "sha256": "faf3d8406743867ca5dd81af5f28163d1c5ce60fa13dc841a4dcf02b56d29ded"
+    },
+    {
+      "path": "public/exhibitor-art/volaren.png",
+      "bytes": 453814,
+      "sha256": "41543c5ba951415af9131810324bbcbfac024fb0eccff538dfe0925a6d9891c7"
+    },
+    {
+      "path": "public/exhibitor-art/vorelios.png",
+      "bytes": 537257,
+      "sha256": "5f4261a85b911b3f087145de3fc0c1db232e156bd9991470d8cb1f639a838087"
+    },
+    {
+      "path": "public/exhibitor-art/vorflux.png",
+      "bytes": 292237,
+      "sha256": "f52c144c0596763ebd62c4def74f39ee64064b25192b9856342f43024fea4868"
+    },
+    {
+      "path": "public/exhibitor-art/vouchwealth.png",
+      "bytes": 389620,
+      "sha256": "828fd529498efbe604a96a0342a60e91ef30cdf5fa87ae96c2412840bb510db2"
+    },
+    {
+      "path": "public/exhibitor-art/voyager.png",
+      "bytes": 371809,
+      "sha256": "5d301f417d19e3ce2e6cbfcabc2ae6967aef1ff4b450577d0b09cc55bd6a08be"
+    },
+    {
+      "path": "public/exhibitor-art/vyra.png",
+      "bytes": 598198,
+      "sha256": "de27ab1884ff55e775e32f566676ce1f3f724cf848be68485ed6a4f0f42e445d"
+    },
+    {
+      "path": "public/exhibitor-art/wingman-law.png",
+      "bytes": 932700,
+      "sha256": "74f80bd186e2c8bdeaec01f96b7a32490f9c331dffa6bc58d14f39b3d870ec0c"
+    },
+    {
+      "path": "public/exhibitor-art/yam.png",
+      "bytes": 940147,
+      "sha256": "53624cbbbe0d6754562f9006e08b7a7b6d63e5e4b2a4115c3bf71a2d024cc3dc"
+    },
+    {
+      "path": "public/project-assets/company-products/raven-phone-front.webp",
+      "bytes": 646368,
+      "sha256": "34b95a07e10ecab6979d38ea77b4dd28414bcf6c952697ea77e9754fbad09d43"
+    },
+    {
+      "path": "public/project-assets/company-products/rodeo-robot-stitch.webp",
+      "bytes": 50928,
+      "sha256": "40620811ba8754f0a6cc8232b871f38395818ac18b9fe1189658a2b2596720b4"
+    },
+    {
+      "path": "public/project-assets/company-products/spm-pek-outputs.webp",
+      "bytes": 54810,
+      "sha256": "d86312e816f41964e95d49b289361bd9c0b0e3dec8d067a4934ba59df25ff19e"
+    },
+    {
+      "path": "public/project-assets/hardware-panels/raven-phone-front.webp",
+      "bytes": 646368,
+      "sha256": "34b95a07e10ecab6979d38ea77b4dd28414bcf6c952697ea77e9754fbad09d43"
+    },
+    {
+      "path": "public/project-assets/hardware-panels/rodeo-robot-stitch.webp",
+      "bytes": 50928,
+      "sha256": "40620811ba8754f0a6cc8232b871f38395818ac18b9fe1189658a2b2596720b4"
+    },
+    {
+      "path": "public/project-assets/hardware-panels/spm-pek-outputs.webp",
+      "bytes": 54810,
+      "sha256": "d86312e816f41964e95d49b289361bd9c0b0e3dec8d067a4934ba59df25ff19e"
+    },
+    {
+      "path": "public/assets/fal/street-rosette.glb",
+      "bytes": 801048,
+      "sha256": "d613c74aa404d2d3241d3fae6ba564c0e9600cdec2ddeff8e6cdbf1188180271"
+    },
+    {
+      "path": "public/assets/station/tbpn-logo.svg",
+      "bytes": 2313,
+      "sha256": "1d1fca5d9592ce41189ed6e83950a712da7519f56e0a9ae02416064161a9835a"
+    },
+    {
+      "path": "public/assets/yc560/cafe-coffee-machine-portable.glb",
+      "bytes": 1212160,
+      "sha256": "0174fb2468a47da824a1b20fa57a34fbc7efcfb7e2a9f0852fb28460630d6280"
+    },
+    {
+      "path": "public/assets/yc560/cafe-tray-return-portable.glb",
+      "bytes": 921628,
+      "sha256": "3829a0c5ec0c6a250340ac8fc8868b897e170ff0bfac8dc5da88e4e96dcb2668"
+    },
+    {
+      "path": "public/assets/yc560/yc-logo-official.ico",
+      "bytes": 7527,
+      "sha256": "402519a37fed7880aea64ce37c210cd32c33be9b468fb2668ffcd6faec51260d"
+    },
+    {
+      "path": "public/assets/yc560/yc-logo-official.png",
+      "bytes": 7505,
+      "sha256": "0d758a75fb08e21fbf29ef3acbd7c25d74d2670e9ea33eba7303f884bd3ea152"
+    },
+    {
+      "path": "public/assets/yc560/yc560-coffee-table-fitted-v01.glb",
+      "bytes": 1398312,
+      "sha256": "afc3b78c61f44b17c2c0a61701a9c2368dcc1cfdf1fbf0ed0a2088eadfd41973"
+    },
+    {
+      "path": "public/assets/yc560/yc560-lounge-sofa-fitted-v01.glb",
+      "bytes": 718180,
+      "sha256": "b988c1c0bee30be0e2a15406d84548134ea7e3ed2f520c6338a842f0fa4f9ba2"
+    }
+  ]
+}

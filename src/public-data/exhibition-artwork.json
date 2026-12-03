@@ -1,0 +1,1678 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "companyId": "0security",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/0security.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/0security",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "acyclic",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/acyclic.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/acyclic",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "adalat-ai",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/adalat-ai.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "adsideai",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/adsideai.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/adsideai",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "agent-37",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/agent-37.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/agent-37",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "agent-relay",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/agent-relay.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/agent-relay",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "ageospatial",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/ageospatial.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/ageospatial",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "aikido-technologies",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/aikido-technologies.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/aikido-technologies",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "ailit",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/ailit.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/ailit",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "alkera-ai",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/alkera-ai.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/alkera-ai",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "altair-health",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/altair-health.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/altair-health",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "ample-computer",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/ample-computer.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/ample-computer",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "antimattr",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/antimattr.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/antimattr",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "antropi-robotics",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/antropi-robotics.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/antropi-robotics",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "anyalpha",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/anyalpha.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/anyalpha",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "anywhere",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/anywhere.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/anywhere",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "applied-kinetics",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/applied-kinetics.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/applied-kinetics",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "archangel-health",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/archangel-health.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/archangel-health",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "archgen-labs",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/archgen-labs.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/archgen-labs",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "armorer-labs",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/armorer-labs.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/armorer-labs",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "asakana",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/asakana.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/asakana",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "ascenix",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/ascenix.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/ascenix",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "asim-group",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/asim-group.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/asim-group",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "aucert",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/aucert.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/aucert",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "audora",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/audora.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/audora",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "aviern",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/aviern.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/aviern",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "avout",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/avout.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/avout",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "axiomat",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/axiomat.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/axiomat",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "axonnic",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/axonnic.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/axonnic",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "bayworks",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/bayworks.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/bayworks",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "biodelivera",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/biodelivera.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/biodelivera",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "biomes",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/biomes.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/biomes",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "blinka",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/blinka.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/blinka",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "boat",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/boat.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/boat",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "boxesdev",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/boxesdev.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/boxesdev",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "byteask",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/byteask.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/byteask",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "caladh",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/caladh.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/caladh",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "canos",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/canos.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/canos",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "capveon",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/capveon.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/capveon",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "caveman",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/caveman.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/caveman",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "central-blue",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/central-blue.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/central-blue",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "cesara",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/cesara.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/cesara",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "championeffect-inc",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/championeffect-inc.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/championeffect-inc",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "chempilotai",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/chempilotai.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/chempilotai",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "claimkit",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/claimkit.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/claimkit",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "clean",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/clean.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/clean",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "collar",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/collar.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/collar",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "composal",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/composal.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/composal",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "confetti",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/confetti.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/confetti",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "constor",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/constor.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/constor",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "contourholdings",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/contourholdings.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/contourholdings",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "conus",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/conus.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/conus",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "covera",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/covera.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/covera",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "cyclon",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/cyclon.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/cyclon",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "databuddy",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/databuddy.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/databuddy",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "decent-com",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/decent-com.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/decent-com",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "deepmark",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/deepmark.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/deepmark",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "degla-inc",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/degla-inc.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/degla-inc",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "deploy",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/deploy.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/deploy",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "dreamscale-labs",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/dreamscale-labs.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/dreamscale-labs",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "dualizer",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/dualizer.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/dualizer",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "dydema",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/dydema.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/dydema",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "elimentary",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/elimentary.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/elimentary",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "elithia",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/elithia.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/elithia",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "epsilab-com",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/epsilab-com.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/epsilab-com",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "ergodex-ai",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/ergodex-ai.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/ergodex-ai",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "ernd",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/ernd.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/ernd",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "evardi",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/evardi.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/evardi",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "everyapp",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/everyapp.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/everyapp",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "evident-machines",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/evident-machines.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/evident-machines",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "faraday",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/faraday.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/faraday",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "fire-wallet",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/fire-wallet.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/fire-wallet",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "flashdrive",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/flashdrive.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/flashdrive",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "fleety",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/fleety.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/fleety",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "foreshadow-industries",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/foreshadow-industries.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/foreshadow-industries",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "frontrunner",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/frontrunner.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/frontrunner",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "gatherhq",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/gatherhq.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/gatherhq",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "godhands",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/godhands.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/godhands",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "gradon",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/gradon.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/gradon",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "graphide",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/graphide.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/graphide",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "graypass",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/graypass.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/graypass",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "grep-ai",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/grep-ai.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/grep-ai",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "habu",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/habu.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/habu",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "halmos-labs",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/halmos-labs.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/halmos-labs",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "helios-intelligence",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/helios-intelligence.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/helios-intelligence",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "hemlock",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/hemlock.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/hemlock",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "herdr",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/herdr.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/herdr",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "hesper-ai",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/hesper-ai.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/hesper-ai",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "hickory-and-company",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/hickory-and-company.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/hickory-and-company",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "hillstar",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/hillstar.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/hillstar",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "hopper",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/hopper.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/hopper",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "horizontal",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/horizontal.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/horizontal",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "hue",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/hue.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/hue",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "hundred",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/hundred.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/hundred",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "hyperbench",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/hyperbench.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/hyperbench",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "ignition-benefits",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/ignition-benefits.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/ignition-benefits",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "index-law",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/index-law.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/index-law",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "inflection-space-systems",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/inflection-space-systems.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/inflection-space-systems",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "invertix",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/invertix.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/invertix",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "isoquant",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/isoquant.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/isoquant",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "jinko",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/jinko.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/jinko",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "kailash-labs",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/kailash-labs.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/kailash-labs",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "kairos-health",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/kairos-health.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/kairos-health",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "kairox-systems",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/kairox-systems.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/kairox-systems",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "kanopy",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/kanopy.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/kanopy",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "keres",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/keres.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/keres",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "kiwi",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/kiwi.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/kiwi",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "lantern-ai",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/lantern-ai.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/lantern-ai",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "lark-2",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/lark-2.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/lark-2",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "letter-dev",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/letter-dev.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/letter-dev",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "libra-robotics",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/libra-robotics.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/libra-robotics",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "light-anchor",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/light-anchor.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/light-anchor",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "limnion",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/limnion.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/limnion",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "liquid-energy",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/liquid-energy.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/liquid-energy",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "lux-foods",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/lux-foods.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/lux-foods",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "lyon",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/lyon.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/lyon",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "mantle-machines",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/mantle-machines.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/mantle-machines",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "maritime",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/maritime.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/maritime",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "melty-gg",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/melty-gg.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/melty-gg",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "metalcraft",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/metalcraft.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/metalcraft",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "micora",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/micora.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/micora",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "mirrors",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/mirrors.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/mirrors",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "mnemonic-labs",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/mnemonic-labs.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/mnemonic-labs",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "munito-ai",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/munito-ai.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/munito-ai",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "native",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/native.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/native",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "neomatter",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/neomatter.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/neomatter",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "nines",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/nines.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/nines",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "nitroduck",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/nitroduck.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/nitroduck",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "nodus-compute",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/nodus-compute.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/nodus-compute",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "nxtcure-labs",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/nxtcure-labs.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/nxtcure-labs",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "oasive",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/oasive.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/oasive",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "obia",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/obia.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/obia",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "obsessiondb",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/obsessiondb.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/obsessiondb",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "odin-robotics",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/odin-robotics.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/odin-robotics",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "open-actuation",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/open-actuation.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/open-actuation",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "opencrawl",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/opencrawl.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/opencrawl",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "openhack",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/openhack.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/openhack",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "openlake-technologies",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/openlake-technologies.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/openlake-technologies",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "openscaffold",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/openscaffold.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/openscaffold",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "opera",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/opera.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/opera",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "orca-aerospace",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/orca-aerospace.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/orca-aerospace",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "ordo-labs",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/ordo-labs.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/ordo-labs",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "organizely",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/organizely.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/organizely",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "orgo",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/orgo.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/orgo",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "oro-ai",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/oro-ai.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/oro-ai",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "outworld-labs",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/outworld-labs.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/outworld-labs",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "papaya",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/papaya.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/papaya",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "particularity",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/particularity.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/particularity",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "perceptual-labs",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/perceptual-labs.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/perceptual-labs",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "peritai",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/peritai.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/peritai",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "petrichor",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/petrichor.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/petrichor",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "phone-harness",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/phone-harness.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/phone-harness",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "plek-ai",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/plek-ai.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/plek-ai",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "ploid",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/ploid.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/ploid",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "plover-labs",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/plover-labs.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/plover-labs",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "polemos-industries",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/polemos-industries.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/polemos-industries",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "pomerado",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/pomerado.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/pomerado",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "praxis",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/praxis.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/praxis",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "preload",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/preload.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/preload",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "primordiant",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/primordiant.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/primordiant",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "proto",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/proto.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/proto",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "quippy",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/quippy.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/quippy",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "quivly-ai",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/quivly-ai.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/quivly-ai",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "ratlog",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/ratlog.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/ratlog",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "ravenphone",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/ravenphone.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/ravenphone",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "reason-machines",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/reason-machines.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/reason-machines",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "reconero",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/reconero.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/reconero",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "redoubt-insurance",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/redoubt-insurance.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/redoubt-insurance",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "reific",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/reific.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/reific",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "repovive",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/repovive.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/repovive",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "resin-technologies",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/resin-technologies.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/resin-technologies",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "rezora-io",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/rezora-io.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/rezora-io",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "rhem-labs",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/rhem-labs.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/rhem-labs",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "rightnow",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/rightnow.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/rightnow",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "rivereditor",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/rivereditor.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/rivereditor",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "rodeo-robotics",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/rodeo-robotics.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/rodeo-robotics",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "roma",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/roma.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/roma",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "routant",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/routant.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/routant",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "routerplus",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/routerplus.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/routerplus",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "runtime-si",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/runtime-si.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/runtime-si",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "ryhla",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/ryhla.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/ryhla",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "rystic",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/rystic.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/rystic",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "saccade",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/saccade.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/saccade",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "se3-labs",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/se3-labs.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/se3-labs",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "sentient-os",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/sentient-os.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/sentient-os",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "shepherd-robotics",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/shepherd-robotics.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/shepherd-robotics",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "shire-intelligence",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/shire-intelligence.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/shire-intelligence",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "silica",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/silica.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/silica",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "simantic",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/simantic.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/simantic",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "simulithic",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/simulithic.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/simulithic",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "sinter-systems",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/sinter-systems.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/sinter-systems",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "sintropix",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/sintropix.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/sintropix",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "sona8",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/sona8.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/sona8",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "spacesheep",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/spacesheep.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/spacesheep",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "spine",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/spine.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/spine",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "stacktrace",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/stacktrace.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/stacktrace",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "stasis",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/stasis.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/stasis",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "streamline-systems",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/streamline-systems.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/streamline-systems",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "summer-engine",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/summer-engine.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/summer-engine",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "super-powers-mobility-spm",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/super-powers-mobility-spm.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/super-powers-mobility-spm",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "superserve",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/superserve.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/superserve",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "sutrix",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/sutrix.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/sutrix",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "synara",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/synara.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/synara",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "taanai",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/taanai.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/taanai",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "talos-us",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/talos-us.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/talos-us",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "telamont",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/telamont.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/telamont",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "the-agentic-data-co",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/the-agentic-data-co.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/the-agentic-data-co",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "the-company-company",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/the-company-company.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/the-company-company",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "the-subvocal-company",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/the-subvocal-company.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/the-subvocal-company",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "theo",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/theo.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/theo",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "theseus-robotics",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/theseus-robotics.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/theseus-robotics",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "tilion",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/tilion.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/tilion",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "tilo",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/tilo.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/tilo",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "tire-swing",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/tire-swing.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/tire-swing",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "topos",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/topos.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/topos",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "trepo",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/trepo.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/trepo",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "truemile",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/truemile.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/truemile",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "trylatent",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/trylatent.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/trylatent",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "twentyfour26",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/twentyfour26.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/twentyfour26",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "useforward",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/useforward.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/useforward",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "useterse",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/useterse.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/useterse",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "uxduck",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/uxduck.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/uxduck",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "veeza-ai",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/veeza-ai.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/veeza-ai",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "verdun",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/verdun.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/verdun",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "verno",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/verno.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/verno",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "versine",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/versine.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/versine",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "vexo",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/vexo.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/vexo",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "viraj-aero",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/viraj-aero.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/viraj-aero",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "volaren",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/volaren.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/volaren",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "vorelios",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/vorelios.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/vorelios",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "vorflux",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/vorflux.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/vorflux",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "vouchwealth",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/vouchwealth.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/vouchwealth",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "voyager",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/voyager.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/voyager",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "vyra",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/vyra.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/vyra",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "wingman-law",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/wingman-law.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/wingman-law",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "yam",
+      "kind": "company-logo",
+      "posterWorldUrl": "/exhibitor-art/yam.png",
+      "sourceUrl": "https://www.ycombinator.com/companies/yam",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "ravenphone",
+      "kind": "company-page",
+      "posterWorldUrl": "/project-assets/hardware-panels/raven-phone-front.webp",
+      "sourceUrl": "https://www.ycombinator.com/companies/ravenphone",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "rodeo-robotics",
+      "kind": "company-page",
+      "posterWorldUrl": "/project-assets/hardware-panels/rodeo-robot-stitch.webp",
+      "sourceUrl": "https://www.ycombinator.com/companies/rodeo-robotics",
+      "permissionState": "permitted_render_asset"
+    },
+    {
+      "companyId": "super-powers-mobility-spm",
+      "kind": "company-page",
+      "posterWorldUrl": "/project-assets/hardware-panels/spm-pek-outputs.webp",
+      "sourceUrl": "https://www.ycombinator.com/companies/super-powers-mobility-spm",
+      "permissionState": "permitted_render_asset"
+    }
+  ]
+}

@@ -1,32 +1,26 @@
-# V16 public-sanitization inventory
+# Public V16 publication inventory
 
-This repository is a new, independent public-safe root. It is not byte-identical to the private V16 archive, does not inherit its history, and contains no private source archive or package manifest.
+This source snapshot starts at public follow-up commit `5a872b8b73156337c842cf3a40daa346a267f254`. It contains no raw private source archive, private package manifest, or private history.
 
-## Excluded from the public tree and history
+## Included
 
-- `private/**`: the 238-record company roster and private banner database.
-- `sources/**`: all 59 raw source/evidence files, including 461 founder portrait records, source-photo evidence, capture/review records, roster and banner deltas, and private source manifests.
-- `public/founder-portraits/**`: 460 local portrait images. V16's package inventory lists zero approved local portrait assets.
-- `public/exhibitor-art/**`: all 1,192 company-specific artwork files, manifests, and associated image records.
-- `dist/**`: all 1,894 generated build files, which embed private data and assets.
-- Offline HTML, offline bundles, release/archive outputs, attachment folders, contact sheets, visual-review ledgers, and media archives.
-- The private package manifest, raw asset-provenance databases, company URL map, source package scripts, banner-import script, and offline packager and payload fixtures.
-- All other V16 public assets pending review: 9 of the 11 files under `public/assets/**` are omitted. This includes the 580 doorway model and cleanup derivatives, third-party/reused models, and raw asset metadata. All local image assets are omitted.
+- 238 factual company records with founder names, public YC profiles, and 234 public company website destinations. The owner-supplied Nutation Research record replaces the prior record; no prior-company media is reused.
+- Nutation Research uses its canonical public slug and explicit roster order 174, preserving the prior booth position without retaining the replaced slug.
+- 476 owner-authorized invest/job action links, with one shared recipient. They appear only as per-company game actions; there is no automatic send and no claim the recipient belongs to YC or any founder.
+- 458 local founder portrait assets with local asset references and official YC profile identity fields. No Bookface/avatar/source URLs are retained.
+- 236 referenced company banners, including the six corrected posters. Readability was not validated by the handoff; this is a presentation-status note, not a redistribution restriction.
+- Three company product images and three hardware-panel images extracted from the presence-enabled distribution by exact asset path only; its private hosting configuration was not copied.
+- Eight game media files from `public/assets/**` other than the specifically restricted YC580 asset; this total includes the generated rosette and coffee-table models documented in `ASSET-LICENSES.md`. Three product-image exports and three panel exports are included under `public/project-assets/`.
+- ODbL neighborhood data with attribution. `public/project-assets-manifest.json` records path, byte length, and SHA-256 for included media.
 
-## Audited asset exceptions
+## Not included
 
-Only two V16 model files are retained after provenance review:
+- Source ZIPs, private manifests, raw roster/portrait/banner/provenance databases, private page captures, account exports, credentials, authenticated URLs, private hosting configuration, and unrelated contact material.
+- The white-580 Street View input, rejected Rodin output, cleanup derivatives, associated URLs, and the YC580 doorway model.
+- Two replaced-company portrait rows and one other founder record with no packaged local image were excluded, leaving 458 local portraits.
+- Three manifest-listed brown560 WIP delivery ZIPs were not present in the available source archive or attachments by their manifest hashes, so they are not represented in this commit. The two white580 artifacts are explicitly excluded above.
+- The prior Risklytics record and its banner/portrait assets; the Nutation replacement uses only the supplied public record and approved game action pair.
 
-- the generated rosette model and the generated YC560 coffee-table model, listed with their hashes in `ASSET-LICENSES.md`.
+## Offline download
 
-The original FAL response, owner/session IDs, request IDs, asset URLs, and the original YC560 provenance database are not retained. These exceptions do not authorize any excluded external input or image.
-
-## Public runtime fallbacks
-
-`src/public-data/` contains only empty, schema-level fallbacks for the exhibition roster, company websites, and founder-portrait manifest. App code and synthetic tests remain; no private records, actual company URLs, founder identities, or portrait references are copied into these fallbacks.
-
-The single-file offline HTML that accompanied the private V16 handoff is outside this repository and must not be uploaded or copied into a public build. Build output is ignored and is not part of Git history.
-
-## Current V16 behavior
-
-The circle-only interaction requirement is not met in the archived V16: broad founder proximity can auto-open founder-first content, and direct founder clicks may be founder-first. The pending interaction correction is not included. The pending website-only destination change is also not included. These are documented limitations, not changes made by this sanitization.
+`npm run build && npm run package:offline` produces a self-contained HTML from sanitized `dist/` inputs. This snapshot is 182,957,074 bytes, above GitHub's 100 MiB per-file limit; keep it outside Git for release-asset upload. Its checksum accompanies the generated HTML. The private presence endpoint is not configured.

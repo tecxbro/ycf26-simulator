@@ -104,6 +104,18 @@ export function resolveFounderPortrait(artifact: unknown, identity: FounderPortr
   if (!record || record.founderName !== identity.founderName || record.companyId !== identity.companyId) return unavailable(identity, 'identity-mismatch');
   const initials = initialsFromRecord(record, identity.founderName);
   const portrait = asObject(record.portrait);
+  const localAssetPath = portrait?.assetPath;
+  const localAssetIdentitySource = asObject(record.identitySource);
+  if (
+    isLocalFounderPortraitAssetPath(localAssetPath) &&
+    portrait?.canDisplay === true &&
+    portrait?.allowedUseVerified === true &&
+    portrait?.permissionBasis === 'owner-authorized-game-asset' &&
+    isOfficialCompanyProfileUrl(localAssetIdentitySource?.companyProfileUrl) &&
+    isOfficialFounderProfileUrl(localAssetIdentitySource?.founderProfileUrl)
+  ) {
+    return { status: 'available', identity, imageUrl: localAssetPath, alt: `Profile image associated with ${identity.founderName}`, initials };
+  }
   const candidatePhotoUrl = portrait?.candidatePhotoUrl;
   if (typeof candidatePhotoUrl !== 'string' || !candidatePhotoUrl) return unavailable(identity, 'portrait-unavailable', initials);
   if (!isHttpsUrl(candidatePhotoUrl)) return unavailable(identity, 'invalid-photo-url', initials);
