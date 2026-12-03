@@ -12,15 +12,16 @@ This source snapshot starts at public follow-up commit `5a872b8b73156337c842cf3a
 - Three company product images and three hardware-panel images extracted from the presence-enabled distribution by exact asset path only; its private hosting configuration was not copied.
 - Eight game media files from `public/assets/**` other than the specifically restricted YC580 asset; this total includes the generated rosette and coffee-table models documented in `ASSET-LICENSES.md`. Three product-image exports and three panel exports are included under `public/project-assets/`.
 - ODbL neighborhood data with attribution. `public/project-assets-manifest.json` records path, byte length, and SHA-256 for included media.
+- Presence source is included (`src/presence-client.ts`, `src/presence-contract.ts`, `src/remote-players.ts`, `scripts/presence-server.ts`). The offline HTML disables presence under `file:`; multiplayer is not available in the standalone file. A web-hosted build needs a running service and explicit `VITE_PRESENCE_ENDPOINT`. No private endpoint is included.
 
 ## Not included
 
 - Source ZIPs, private manifests, raw roster/portrait/banner/provenance databases, private page captures, account exports, credentials, authenticated URLs, private hosting configuration, and unrelated contact material.
 - The white-580 Street View input, rejected Rodin output, cleanup derivatives, associated URLs, and the YC580 doorway model.
 - Two replaced-company portrait rows and one other founder record with no packaged local image were excluded, leaving 458 local portraits.
-- Three manifest-listed brown560 WIP delivery ZIPs were not present in the available source archive or attachments by their manifest hashes, so they are not represented in this commit. The two white580 artifacts are explicitly excluded above.
+- Three manifest-listed brown560 WIP delivery ZIPs were not present in the available source archive or attachments by their manifest hashes; their owner is recovering those exact artifacts separately. They are not represented in this release. The two white580 artifacts are explicitly excluded above.
 - The prior Risklytics record and its banner/portrait assets; the Nutation replacement uses only the supplied public record and approved game action pair.
 
 ## Offline download
 
-`npm run build && npm run package:offline` produces a self-contained HTML from sanitized `dist/` inputs. This snapshot is 182,957,074 bytes, above GitHub's 100 MiB per-file limit; keep it outside Git for release-asset upload. Its checksum accompanies the generated HTML. The private presence endpoint is not configured.
+`npm run build && npm run package:offline` produces a self-contained HTML from sanitized `dist/` inputs. The v16.0 file (174,910,450 bytes; SHA-256 `8c9481f0af571e515be0330c391061f0af902a42a56d4ef3aaafa63a8be0bfd5`) is superseded because its embedded portrait/artwork paths were rejected. The corrected v16.1 candidate is 174,910,661 bytes (SHA-256 `e9f69ccccf957c93507cfff5aaf46ea52d1952f0b913853a2cc9c7098bdeae53`): [download HTML](https://github.com/tecxbro/ycf26-simulator/releases/download/public-playable-v16.1/yc-simulator-v16-offline.html), [download checksum](https://github.com/tecxbro/ycf26-simulator/releases/download/public-playable-v16.1/yc-simulator-v16-offline.html.sha256), [release page](https://github.com/tecxbro/ycf26-simulator/releases/tag/public-playable-v16.1). The v16.1 file exceeds GitHub's 100 MiB per-file limit and is distributed as a Release asset, not committed to Git.

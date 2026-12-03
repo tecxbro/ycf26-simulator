@@ -1,3 +1,5 @@
+import { isSupportedEmbeddedRasterImage } from './local-raster-asset';
+
 export type FounderPortraitIdentity = { companyId: string; founderName: string; founderId?: string };
 export type FounderPortraitUnavailableReason =
   | 'invalid-identity'
@@ -107,7 +109,7 @@ export function resolveFounderPortrait(artifact: unknown, identity: FounderPortr
   const localAssetPath = portrait?.assetPath;
   const localAssetIdentitySource = asObject(record.identitySource);
   if (
-    isLocalFounderPortraitAssetPath(localAssetPath) &&
+    (isLocalFounderPortraitAssetPath(localAssetPath) || isSupportedEmbeddedRasterImage(localAssetPath)) &&
     portrait?.canDisplay === true &&
     portrait?.allowedUseVerified === true &&
     portrait?.permissionBasis === 'owner-authorized-game-asset' &&

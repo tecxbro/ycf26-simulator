@@ -1,35 +1,35 @@
-# Agent setup and repository boundaries
+# Agent setup and publication boundaries
 
 ## Clean checkout
 
-Requires Node.js 22.12 or later. This project was inspected with Node.js 24.22.3 and npm 10.8.3.
+Requires Node.js 22.12 or later.
 
 ```sh
 npm ci
 npm test
 npm run build
 npm run dev
+npm run package:offline
 ```
 
-`npm run dev` binds to loopback at `http://127.0.0.1:5173`. After building, `npm run preview` binds to `http://127.0.0.1:4173`. These are local development and preview commands, not deployment procedures. Build output is in ignored `dist/`; do not commit or upload it.
+`npm run dev` binds to loopback at `http://127.0.0.1:5173`; `npm run preview` binds to `http://127.0.0.1:4173`. These commands are for local development and preview, not deployment. Build output is ignored in `dist/`.
 
-## Deep links
+## Public project data
 
-`src/company-deep-links.ts` accepts a single path segment such as `/<company-slug>`, `?company=<company-slug>`, or a hash route such as `#/<company-slug>`. A route resolves only if the slug exists in the runtime booth index. Unknown, malformed, and multi-segment paths fall back safely.
+- Runtime data in `src/public-data/` includes 238 company records, public YC profile and founder facts, public website destinations, local artwork references, and owner-authorized game invest/job actions.
+- The supplied action links share one recipient and appear only as game links. The app does not send messages automatically and does not attribute that endpoint to YC or any founder.
+- Founder portraits and company art use local asset paths. Do not restore Bookface/avatar/source-page URLs or private provenance fields.
+- The 3D startup interaction and company-first profile behavior follow the public follow-up; the accessible directory remains directly selectable. Preserve existing runtime semantics unless a separately reviewed change requests otherwise.
+- The standalone HTML is single-player: `file:` protocol disables the presence client. The source includes the optional presence client and self-hostable server, but online multiplayer needs a web-hosted build, a running server, and an explicit `VITE_PRESENCE_ENDPOINT`; do not add a private/shared endpoint to public defaults.
 
-The public roster is intentionally empty, so no company route resolves in this snapshot. Tests use synthetic identifiers only.
+## Publication constraints
 
-## Public data and restore constraints
+- Do not add credentials, PATs, account/profile exports, authenticated or signed URLs, private hosting configuration, unrelated contacts, raw private archives/manifests/history, or personal files.
+- Do not include the white-580 Street View input, rejected Rodin 580 output, cleanup derivatives, associated URLs, or the YC580 doorway model.
+- Keep public game media and its path/hash inventory in `public/project-assets-manifest.json`; the asset authorization and ODbL attribution are recorded in `ASSET-LICENSES.md`.
+- `npm run package:offline` packages only the sanitized `dist/` tree. Do not reuse a private builder or include private presence-service configuration.
+- Read `PUBLICATION-RECOVERY-INVENTORY.md` for exact included counts and remaining unavailable/restricted materials.
 
-- The JSON files in `src/public-data/` are schema-only empty fallbacks. They are not a copy or transformation of the private roster, founder database, banner database, or portrait inventory.
-- Do not restore or commit content from `private/`, `sources/`, `public/founder-portraits/`, `public/exhibitor-art/`, `dist/`, offline HTML, private ZIPs, or recovery manifests.
-- Do not add Bookface avatar URLs, company homepage capture URLs, FAL request/output URLs, Devin attachment URLs, embedded image data, credentials, or unreviewed media/provenance records.
-- Any future data or asset addition requires a separate provenance/permission review and a scan of the complete Git history and generated build. Do not use the former private-source or offline packaging workflow for public releases.
-- Keep tests synthetic: use fixture IDs and reserved `.example` domains; never copy real founder, company, asset, or source records into tests.
-- The OSM-derived neighborhood data retains its ODbL attribution in `src/neighborhood/geography.json`. Preserve that attribution if changing the map data.
+## Map data
 
-## Known snapshot gaps
-
-The public follow-up gates 3D startup interactions on the orange booth circle and opens the company-first card; founder hits in the 3D world select that card. The accessible non-WebGL directory remains directly selectable without circle gating. The LemonSlice kiosk opens its website.
-
-The paired presence/scale protocol is not part of this build. It remains local-only.
+`src/neighborhood/geography.json` contains OpenStreetMap-derived data under ODbL 1.0. Preserve the attribution in `ASSET-LICENSES.md` if changing map data.

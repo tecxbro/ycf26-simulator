@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { localArtworkAssetUrl } from '../local-raster-asset';
 import founderPortraitSource from '../public-data/founder-portraits.json';
 import type { ExhibitionCameraOccluder } from '../camera-occlusion';
 import { resolveFounderPortrait, type FounderPortraitIdentity } from '../founderPortrait';
@@ -144,7 +145,7 @@ function boundsAt(x:number,y:number,z:number,width:number,height:number,depth:nu
 function disposeObject(object:THREE.Object3D){
   object.traverse(child=>{if(child instanceof THREE.Mesh){child.geometry.dispose();const materials=Array.isArray(child.material)?child.material:[child.material];for(const material of materials){if(child.userData.ownedTexture&&material instanceof THREE.MeshBasicMaterial)material.map?.dispose();material.dispose();}}});
 }
-function localAssetUrl(url?:string){return url&&(/^(\/|\.\/|\.\.\/|exhibitor-art\/)/.test(url))&&!url.startsWith('//')&&!url.includes('\\')&&!url.includes(':')?url:undefined;}
+const localAssetUrl = localArtworkAssetUrl;
 function logoIsCleared(entry:ArtworkEntry|undefined){
   if(entry?.kind!=='company-logo'||!localAssetUrl(entry.posterWorldUrl))return false;
   const explicit=entry.permissionState!==undefined?entry.permissionState==='permitted_render_asset':/^written permission for simulator display, dated \d{4}-\d{2}-\d{2}$/i.test(entry.reusePermission?.trim()??'');
