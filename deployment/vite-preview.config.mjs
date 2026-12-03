@@ -32,10 +32,15 @@ export default {
         } catch {
           return next();
         }
-        const embedded = requestedUrl.pathname === '/embed' || requestedUrl.pathname === '/embed/';
-        if (!embedded && !companyPaths.has(requestedUrl.pathname)) return next();
-        if (embedded) response.setHeader('Content-Security-Policy', "frame-ancestors 'self' https://x.com https://*.x.com https://twitter.com https://*.twitter.com");
-        request.url = `/index.html${requestedUrl.search}`;
+        const embedded = ['/player.html','/embed','/embed/'].includes(requestedUrl.pathname);
+        if (embedded) {
+          response.setHeader('Content-Security-Policy', "frame-ancestors 'self' https://x.com https://*.x.com https://twitter.com https://*.twitter.com");
+          request.url = `/player.html${requestedUrl.search}`;
+        } else if (companyPaths.has(requestedUrl.pathname)) {
+          request.url = `/index.html${requestedUrl.search}`;
+        } else if (/^\/(assets|founder-portraits|exhibitor-art|project-assets|share)\//.test(requestedUrl.pathname)) {
+          response.setHeader('Access-Control-Allow-Origin', '*');
+        }
         next();
       });
     },

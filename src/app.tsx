@@ -169,7 +169,7 @@ export function App({makeWorld=createWorld,embedded=false}:{makeWorld?:typeof cr
     setVenueAction(resolveYC580Action('devin-dash'));
   },[modalOpen,state.arriving,state.nearby,state.place]);
   useEffect(()=>{
-    const endpoint=presenceEndpointForProtocol(presenceEndpoint,window.location.protocol);
+    const endpoint=window.origin==='null'?undefined:presenceEndpointForProtocol(presenceEndpoint,window.location.protocol);
     if(!endpoint)return;
     const client=createPresenceClient({endpoint,onPlayers:players=>api.current?.setRemotePlayers?.(players)});
     presence.current=client;

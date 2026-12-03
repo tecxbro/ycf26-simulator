@@ -8,7 +8,7 @@ The generated FAL rosette and generated YC560 coffee-table models retain the pri
 - `public/assets/yc560/yc560-coffee-table-fitted-v01.glb` — generated model; SHA-256 `afc3b78c61f44b17c2c0a61701a9c2368dcc1cfdf1fbf0ed0a2088eadfd41973`.
 - `public/assets/yc580/white580-successor-doorway-open-v01.glb` — finished runtime doorway model, included with Darshan's explicit permission for this exact asset; SHA-256 `2272964bd314b5b91c4aabb99c1a80fad44b10810d3111d42beda59b93a60364`.
 
-- `public/share/yc-f26-player.jpg` — screenshot of the simulator’s public street scene, cropped for the X Player Card.
+- `public/share/yc-f26-player.jpg` and `public/share/yc-f26-gameplay.jpg` — screenshots of the simulator’s public street scene, cropped for the X Player Card.
 
 `src/neighborhood/geography.json` contains OpenStreetMap-derived data under ODbL 1.0. Attribution: © OpenStreetMap contributors. License: <https://opendatacommons.org/licenses/odbl/1-0/>.
 

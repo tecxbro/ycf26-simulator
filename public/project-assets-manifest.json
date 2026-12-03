@@ -3551,6 +3551,11 @@
       "path": "public/share/yc-f26-player.jpg",
       "bytes": 110184,
       "sha256": "0862fa716f81db26efc4959e64c60e8b349fc7315bf3383c19e12c05752af01b"
+    },
+    {
+      "path": "public/share/yc-f26-gameplay.jpg",
+      "bytes": 99201,
+      "sha256": "629bd2cedc5f5fbaacd3729305276641cf957129e5a60af22056985a73c8d0bf"
     }
   ]
 }
