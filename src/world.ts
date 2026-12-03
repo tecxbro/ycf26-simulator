@@ -29,16 +29,16 @@ import {createProceduralAvatar} from './player-avatar';
 import {acquireCompanyMerchPrint,disposeMerch,resolveCompanyMerchDesign} from './merch';
 import {isPresenceVenue,type PresencePlayer} from './presence-contract';
 import {syncRemotePlayers,type RemotePlayerVisual} from './remote-players';
-import {findNearbyBoothApproach} from './exhibition-module/layout';
+import {BOOTH_APPROACH_POLICY,findNearbyBoothApproach,findOccupiedBoothApproach} from './exhibition-module/layout';
 export type WorldState = { place:VenueId|'hall'; x:number; z:number; floorY?:number; nearby:string|null; fps:number; arriving:boolean; heading?:number; streetEntrance?:{x:number;z:number}; nearbyVenueId?:InteriorVenueId };
 export type WorldApi = { pause:(value:boolean)=>void; acknowledgeArrival:()=>void; enter:()=>void; setTarget:(id:string|null)=>void; goToCompany:(id:string|null)=>boolean; setRemotePlayers?:(players:readonly PresencePlayer[])=>void; input:(x:number,y:number)=>void; interact:()=>void; destroy:()=>void };
-export function selectionIdForExhibitionHit(target:{kind?:string;companyId:string;founderId?:string}){return target.kind==='company-cover'?`company-cover:${target.companyId}`:target.founderId??`company:${target.companyId}`;}
+export function selectionIdForExhibitionHit(target:{kind?:string;companyId:string;founderId?:string}){return `company:${target.companyId}`;}
 const geo = new T.BoxGeometry(1,1,1);
 export function createWorld(host:HTMLElement,onState:(s:WorldState)=>void,onPerson:(id:string)=>void,onPhotoBooth:()=>void=()=>{},onTransition:(event:VenueTransition)=>void=()=>{},onAssetError:(message:string)=>void=()=>{}):WorldApi {
   const renderer=new T.WebGLRenderer({antialias:true,alpha:false,powerPreference:'high-performance'});
   renderer.setPixelRatio(Math.min(devicePixelRatio,1.5)); renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;
   renderer.setClearColor('#d9e4df');renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.2;
-  renderer.domElement.setAttribute('aria-label','Walkable 3D neighborhood. WASD or arrows to walk, drag in any direction to look, walk through entrances, E to interact nearby.');
+  renderer.domElement.setAttribute('aria-label','Walkable 3D neighborhood. Use WASD or arrows to walk. Startup interactions require standing inside the orange circle and open the startup, its founders, and actions. Press E to interact with available activities.');
   renderer.domElement.tabIndex=0;
   host.appendChild(renderer.domElement);
   const scene=new T.Scene();scene.fog=new T.Fog('#d9e4df',55,130);
@@ -139,9 +139,9 @@ export function createWorld(host:HTMLElement,onState:(s:WorldState)=>void,onPers
     hallCafe=createIronWorksCafe();group.add(hallCafe.root);obstacles.push(...hallCafe.obstacles);
     text(group,'←  RETURN TO 20TH STREET',0,3.8,14,7,.8,'#f4ecd2','#537260',65).rotation.y=Math.PI;
   }
-  const ringGeo=new T.TorusGeometry(.8,.06,8,40),pinGeo=new T.OctahedronGeometry(.25);geometries.push(ringGeo,pinGeo);
+  const ringGeo=new T.TorusGeometry(BOOTH_APPROACH_POLICY.ringRadius,BOOTH_APPROACH_POLICY.ringTubeRadius,8,40),pinGeo=new T.OctahedronGeometry(.25);geometries.push(ringGeo,pinGeo);
   const marker=new T.Group();marker.visible=false;scene.add(marker);const ring=new T.Mesh(ringGeo,mat('#fa853d'));ring.rotation.x=Math.PI/2;marker.add(ring);const pin=new T.Mesh(pinGeo,mat('#f5803c'));pin.position.y=2.7;marker.add(pin);
-  const approachMarker=new T.Group();approachMarker.visible=false;scene.add(approachMarker);const approachRing=new T.Mesh(ringGeo,ring.material);approachRing.rotation.x=Math.PI/2;approachRing.scale.setScalar(.7);approachMarker.add(approachRing);
+  const approachMarker=new T.Group();approachMarker.visible=false;scene.add(approachMarker);const approachRing=new T.Mesh(ringGeo,ring.material);approachRing.rotation.x=Math.PI/2;approachRing.scale.setScalar(BOOTH_APPROACH_POLICY.ringScale);approachMarker.add(approachRing);
   const route=new T.Group();route.visible=false;scene.add(route);const routeMarkers=new RouteMarkerPool(route,()=>{const m=new T.Mesh(geo,mat('#eeaa55'));m.scale.set(.14,.025,.14);m.receiveShadow=true;m.rotation.y=Math.PI/4;return m;});
   const doorMarkerGroups=new Map<InteriorVenueId,T.Group>();
   for(const venue of venueDefinitions){const cue=new T.Group();cue.name=`door-marker:${venue.id}`;const cueRing=new T.Mesh(ringGeo,mat('#fa853d'));cueRing.rotation.x=Math.PI/2;cueRing.position.y=.08;cue.add(cueRing);const cuePin=new T.Mesh(pinGeo,mat('#f5803c'));cuePin.position.y=2.25;cue.add(cuePin);scene.add(cue);doorMarkerGroups.set(venue.id,cue);}
@@ -209,10 +209,12 @@ export function createWorld(host:HTMLElement,onState:(s:WorldState)=>void,onPers
     if(orbitStarted)routeCameraCompanyId=null;
     if(drag&&!orbitStarted&&worldInputReady()){
       const r=canvas.getBoundingClientRect(),ray=new T.Raycaster();ray.setFromCamera(new T.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),camera);
+      const floorY=venueFloorY(place,position)??0;
+      const occupiedBooth=findOccupiedBoothApproach(exhibitionLayouts.get(place)?.booths??[],position,floorY);
       for(const hit of ray.intersectObjects([...pickables,...exhibition.root.children.filter(o=>o.visible)],true)){
         let visible=true;for(let o:T.Object3D|null=hit.object;o;o=o.parent)if(!o.visible){visible=false;break;}if(!visible)continue;
         const selected=exhibition.resolveHit(hit.object,hit.instanceId),booth=selected&&companyBooths.get(selected.companyId);
-        if(booth&&booth.venueId===place&&Math.abs(booth.floorY-(venueFloorY(place,position)??0))<.5&&Math.hypot(booth.approach.x-position.x,booth.approach.z-position.z)<5){onPerson(selectionIdForExhibitionHit(selected));break;}
+        if(selected&&booth&&booth.venueId===place&&occupiedBooth?.companyId===selected.companyId){onPerson(selectionIdForExhibitionHit(selected));break;}
         if(place==='yc-560'){
           let hotspotId:string|undefined;for(let o:T.Object3D|null=hit.object;o;o=o.parent)if(o.userData.hotspotId){hotspotId=o.userData.hotspotId;break;}
           const h=YC580_HOTSPOTS.find(h=>h.id===hotspotId);
@@ -289,10 +291,8 @@ export function createWorld(host:HTMLElement,onState:(s:WorldState)=>void,onPers
     if(place==='street'&&canJoinStreetDesk(position))nearby='street-desk';
     if(place==='street'){const foodStand=findNearbyStreetFoodStand(position);if(foodStand)nearby=foodStand.actionId;}
     if(place!=='street'){
-      let distance=2.5;
-      for(const candidate of exhibition.proximityTargets){if(candidate.venueId!==place||candidate.kind!=='company'||Math.abs(candidate.floorY-floorY)>.5)continue;const d=Math.hypot(candidate.approach.x-position.x,candidate.approach.z-position.z);if(d<distance){distance=d;nearby=`company:${candidate.companyId}`;}}
-      distance=3;
-      for(const candidate of exhibition.proximityTargets){if(candidate.venueId!==place||candidate.kind!=='founder'||!candidate.founderId||Math.abs(candidate.floorY-floorY)>.5)continue;const d=Math.hypot(candidate.position.x-position.x,candidate.position.z-position.z);if(d<distance){distance=d;nearby=candidate.founderId;}}
+      const occupiedBooth=findOccupiedBoothApproach(exhibitionLayouts.get(place)?.booths??[],position,floorY);
+      if(occupiedBooth&&nearby!=='door')nearby=`company:${occupiedBooth.companyId}`;
       if(place==='yc-560')for(const h of YC580_HOTSPOTS)if(Math.abs(h.position.y-floorY)<.5&&Math.hypot(h.position.x-position.x,h.position.z-position.z)<=h.radius)nearby=`yc580:${h.actionId}`;
     }
     nearby=prioritizeYc580Door(place,nearby,doorDistance);

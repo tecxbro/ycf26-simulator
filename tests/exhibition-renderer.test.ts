@@ -30,7 +30,7 @@ test('approved exact-match founder portraits load from local booth assets and re
   const hit=renderer.resolveHit(photo)!;
   assert.equal(hit.kind,'founder');
   assert.equal(hit.founderId,'runtime-founder');
-  assert.equal(selectionIdForExhibitionHit(hit),'runtime-founder');
+  assert.equal(selectionIdForExhibitionHit(hit),'company:portrait-renderer-fixture');
   renderer.dispose();
   assert.equal(disposals,1);
 
@@ -72,7 +72,7 @@ test('renderer bounds detail, uses world thumbnails, preserves hit IDs and relea
   assert.deepEqual(renderer.resolveHit(renderer.lowDetailMeshes[0],0),{kind:'company',companyId:'renderer-fixture',venueId:'iron-works',approach:booth.approach,floorY:booth.floorY});
   const founderMesh=renderer.lowDetailMeshes.find(mesh=>mesh.name==='exhibition-founder-shirts')!;
   assert.deepEqual(renderer.resolveHit(founderMesh,0),{kind:'founder',companyId:'renderer-fixture',founderId:'founder-1',founderIndex:0,venueId:'iron-works',approach:booth.approach,floorY:booth.floorY,founder:{name:'Source founder',sourceFounderKey:'founder-1'}});
-  assert.equal(selectionIdForExhibitionHit(renderer.resolveHit(founderMesh,0)!), 'founder-1','avatar hit remains founder-specific');
+  assert.equal(selectionIdForExhibitionHit(renderer.resolveHit(founderMesh,0)!), 'company:renderer-fixture','founder hit opens the startup card');
   const evicted=renderer.update({venueId:'iron-works',x:booth.x+10,z:booth.z+10});
   assert.equal(evicted.detailedBoothCount,0);
   assert.equal(evicted.activeTextures,0);
@@ -121,7 +121,7 @@ test('art uses shared front/back textures and remains readable and ray-pickable 
   assert.equal(renderer.resolveHit(poster)?.kind,'company-cover');
   assert.equal(renderer.resolveHit(rollup)?.kind,'company-cover');
   assert.equal(renderer.resolveHit(reverseRollup)?.kind,'company-cover');
-  assert.equal(selectionIdForExhibitionHit(renderer.resolveHit(poster)!),`company-cover:${record.id}`);
+  assert.equal(selectionIdForExhibitionHit(renderer.resolveHit(poster)!),`company:${record.id}`);
   const tableMesh=renderer.lowDetailMeshes.find(mesh=>mesh.name==='exhibition-tables')!;
   assert.equal(selectionIdForExhibitionHit(renderer.resolveHit(tableMesh,0)!),`company:${record.id}`);
   const raycaster=new THREE.Raycaster(),playerEyeY=1.5;
@@ -131,7 +131,7 @@ test('art uses shared front/back textures and remains readable and ray-pickable 
     raycaster.set(new THREE.Vector3(point.x,point.y,point.z+1),new THREE.Vector3(0,0,-1));
     assert.ok(raycaster.intersectObject(plane).length>0);
     assert.equal(renderer.resolveHit(plane)?.companyId,record.id);
-    assert.equal(selectionIdForExhibitionHit(renderer.resolveHit(plane)!),`company-cover:${record.id}`);
+    assert.equal(selectionIdForExhibitionHit(renderer.resolveHit(plane)!),`company:${record.id}`);
   }
   const founder=booth.founderPlacements[0];
   raycaster.set(new THREE.Vector3(founder.x,1.4,founder.z+2),new THREE.Vector3(0,0,-1));
@@ -140,7 +140,7 @@ test('art uses shared front/back textures and remains readable and ray-pickable 
     .find(result=>result.target);
   assert.equal(avatarHit?.target?.kind,'founder','avatar is the first targeted surface before its company cover');
   assert.equal(avatarHit?.target?.founderId,'art-founder');
-  assert.equal(selectionIdForExhibitionHit(avatarHit!.target!),'art-founder');
+  assert.equal(selectionIdForExhibitionHit(avatarHit!.target!),`company:${record.id}`);
   const reversePoint=reverseRollup.getWorldPosition(new THREE.Vector3());
   raycaster.set(new THREE.Vector3(reversePoint.x,playerEyeY,reversePoint.z-1),new THREE.Vector3(0,0,1));
   const rearHits=raycaster.intersectObjects([...renderer.lowDetailMeshes,reverseRollup],false);

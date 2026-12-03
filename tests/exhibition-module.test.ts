@@ -6,7 +6,9 @@ import {
   CAFE_PHYSICAL_OBSTACLES,
   CAFE_PLACEMENT_EXCLUSIONS,
   createExhibitionLayouts,
+  BOOTH_APPROACH_POLICY,
   findNearbyBoothApproach,
+  findOccupiedBoothApproach,
   findBoothTarget,
   DEFAULT_VENUE_CONFIGS,
   ExhibitionCapacityError,
@@ -311,6 +313,16 @@ test('approach marker selects the nearest booth on the current floor within rang
   assert.strictEqual(findNearbyBoothApproach([booth, closer], { x: booth.approach.x + 1.8, z: booth.approach.z }, booth.floorY), closer);
   assert.equal(findNearbyBoothApproach([booth], { x: booth.approach.x + 4.51, z: booth.approach.z }, booth.floorY), null);
   assert.equal(findNearbyBoothApproach([booth], booth.approach, booth.floorY + 1), null);
+});
+
+test('startup activation circle includes its radius boundary and rejects other floors', () => {
+  const booth = createExhibitionLayouts(makeRoster()).get('yc-580')!.booths[0]!;
+  const target = { ...booth, approach: { x: 0, z: 0 } };
+  const radius = BOOTH_APPROACH_POLICY.activationRadius;
+  assert.strictEqual(findOccupiedBoothApproach([target], { x: radius, z: 0 }, target.floorY), target);
+  assert.equal(findOccupiedBoothApproach([target], { x: radius + 0.001, z: 0 }, target.floorY), null);
+  assert.strictEqual(findOccupiedBoothApproach([target], { x: 0, z: 0 }, target.floorY + BOOTH_APPROACH_POLICY.floorTolerance), target);
+  assert.equal(findOccupiedBoothApproach([target], { x: 0, z: 0 }, target.floorY + BOOTH_APPROACH_POLICY.floorTolerance + 0.001), null);
 });
 
 test('duplicate IDs, missing three-venue configurations and capacity overflow fail explicitly', () => {

@@ -8,6 +8,17 @@ export type Rect = { x: number; z: number; w: number; d: number };
 
 export const DEFAULT_HALL_MOVEMENT_BOUNDS: Readonly<Bounds> = { x: 23, minZ: -52, maxZ: 16 };
 export const DEFAULT_HALL_CAMERA_BOUNDS: Readonly<Bounds> = { x: 23.3, minZ: -52.3, maxZ: 16.3 };
+const boothApproachRingRadius = 0.8;
+const boothApproachRingTubeRadius = 0.06;
+const boothApproachRingScale = 0.7;
+export const BOOTH_APPROACH_POLICY = {
+  cueRange: 4.5,
+  ringRadius: boothApproachRingRadius,
+  ringTubeRadius: boothApproachRingTubeRadius,
+  ringScale: boothApproachRingScale,
+  floorTolerance: 0.5,
+  activationRadius: (boothApproachRingRadius + boothApproachRingTubeRadius) * boothApproachRingScale,
+} as const;
 
 export type RosterFounder = Readonly<Record<string, unknown>>;
 
@@ -721,12 +732,12 @@ export function findNearbyBoothApproach(
   booths: readonly BoothPlacement[],
   position: Point,
   floorY: number,
-  range = 4.5,
+  range: number = BOOTH_APPROACH_POLICY.cueRange,
 ): BoothPlacement | null {
   let nearest: BoothPlacement | null = null;
   let nearestDistance = range;
   for (const booth of booths) {
-    if (Math.abs(booth.floorY - floorY) > 0.5) continue;
+    if (Math.abs(booth.floorY - floorY) > BOOTH_APPROACH_POLICY.floorTolerance) continue;
     const distance = Math.hypot(position.x - booth.approach.x, position.z - booth.approach.z);
     if (distance <= range && (nearest === null || distance < nearestDistance)) {
       nearest = booth;
@@ -734,4 +745,12 @@ export function findNearbyBoothApproach(
     }
   }
   return nearest;
+}
+
+export function findOccupiedBoothApproach(
+  booths: readonly BoothPlacement[],
+  position: Point,
+  floorY: number,
+): BoothPlacement | null {
+  return findNearbyBoothApproach(booths, position, floorY, BOOTH_APPROACH_POLICY.activationRadius);
 }

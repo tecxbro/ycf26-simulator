@@ -6,7 +6,7 @@ import { App } from '../src/app';
 import { createYC580Interior } from '../src/venues/yc580';
 import type { WorldApi, WorldState } from '../src/world';
 
-test('brown 560 LemonSlice kiosk reports missing configuration without inventing a profile or link', async () => {
+test('brown 560 LemonSlice kiosk opens its website without a profile or simulator workflow', async () => {
   const interior = createYC580Interior();
   const labels: string[] = [];
   interior.scene.traverse(object => { if (typeof object.userData.labelText === 'string') labels.push(object.userData.labelText); });
@@ -30,14 +30,16 @@ test('brown 560 LemonSlice kiosk reports missing configuration without inventing
     await act(async () => { root.render(createElement(App, { makeWorld })); });
     await act(async () => emitState({ place: 'yc-560', x: 7.05, z: -6.8, nearby: 'yc580:interview-simulator', fps: 60, arriving: false }));
     const nearby = document.querySelector('.nearby')!;
-    assert.equal(nearby.querySelector('strong')?.textContent, 'LemonSlice Partner Simulator unavailable');
+    assert.equal(nearby.querySelector('strong')?.textContent, 'Visit LemonSlice website');
     assert.equal(nearby.querySelectorAll('[data-founder-name]').length, 0);
-    await click(Array.from(nearby.querySelectorAll('button')).find(button => button.textContent?.includes('View simulator status'))!);
+    await click(Array.from(nearby.querySelectorAll('button')).find(button => button.textContent?.includes('Open LemonSlice website'))!);
 
     const dialog = document.querySelector('[role="dialog"]')!;
-    assert.equal(dialog.getAttribute('aria-label'), 'LEMONSLICE PARTNER SIMULATOR / UNAVAILABLE');
-    assert.ok(dialog.textContent?.includes('This simulator is not connected yet. Please check back later.'));
-    assert.equal(dialog.querySelectorAll('a').length, 0);
+    assert.equal(dialog.getAttribute('aria-label'), 'LEMONSLICE WEBSITE');
+    assert.ok(dialog.textContent?.includes('This opens the LemonSlice website.'));
+    assert.equal(dialog.querySelectorAll('a').length, 1);
+    assert.equal(dialog.querySelector('a')?.textContent, 'Visit LemonSlice website ↗');
+    assert.equal(dialog.querySelector('a')?.getAttribute('target'), '_blank');
     assert.equal(dialog.querySelectorAll('.preview-actions, [data-kiosk-founders]').length, 0);
   } finally {
     await act(async () => root.unmount());

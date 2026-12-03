@@ -345,7 +345,7 @@ test('expanded area map opens a local guide with typed, venue-aware directions',
     await click(dialog.querySelector('button[type="submit"]') as HTMLElement);
     assert.match(dialog.querySelector('[role="log"]')?.textContent??'',/already inside brown 560/);
     assert.match(dialog.querySelector('[role="log"]')?.textContent??'',/Devin Dash is an informational counter and does not place orders/);
-    assert.match(dialog.querySelector('[role="log"]')?.textContent??'',/LemonSlice YC Partner Simulator kiosk.*no simulator is connected/s);
+    assert.match(dialog.querySelector('[role="log"]')?.textContent??'',/YC Partner Simulator kiosk opens the Lemon Slice website/s);
     await act(async()=>document.dispatchEvent(new dom.window.KeyboardEvent('keydown',{key:'Escape',bubbles:true,cancelable:true})));
     assert.equal(document.querySelector('[role="dialog"]'),null);
     assert.equal(paused,false);

@@ -72,7 +72,9 @@ test('exposes a stable venue and hotspot schema for integration', () => {
     assert.ok(Number.isFinite(hotspot.position.x) && Number.isFinite(hotspot.position.y) && Number.isFinite(hotspot.position.z));
     assert.notEqual(resolveYC580Action(hotspot.actionId).kind, 'unknown-action');
   }
-  assert.equal(resolveYC580Action('interview-simulator').kind, 'simulator-unavailable');
+  const lemonSlice = resolveYC580Action('interview-simulator');
+  assert.equal(lemonSlice.kind, 'external-link');
+  if (lemonSlice.kind === 'external-link') assert.equal(lemonSlice.label, 'LemonSlice website');
   assert.equal(resolveYC580Action('devin-dash').kind, 'devin-info');
 });
 
@@ -332,8 +334,10 @@ test('uses small verified current partner profiles without fictional dialogue', 
   if (profile.kind === 'partner-profile') assert.equal(profile.profile.name, 'Diana Hu');
 });
 
-test('reports the missing simulator configuration and keeps Devin Dash informational', () => {
-  assert.deepEqual(resolveYC580Action('interview-simulator'), { kind: 'simulator-unavailable' });
+test('routes LemonSlice to its website and keeps Devin Dash informational', () => {
+  const lemonSlice = resolveYC580Action('interview-simulator');
+  assert.equal(lemonSlice.kind, 'external-link');
+  if (lemonSlice.kind === 'external-link') assert.equal(lemonSlice.label, 'LemonSlice website');
   assert.deepEqual(resolveYC580Action('devin-dash'), {
     kind: 'devin-info', url: 'https://devin.ai/',
   });

@@ -19,7 +19,7 @@ function cafeteriaDirections(place:GuidePlace){
   const destination=place==='yc-560'
     ?'You are already inside brown 560.'
     :'Head to brown 560, the YC building beside white industrial 580.';
-  return `${destination} Take the enclosed interior stairs: upstairs right passes the YC-logo-and-sofa lounge and leads to the cafeteria; upstairs left leads to the large company hall. Devin Dash is an informational counter and does not place orders. The LemonSlice YC Partner Simulator kiosk is also there, but no simulator is connected in this build. This is a fictional game route, not a real floor plan.`;
+  return `${destination} Take the enclosed interior stairs: upstairs right passes the YC-logo-and-sofa lounge and leads to the cafeteria; upstairs left leads to the large company hall. Devin Dash is an informational counter and does not place orders. The YC Partner Simulator kiosk opens the Lemon Slice website. This is a fictional game route, not a real floor plan.`;
 }
 
 function locationOverview(place:GuidePlace){
@@ -29,7 +29,7 @@ function locationOverview(place:GuidePlace){
     'yc-580':'You are inside white industrial 580. Brown YC 560 is next door, and Iron Works faces 560 across 20th Street.',
     'iron-works':'You are inside Iron Works, across 20th Street from brown 560. White industrial 580 is beside 560.',
   } satisfies Record<GuidePlace,string>;
-  const next=' In brown 560, upstairs left opens to the large company hall; upstairs right goes through the small YC-logo-and-sofa lounge to the cafeteria with the informational-only Devin Dash counter and the unavailable LemonSlice YC Partner Simulator kiosk.';
+  const next=' In brown 560, upstairs left opens to the large company hall; upstairs right goes through the small YC-logo-and-sofa lounge to the cafeteria with the informational-only Devin Dash counter. The YC Partner Simulator kiosk opens the Lemon Slice website.';
   return `${locations[place]}${next} Use the area map to orient yourself. The interior routes are fictional game directions.`;
 }
 
@@ -41,7 +41,7 @@ export function answerGuideMessage(message:string,place:GuidePlace):string{
   if(includesAny(question,'580','industrial'))return 'White industrial 580 is beside brown YC 560. Company booths are on 580’s ground floor; the stairs, upstairs company hall, lounge, and cafeteria interactions are in brown 560, not white 580. The interiors are fictional.';
   if(includesAny(question,'560','yc building','company hall','lounge'))return locationOverview(place);
   if(includesAny(question,'iron works','ironworks','555'))return locationOverview(place);
-  if(includesAny(question,'founder','meet someone','interact','person'))return 'Walk toward the orange ring at a booth. In range, the company-first booth card opens with the company, source-listed founder names, verified portraits when available, and three actions. Some founder tiles link to individual profiles; others remain informational. Close the card to resume walking, then use the nearby company panel or E/touch action to reopen it.';
+  if(includesAny(question,'founder','meet someone','interact','person'))return 'In the 3D world, walk until your avatar lands inside the orange circle at a startup booth; there the startup card opens with the company name first, then founder photos and names, then “I want to invest,” “I want a job,” and “Website.” Founder tiles stay in the startup card and do not open a person view. Leave the circle and enter it again to reopen.';
   if(includesAny(question,'control','walk','move','keyboard','touch','key'))return 'Use WASD or the arrow keys to walk. Hold Shift to move faster, and drag the scene to look around. On touch, use the left on-screen joystick to move and drag the scene to look.';
   if(isLocationOverviewQuestion(question))return locationOverview(place);
   return 'I’m a local scripted guide, not a live chatbot. I can point out 560, 580, Iron Works, the 560 cafeteria, or explain founder interactions and walking controls.';

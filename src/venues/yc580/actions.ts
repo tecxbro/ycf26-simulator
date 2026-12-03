@@ -25,13 +25,13 @@ export const YC580_HOTSPOTS: YC580Hotspot[] = [
   { id: 'yc580-partner-gustaf-alstromer', label: 'View Gustaf Alströmer — General Partner', position: { x: 4.65, y: 3.2, z: -6.8 }, radius: 1.2, actionId: 'partner:gustaf-alstromer' },
   { id: 'yc580-partner-diana-hu', label: 'View Diana Hu — Managing Partner', position: { x: 4.65, y: 3.2, z: -8.4 }, radius: 1.2, actionId: 'partner:diana-hu' },
   { id: 'yc580-partner-tom-blomfield', label: 'View Tom Blomfield — General Partner', position: { x: 4.65, y: 3.2, z: -11.2 }, radius: 1.2, actionId: 'partner:tom-blomfield' },
-  { id: 'yc580-interview-simulator', label: 'LemonSlice Partner Simulator unavailable', position: { x: 7.05, y: 3.2, z: -6.8 }, radius: 1.35, actionId: 'interview-simulator' },
+  { id: 'yc580-interview-simulator', label: 'Visit LemonSlice website', position: { x: 7.05, y: 3.2, z: -6.8 }, radius: 1.35, actionId: 'interview-simulator' },
   { id: 'yc580-devin-dash', label: 'Learn about Devin at Devin Dash', position: { x: 5.7, y: 3.2, z: -11.6 }, radius: 1.4, actionId: 'devin-dash' },
 ];
 
 export type YC580ActionResult =
   | { kind: 'partner-profile'; profile: YC580PartnerProfile }
-  | { kind: 'simulator-unavailable' }
+  | { kind: 'external-link'; url: 'https://lemonslice.com/'; label: 'LemonSlice website' }
   | { kind: 'devin-info'; url: 'https://devin.ai/' }
   | { kind: 'unknown-action' };
 
@@ -41,7 +41,7 @@ export function resolveYC580Action(actionId: string): YC580ActionResult {
     return profile ? { kind: 'partner-profile', profile } : { kind: 'unknown-action' };
   }
   if (actionId === 'interview-simulator') {
-    return { kind: 'simulator-unavailable' };
+    return { kind: 'external-link', url: 'https://lemonslice.com/', label: 'LemonSlice website' };
   }
   if (actionId === 'devin-dash') {
     return { kind: 'devin-info', url: 'https://devin.ai/' };

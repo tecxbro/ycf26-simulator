@@ -9,14 +9,14 @@ test('cafeteria directions stay attributed to brown 560 from the street and insi
   assert.match(fromStreet,/upstairs left leads to the large company hall/);
   assert.match(fromStreet,/cafeteria/);
   assert.match(fromStreet,/Devin Dash is an informational counter and does not place orders/);
-  assert.match(fromStreet,/LemonSlice YC Partner Simulator kiosk.*no simulator is connected/);
+  assert.match(fromStreet,/YC Partner Simulator kiosk opens the Lemon Slice website/);
   assert.match(fromStreet,/fictional game route/);
   assert.doesNotMatch(fromStreet,/white industrial 580[^.]*cafeteria/);
 
   const inside560=answerGuideMessage('How do I find the cafeteria?', 'yc-560');
   assert.match(inside560,/already inside brown 560/);
   assert.match(inside560,/YC Partner Simulator/);
-  assert.match(answerGuideMessage('Is LemonSlice connected?', 'yc-560'),/no simulator is connected in this build/);
+  assert.match(answerGuideMessage('Is LemonSlice connected?', 'yc-560'),/YC Partner Simulator kiosk opens the Lemon Slice website/);
 });
 
 test('building replies distinguish industrial 580, brown 560 and Iron Works',()=>{
@@ -34,13 +34,13 @@ test('building replies distinguish industrial 580, brown 560 and Iron Works',()=
 
 test('guide explains founder interaction and movement controls',()=>{
   const interaction=answerGuideMessage('How do I meet a founder?', 'iron-works');
-  assert.match(interaction,/orange ring at a booth/);
-  assert.match(interaction,/company-first booth card opens/);
-  assert.match(interaction,/source-listed founder names/);
-  assert.match(interaction,/verified portraits when available/);
-  assert.match(interaction,/Some founder tiles link to individual profiles/);
-  assert.match(interaction,/Close the card to resume walking/);
-  assert.match(interaction,/nearby company panel or E\/touch action/);
+  assert.match(interaction,/In the 3D world/);
+  assert.match(interaction,/orange circle at a startup booth/);
+  assert.match(interaction,/startup card opens with the company name first/);
+  assert.match(interaction,/founder photos and names/);
+  assert.match(interaction,/“I want to invest,” “I want a job,” and “Website.”/);
+  assert.match(interaction,/Founder tiles stay in the startup card and do not open a person view/);
+  assert.match(interaction,/Leave the circle and enter it again to reopen/);
   assert.doesNotMatch(interaction,/founder card opens automatically|Meet nearest founder/);
   const controls=answerGuideMessage('How do I walk?', 'street');
   assert.match(controls,/WASD or the arrow keys/);
