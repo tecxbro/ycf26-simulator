@@ -73,3 +73,25 @@
   .modal-head:has(.booth-search) .icon-button { grid-area: 1 / 2; }
   .modal-head .booth-search { grid-area: 2 / 1 / 3 / -1; width: 100%; max-width: none; }
 }
+
+.game-embed { min-height: 0; }
+.open-full-game {
+  position: absolute;
+  right: 12px;
+  bottom: 8px;
+  z-index: 12;
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  padding: 0 0.65rem;
+  border: 1px solid #d7d9c7;
+  border-radius: 8px;
+  background: #fffbee;
+  color: #294337;
+  text-decoration: none;
+  font-size: 0.8rem;
+}
+@media (pointer: coarse) {
+  .open-full-game { min-height: 44px; }
+}
+.game-embed .scrim { padding: min(16px, 3vw); }

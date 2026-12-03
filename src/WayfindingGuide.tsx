@@ -33,8 +33,8 @@ export function WayfindingGuide({place}:{place:GuidePlace}){
     <form className="wayfinding-guide__form" onSubmit={event=>{event.preventDefault();askQuestion(question);}}>
       <label htmlFor={inputId}>Ask a question</label>
       <div className="wayfinding-guide__input-row">
-        <input id={inputId} value={question} onChange={event=>setQuestion(event.target.value)} maxLength={160} placeholder="Where is the cafeteria?"/>
-        <button type="submit">Ask</button>
+        <input onKeyDown={event=>{if(event.key==='Enter'&&!event.nativeEvent.isComposing){event.preventDefault();askQuestion(question);}}} id={inputId} value={question} onChange={event=>setQuestion(event.target.value)} maxLength={160} placeholder="Where is the cafeteria?"/>
+        <button type="button" onClick={()=>askQuestion(question)}>Ask</button>
       </div>
     </form>
     <p className="wayfinding-guide__note">Replies are scripted locally; no live chatbot or service is connected.</p>

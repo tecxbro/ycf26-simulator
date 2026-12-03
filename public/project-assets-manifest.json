@@ -3546,6 +3546,11 @@
       "path": "public/assets/yc580/white580-successor-doorway-open-v01.glb",
       "bytes": 16259908,
       "sha256": "2272964bd314b5b91c4aabb99c1a80fad44b10810d3111d42beda59b93a60364"
+    },
+    {
+      "path": "public/share/yc-f26-player.jpg",
+      "bytes": 110184,
+      "sha256": "0862fa716f81db26efc4959e64c60e8b349fc7315bf3383c19e12c05752af01b"
     }
   ]
 }

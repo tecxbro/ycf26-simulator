@@ -21,8 +21,6 @@ import {STREET_FOOD_STANDS,resolveStreetFoodAction,type StreetFoodActionResult} 
 import {createPresenceClient,presenceEndpointForProtocol} from './presence-client';
 import {isPresenceVenue,type PresenceVenue} from './presence-contract';
 
-const soundPreferenceKey='ycf26-sound-muted';
-
 const presenceEndpoint=(import.meta as ImportMeta & {env?:{VITE_PRESENCE_ENDPOINT?:string}}).env?.VITE_PRESENCE_ENDPOINT;
 
 type Panel='map'|'directory'|'photo-booth'|'guide'|null;
@@ -87,11 +85,15 @@ function VenueAction({result,onStreetFood}:{result:VenueActionResult;onStreetFoo
   }
 }
 
-export function App({makeWorld=createWorld}:{makeWorld?:typeof createWorld}){
+export function App({makeWorld=createWorld,embedded=false}:{makeWorld?:typeof createWorld;embedded?:boolean}){
+  const soundPreferenceKey=embedded?'ycf26-embed-sound-muted':'ycf26-sound-muted';
   const directoryReturn=useRef<string|null>(null),host=useRef<HTMLDivElement>(null),api=useRef<WorldApi|null>(null),presence=useRef<ReturnType<typeof createPresenceClient>|null>(null);
   const audio=useRef<ReturnType<typeof createGameAudio>|null>(null);
   const [muted,setMuted]=useState(()=>{
-    try{return localStorage.getItem(soundPreferenceKey)==='true';}catch{return false;}
+    try{
+      const saved=localStorage.getItem(soundPreferenceKey);
+      return saved===null?embedded:saved==='true';
+    }catch{return embedded;}
   });
   const [panel,setPanel]=useState<Panel>(null),[webgl,setWebgl]=useState(true),[query,setQuery]=useState(''),[facadeError,setFacadeError]=useState<string|null>(null);
   const [companyProfile,setCompanyProfile]=useState<NormalizedExhibitionRecord|null>(null),[venueAction,setVenueAction]=useState<VenueActionResult|null>(null);
@@ -238,7 +240,7 @@ export function App({makeWorld=createWorld}:{makeWorld?:typeof createWorld}){
   const actionLabel=nearbyPhotoBooth?'Enter photo booth':nearbyStreetFood?.label??nearbyAction?.label??(nearbyBooth?`Open ${nearbyBooth.record.name} startup, founders, and actions`:state.nearby==='street-desk'?'Join or leave the fictional TBPN desk':place==='street'?'Explore the neighborhood':'Step inside the orange circle to view the startup and founders');
   const doorwayCue=yc580DoorPrompt(place,state.nearby,state.nearbyVenueId);
 
-  return <main onClickCapture={event=>{
+  return <main className={embedded?'game-embed':undefined} onClickCapture={event=>{
     const control=(event.target as Element).closest?.('button,a[href],summary');
     if(control&&!control.classList.contains('sound-toggle'))audio.current?.play('action');
   }}><div className="scene-ui" inert={modalOpen}>
@@ -261,6 +263,7 @@ export function App({makeWorld=createWorld}:{makeWorld?:typeof createWorld}){
       {doorwayCue&&<button type="button" className="yc580-door-cue" onClick={()=>api.current?.interact()}>{doorwayCue}</button>}
       {!state.arriving&&<div className="touch-controls"><div className="joystick" role="group" aria-label="Touch movement joystick" onPointerDown={e=>{e.currentTarget.setPointerCapture(e.pointerId);const r=e.currentTarget.getBoundingClientRect();api.current?.input(Math.max(-1,Math.min(1,(e.clientX-r.left-r.width/2)/38)),Math.max(-1,Math.min(1,(e.clientY-r.top-r.height/2)/38)));}} onPointerMove={e=>{if(!e.currentTarget.hasPointerCapture(e.pointerId))return;const r=e.currentTarget.getBoundingClientRect();api.current?.input(Math.max(-1,Math.min(1,(e.clientX-r.left-r.width/2)/38)),Math.max(-1,Math.min(1,(e.clientY-r.top-r.height/2)/38)));}} onPointerUp={()=>api.current?.input(0,0)} onPointerCancel={()=>api.current?.input(0,0)} onLostPointerCapture={()=>api.current?.input(0,0)}><span>↑<br/>← <b>●</b> →<br/>↓</span></div>{!doorwayCue&&<button className="touch-action" onClick={()=>api.current?.interact()} aria-label={actionLabel}>↗</button>}</div>}
     </>}
+    {embedded&&<a className="open-full-game" href="/" target="_blank" rel="noopener noreferrer">Open full game</a>}
     {state.arriving&&webgl&&<div className="arrival-status" role="status" aria-live="polite">Arriving on Dogpatch street…</div>}
     </div>
 

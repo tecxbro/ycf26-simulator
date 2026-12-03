@@ -9,4 +9,5 @@ import './neighborhood/map.css';
 import './photo-booth.css';
 import './streetLife.css';
 import './wayfinding.css';
-createRoot(document.getElementById('root')!).render(<App/>);
+const embedded = /^\/embed\/?$/.test(window.location.pathname);
+createRoot(document.getElementById('root')!).render(<App embedded={embedded}/>);

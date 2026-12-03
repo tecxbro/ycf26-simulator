@@ -34,7 +34,16 @@ export function CompanySearch({ onChoose }: { onChoose: (companyId: string) => v
   >
     <input type="search" aria-label="Search companies" placeholder="Search companies" autoComplete="off"
       value={query} onChange={event => { setQuery(event.target.value); setActive(true); }}
-      onKeyDown={event => { if (event.key === 'Escape' && active && query) { event.stopPropagation(); setActive(false); } }} />
+      onKeyDown={event => {
+        if (event.key === 'Enter' && !event.nativeEvent.isComposing) {
+          event.preventDefault();
+          if (results[0]) choose(results[0].id);
+        }
+        if (event.key === 'Escape' && active && query) {
+          event.stopPropagation();
+          setActive(false);
+        }
+      }} />
     {active && query.trim() && <div className="booth-search-results">
       {results.length ? <ul aria-label="Matching booths">{results.map(company => <li key={company.id}>
         <button type="button" onClick={() => choose(company.id)}>

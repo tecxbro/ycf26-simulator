@@ -24,7 +24,7 @@ export default {
   plugins: [{
     name: 'known-company-route-fallback',
     configurePreviewServer(server) {
-      server.middlewares.use((request, _response, next) => {
+      server.middlewares.use((request, response, next) => {
         if (request.method !== 'GET' && request.method !== 'HEAD') return next();
         let requestedUrl;
         try {
@@ -32,7 +32,9 @@ export default {
         } catch {
           return next();
         }
-        if (!companyPaths.has(requestedUrl.pathname)) return next();
+        const embedded = requestedUrl.pathname === '/embed' || requestedUrl.pathname === '/embed/';
+        if (!embedded && !companyPaths.has(requestedUrl.pathname)) return next();
+        if (embedded) response.setHeader('Content-Security-Policy', "frame-ancestors 'self' https://x.com https://*.x.com https://twitter.com https://*.twitter.com");
         request.url = `/index.html${requestedUrl.search}`;
         next();
       });

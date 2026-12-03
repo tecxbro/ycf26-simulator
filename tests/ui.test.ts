@@ -385,11 +385,11 @@ test('expanded area map opens a local guide with typed, venue-aware directions',
     const input=dialog.querySelector('input') as HTMLInputElement;
     const setter=Object.getOwnPropertyDescriptor(dom.window.HTMLInputElement.prototype,'value')!.set!;
     await act(async()=>{setter.call(input,'Where is the cafeteria?');input.dispatchEvent(new dom.window.Event('input',{bubbles:true}));});
-    await click(dialog.querySelector('button[type="submit"]') as HTMLElement);
+    await click(dialog.querySelector('.wayfinding-guide__form button') as HTMLElement);
     assert.match(dialog.querySelector('[role="log"]')?.textContent??'',/Where is the cafeteria\?.*brown 560.*cafeteria/s);
     await act(async()=>stateUpdate({place:'yc-560',x:0,z:0,nearby:null,fps:60,arriving:false}));
     await act(async()=>{setter.call(input,'Where is Devin Dash?');input.dispatchEvent(new dom.window.Event('input',{bubbles:true}));});
-    await click(dialog.querySelector('button[type="submit"]') as HTMLElement);
+    await click(dialog.querySelector('.wayfinding-guide__form button') as HTMLElement);
     assert.match(dialog.querySelector('[role="log"]')?.textContent??'',/already inside brown 560/);
     assert.match(dialog.querySelector('[role="log"]')?.textContent??'',/Devin Dash is an informational counter and does not place orders/);
     assert.match(dialog.querySelector('[role="log"]')?.textContent??'',/Use the YC Partner Simulator kiosk to open the simulator/s);
@@ -405,7 +405,7 @@ test('expanded area map opens a local guide with typed, venue-aware directions',
 
 
 test('company search replaces the booth Map control and moves to a matching booth',async()=>{
-  const dom=new JSDOM('<!doctype html><div id="test-root"></div>',{url:'http://localhost'});
+  const dom=new JSDOM('<!doctype html><div id="test-root"></div>',{url:'http://localhost/embed/'});
   const globals=globalThis as unknown as Record<string,unknown>;
   const previous={window:globals.window,document:globals.document,HTMLElement:globals.HTMLElement,ResizeObserver:globals.ResizeObserver,IS_REACT_ACT_ENVIRONMENT:globals.IS_REACT_ACT_ENVIRONMENT};
   Object.assign(globals,{window:dom.window,document:dom.window.document,HTMLElement:dom.window.HTMLElement,IS_REACT_ACT_ENVIRONMENT:true,ResizeObserver:class{observe(){}disconnect(){}}});
@@ -423,9 +423,11 @@ test('company search replaces the booth Map control and moves to a matching boot
   };
   const root=createRoot(document.getElementById('test-root')!);
   try{
-    await act(async()=>root.render(createElement(AppComponent!,{makeWorld})));
+    await act(async()=>root.render(createElement(AppComponent!,{makeWorld,embedded:true})));
     await act(async()=>report({place:'street',x:0,z:0,nearby:null,fps:60,arriving:false}));
-    assert.ok(document.querySelector('.game-tools input[type="search"]'));
+    assert.ok(document.querySelector('.game-embed .game-tools input[type="search"]'));
+    assert.equal(document.querySelector('.game-embed .sound-toggle')?.getAttribute('aria-pressed'),'false');
+    assert.equal(document.querySelector('.open-full-game')?.getAttribute('target'),'_blank');
     await act(async()=>select('company:rodeo-robotics'));
     const company=document.querySelector('[role="dialog"]')!;
     assert.equal(company.querySelector('.neighborhood-map-toggle'),null);
@@ -435,7 +437,7 @@ test('company search replaces the booth Map control and moves to a matching boot
     const setter=Object.getOwnPropertyDescriptor(dom.window.HTMLInputElement.prototype,'value')!.set!;
     await act(async()=>{input.focus();setter.call(input,'Maritime');input.dispatchEvent(new dom.window.Event('input',{bubbles:true}));});
     assert.match(company.querySelector('.booth-search-results button')?.textContent??'',/Maritime/);
-    await act(async()=>input.form?.dispatchEvent(new dom.window.Event('submit',{bubbles:true,cancelable:true})));
+    await act(async()=>input.dispatchEvent(new dom.window.KeyboardEvent('keydown',{key:'Enter',bubbles:true,cancelable:true})));
     assert.deepEqual(visited,['maritime']);
     assert.equal(document.querySelector('[role="dialog"]'),null);
     assert.equal(document.activeElement?.tagName,'CANVAS');
