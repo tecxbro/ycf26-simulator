@@ -90,8 +90,8 @@ test('All three game entrances have distinct reachable approaches and preserve t
   street.dispose();
 });
 
-test('unreviewed source-dependent model is absent while entry anchors remain stable', () => {
-  assert.equal(existsSync(new URL('../public/assets/yc580/', import.meta.url)), false);
+test('the authorized White 580 model ships with stable entry anchors', () => {
+  assert.equal(existsSync(new URL('../public/assets/yc580/white580-successor-doorway-open-v01.glb', import.meta.url)), true);
   assert.equal(Object.keys(STREET_ENTRANCES).length, 3);
   assert.ok(Object.values(STREET_ENTRANCES).every(entry => entry.door && entry.approach));
 });

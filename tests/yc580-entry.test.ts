@@ -1,14 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {RUNTIME_VENUES} from '../src/runtime-venues';
-import {streetEntranceForVenue,venueCrossing} from '../src/venue-navigation';
+import {createDogpatchStreet} from '../src/dogpatch-street';
+import {moveInVenue,RUNTIME_VENUES} from '../src/runtime-venues';
+import {interactWithYc580Door,streetEntranceForVenue,venueCrossing} from '../src/venue-navigation';
 import {prioritizeYc580Door,yc580DoorArmedAfterTransition,yc580DoorPrompt} from '../src/yc580-entry';
 
 const yc580=RUNTIME_VENUES.find(venue=>venue.id==='yc-580')!;
 
-test('white 580 doorway cue is temporary and explains walking through both ways',()=>{
-  assert.equal(yc580DoorPrompt('street','door','yc-580'),'Walk through to enter white 580');
-  assert.equal(yc580DoorPrompt('yc-580','door','yc-580'),'Walk through to return to 20th Street');
+test('white 580 doorway action appears only near the entry or exit',()=>{
+  assert.equal(yc580DoorPrompt('street','door','yc-580'),'Enter White 580');
+  assert.equal(yc580DoorPrompt('yc-580','door','yc-580'),'Return to 20th Street');
   assert.equal(yc580DoorPrompt('street',null,'yc-580'),undefined);
   assert.equal(yc580DoorPrompt('yc-580','company:sample','yc-580'),undefined);
   assert.equal(yc580DoorPrompt('street','door','yc-560'),undefined);
@@ -56,4 +57,36 @@ test('white 580 accepts sideways entry and return when the path crosses within e
     {x:yc580.exit.x+3.5,z:yc580.exit.z+.2},
     true,true,RUNTIME_VENUES);
   assert.equal(returned?.venueId,'street','exit intersection is inside even if the endpoint is sideways');
+});
+
+test('white 580 entry works when walking along the facade from either side',()=>{
+  const entrance=streetEntranceForVenue('yc-580');
+  const street=createDogpatchStreet({textured:false,labels:false});
+  try{
+    for(const side of [-1,1]){
+      let position={x:entrance.approach.x+side*4,z:entrance.approach.z-.35};
+      let entered;
+      for(let frame=0;frame<24&&!entered;frame++){
+        const next=moveInVenue('street',position,-side*.22,0,street.obstacles);
+        entered=venueCrossing('street',position,next,true,true,RUNTIME_VENUES);
+        position=next;
+      }
+      assert.equal(entered?.venueId,'yc-580');
+    }
+    const before={x:entrance.approach.x+1.4,z:entrance.approach.z+.35};
+    const next=moveInVenue('street',before,-.22,0,street.obstacles);
+    assert.equal(venueCrossing('street',before,next,true,true,RUNTIME_VENUES),undefined);
+  }finally{
+    street.dispose();
+  }
+});
+
+test('the nearby White 580 action enters or exits through the same portal',()=>{
+  const entrance=streetEntranceForVenue('yc-580');
+  assert.deepEqual(interactWithYc580Door('street',entrance.approach,RUNTIME_VENUES),
+    {venueId:'yc-580',spawn:yc580.spawn,portalId:'yc-580-entry'});
+  assert.deepEqual(interactWithYc580Door('yc-580',yc580.exit,RUNTIME_VENUES),
+    {venueId:'street',spawn:entrance.return,portalId:'yc-580-exit'});
+  assert.equal(interactWithYc580Door('street',{x:entrance.approach.x+3,z:entrance.approach.z},RUNTIME_VENUES),undefined);
+  assert.equal(interactWithYc580Door('yc-560',yc580.exit,RUNTIME_VENUES),undefined);
 });

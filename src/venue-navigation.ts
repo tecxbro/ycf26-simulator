@@ -23,6 +23,30 @@ export const IRON_WORKS_VENUE:InteriorVenue={
   movementBounds:HALL_BOUNDS,cameraBounds:HALL_CAMERA_BOUNDS
 };
 
+
+function transitionThroughDoor(current:VenueId,venue:InteriorVenue):VenueTransition{
+  return current==='street'
+    ? {venueId:venue.id,spawn:{...venue.spawn},portalId:`${venue.id}-entry`}
+    : {venueId:'street',spawn:{...streetEntranceForVenue(venue.id).return},portalId:`${venue.id}-exit`};
+}
+
+export function interactWithYc580Door(
+  current:VenueId,position:VenuePoint,venues:readonly InteriorVenue[],
+):VenueTransition|undefined{
+  if(current!=='street'&&current!=='yc-580')return;
+  const venue=venues.find(candidate=>candidate.id==='yc-580');
+  if(!venue)return;
+  const door=current==='street'?streetEntranceForVenue(venue.id).approach:venue.exit;
+  if(Math.hypot(position.x-door.x,position.z-door.z)<3)return transitionThroughDoor(current,venue);
+}
+
+function reachedYc580FromTheSide(before:VenuePoint,after:VenuePoint){
+  const {approach,halfWidth}=STREET_ENTRANCES.yc580;
+  return after.z<=approach.z
+    && Math.abs(before.x-approach.x)>halfWidth
+    && Math.abs(after.x-approach.x)<=halfWidth;
+}
+
 // Only supplied, available scene definitions participate: no wrong-room fallback.
 export function venueCrossing(
   current:VenueId,before:VenuePoint,after:VenuePoint,armed:boolean,active:boolean,
@@ -30,16 +54,14 @@ export function venueCrossing(
 ):VenueTransition|undefined{
   if(current==='street'){
     for(const venue of venues){
-      if(crossedVenueEntrance(before,after,streetEntranceForVenue(venue.id),armed,active)){
-        return {venueId:venue.id,spawn:{...venue.spawn},portalId:`${venue.id}-entry`};
-      }
+      const crossed=crossedVenueEntrance(before,after,streetEntranceForVenue(venue.id),armed,active);
+      const approachedFromSide=venue.id==='yc-580'&&armed&&active&&reachedYc580FromTheSide(before,after);
+      if(crossed||approachedFromSide)return transitionThroughDoor(current,venue);
     }
     return;
   }
   const venue=venues.find(v=>v.id===current);
   if(!venue)return;
   const gate=venue.exitGate??{approach:venue.exit,outward:{x:0,z:-1},halfWidth:2.5};
-  if(crossedVenueEntrance(before,after,gate,armed,active)){
-    return {venueId:'street',spawn:{...streetEntranceForVenue(current).return},portalId:`${current}-exit`};
-  }
+  if(crossedVenueEntrance(before,after,gate,armed,active))return transitionThroughDoor(current,venue);
 }

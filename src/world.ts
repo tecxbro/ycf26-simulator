@@ -8,7 +8,7 @@ import {canJoinStreetDesk} from './streetLifeData';
 import {findNearbyStreetFoodStand} from './streetFoodActions';
 import {PHOTO_BOOTH_ENABLED} from './featureFlags';
 import {HALL_CAMERA_BOUNDS,HALL_LIGHTING} from './hall-layout';
-import {streetEntranceForVenue,venueCrossing,type InteriorVenueId,type VenueId,type VenueTransition} from './venue-navigation';
+import {interactWithYc580Door,streetEntranceForVenue,venueCrossing,type InteriorVenueId,type VenueId,type VenueTransition} from './venue-navigation';
 import {ambientMotion} from './motion';
 import {createArrivalHand} from './arrival';
 import {acceptsWorldKey,advanceArrivalClock,arrivalFrame,canAcceptWorldInput,doorArmedAfterTransition,INITIAL_STREET_VIEW,isOrbitDragStarted,orbitAngles,shouldReportWorldState} from './navigation';
@@ -198,7 +198,15 @@ export function createWorld(host:HTMLElement,onState:(s:WorldState)=>void,onPers
     return true;
   }
   function worldInputReady(){return canAcceptWorldInput(paused,arrivalFrame(arrivalTime,motionPreference.matches).active,arrivalAcknowledged);}
-  function interaction(){if(!worldInputReady())return;if(nearby==='photo-booth')onPhotoBooth();else if(nearby==='street-desk')streetLife?.interact();else if(nearby&&nearby!=='door')onPerson(nearby);}
+  function interaction(){
+    if(!worldInputReady())return;
+    if(nearby==='door'){
+      const transition=doorArmed?interactWithYc580Door(place,position,venueDefinitions):undefined;
+      if(transition)onVenueTransition(transition);
+    }else if(nearby==='photo-booth')onPhotoBooth();
+    else if(nearby==='street-desk')streetLife?.interact();
+    else if(nearby)onPerson(nearby);
+  }
   function keydown(e:KeyboardEvent){if(!acceptsWorldKey(e.target,e.key,paused))return;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' '].includes(e.key))e.preventDefault();keys.add(e.key.toLowerCase());if(e.key.toLowerCase()==='e'&&!e.repeat)interaction();}
   const keyup=(e:KeyboardEvent)=>keys.delete(e.key.toLowerCase());const blur=()=>{keys.clear();joy={x:0,y:0};};window.addEventListener('keydown',keydown);window.addEventListener('keyup',keyup);window.addEventListener('blur',blur);
   let drag:{x:number;y:number;startX:number;startY:number;pointer:number}|null=null;const canvas=renderer.domElement;
