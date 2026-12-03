@@ -4,6 +4,7 @@ import './style.css';
 import './arrival.css';
 import './yc580-entry.css';
 import './founder-portrait.css';
+import './booth-ui.css';
 import './neighborhood/map.css';
 import './photo-booth.css';
 import './streetLife.css';

@@ -130,7 +130,8 @@ test('published booth approaches and directory founder links keep company-first 
   assert.equal(samCompanyCard.querySelector('h2')?.textContent,samBooth.record.name);
   const boothContentOrder=Array.from(samCompanyCard.querySelectorAll('h2,h3,.company-founder-grid,.company-actions'));
   assert.deepEqual(boothContentOrder,[samCompanyCard.querySelector('h2'),samCompanyCard.querySelector('h3'),samCompanyCard.querySelector('.company-founder-grid'),samCompanyCard.querySelector('.company-actions')]);
-  assert.equal(samCompanyCard.querySelector('.person-summary,figure'),null,'booth card omits summary and artwork before founders');
+  assert.equal(samCompanyCard.querySelector('.company-overview p')?.textContent,samBooth.record.summary);
+  assert.equal(samCompanyCard.querySelector('figure'),null);
   assert.deepEqual(companyFounderNames(samCompanyCard),expectedSamFounderNames);
   const founderTiles=Array.from(samCompanyCard.querySelectorAll<HTMLElement>('.company-founder-tile'));
   assert.equal(founderTiles.length,expectedSamFounderNames.length);
@@ -395,6 +396,49 @@ test('expanded area map opens a local guide with typed, venue-aware directions',
     await act(async()=>document.dispatchEvent(new dom.window.KeyboardEvent('keydown',{key:'Escape',bubbles:true,cancelable:true})));
     assert.equal(document.querySelector('[role="dialog"]'),null);
     assert.equal(paused,false);
+  }finally{
+    await act(async()=>root.unmount());
+    dom.window.close();
+    for(const [key,value] of Object.entries(previous)){if(value===undefined)delete globals[key];else globals[key]=value;}
+  }
+});
+
+
+test('company search replaces the booth Map control and moves to a matching booth',async()=>{
+  const dom=new JSDOM('<!doctype html><div id="test-root"></div>',{url:'http://localhost'});
+  const globals=globalThis as unknown as Record<string,unknown>;
+  const previous={window:globals.window,document:globals.document,HTMLElement:globals.HTMLElement,ResizeObserver:globals.ResizeObserver,IS_REACT_ACT_ENVIRONMENT:globals.IS_REACT_ACT_ENVIRONMENT};
+  Object.assign(globals,{window:dom.window,document:dom.window.document,HTMLElement:dom.window.HTMLElement,IS_REACT_ACT_ENVIRONMENT:true,ResizeObserver:class{observe(){}disconnect(){}}});
+  const {createRoot}=await import('react-dom/client');
+  let report:(state:WorldState)=>void=()=>{};
+  let select:(id:string)=>void=()=>{};
+  const visited:(string|null)[]=[];
+  const makeWorld=(host:HTMLElement,onState:(state:WorldState)=>void,onPerson:(id:string)=>void):WorldApi=>{
+    report=onState;
+    select=onPerson;
+    const canvas=document.createElement('canvas');
+    canvas.tabIndex=0;
+    host.append(canvas);
+    return {acknowledgeArrival(){},pause(){},setTarget(){},goToCompany(id){visited.push(id);return true;},input(){},interact(){},enter(){},destroy(){canvas.remove();}};
+  };
+  const root=createRoot(document.getElementById('test-root')!);
+  try{
+    await act(async()=>root.render(createElement(AppComponent!,{makeWorld})));
+    await act(async()=>report({place:'street',x:0,z:0,nearby:null,fps:60,arriving:false}));
+    assert.ok(document.querySelector('.game-tools input[type="search"]'));
+    await act(async()=>select('company:rodeo-robotics'));
+    const company=document.querySelector('[role="dialog"]')!;
+    assert.equal(company.querySelector('.neighborhood-map-toggle'),null);
+    assert.match(company.querySelector('.company-overview p')?.textContent??'',/servicing and maintaining vehicles/);
+    assert.equal(company.querySelector('.company-overview a')?.getAttribute('href'),'https://www.ycombinator.com/companies/rodeo-robotics');
+    const input=company.querySelector('input[type="search"]') as HTMLInputElement;
+    const setter=Object.getOwnPropertyDescriptor(dom.window.HTMLInputElement.prototype,'value')!.set!;
+    await act(async()=>{input.focus();setter.call(input,'Maritime');input.dispatchEvent(new dom.window.Event('input',{bubbles:true}));});
+    assert.match(company.querySelector('.booth-search-results button')?.textContent??'',/Maritime/);
+    await act(async()=>input.form?.dispatchEvent(new dom.window.Event('submit',{bubbles:true,cancelable:true})));
+    assert.deepEqual(visited,['maritime']);
+    assert.equal(document.querySelector('[role="dialog"]'),null);
+    assert.equal(document.activeElement?.tagName,'CANVAS');
   }finally{
     await act(async()=>root.unmount());
     dom.window.close();

@@ -7,7 +7,7 @@ export function Dialog({label,className,close,children}:{label:string;className:
   useEffect(()=>{
     const previous=document.activeElement as HTMLElement|null;
     const controls=()=>Array.from(ref.current?.querySelectorAll<HTMLElement>('button:not(:disabled),input,a[href],summary,[tabindex="0"]')||[]);
-    controls()[0]?.focus();
+    (ref.current?.querySelector<HTMLElement>('[data-initial-focus]') ?? controls()[0])?.focus();
     const key=(event:KeyboardEvent)=>{
       if(event.key==='Escape'){event.preventDefault();closeRef.current?.();}
       if(event.key!=='Tab')return;

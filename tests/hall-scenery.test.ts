@@ -2,7 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import * as T from 'three';
 import { createHallScenery } from '../src/hall-scenery';
-import { HALL_BOUNDS } from '../src/hall-layout';
+import { collides } from '../src/data';
+import { HALL_BOUNDS, HALL_STAGE_CHAIRS } from '../src/hall-layout';
 
 test('hall scenery contains its landmarks and releases shared GPU resources exactly once', () => {
   const previousDocument = globalThis.document;
@@ -11,7 +12,12 @@ test('hall scenery contains its landmarks and releases shared GPU resources exac
   try {
     const hall = createHallScenery();
     const parent = new T.Group(); parent.add(hall.root);
-    for (const name of ['polished-concrete-reflections', 'heritage-crane', 'presentation-stage']) assert.ok(hall.root.getObjectByName(name));
+    for (const name of ['polished-concrete-reflections', 'heritage-crane', 'presentation-stage', 'demo-day-stage-sign', 'stage-seating']) assert.ok(hall.root.getObjectByName(name));
+    assert.equal(HALL_STAGE_CHAIRS.length, 12);
+    for (const chair of HALL_STAGE_CHAIRS) {
+      assert.ok(collides(chair.x, chair.z, hall.obstacles));
+      assert.ok(!collides(0, chair.z, hall.obstacles), 'the stage aisle stays clear');
+    }
     const floorBox = new T.Box3().setFromObject(hall.root.getObjectByName('polished-concrete-reflections')!);
     assert.ok(floorBox.min.z < HALL_BOUNDS.minZ && floorBox.max.z > HALL_BOUNDS.maxZ, 'floor must cover the entire configured rear expansion, not leave walkable void');
     assert.ok(floorBox.min.x < -HALL_BOUNDS.x && floorBox.max.x > HALL_BOUNDS.x);

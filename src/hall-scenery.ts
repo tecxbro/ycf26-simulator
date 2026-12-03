@@ -1,6 +1,6 @@
 import * as T from 'three';
 import { Reflector } from 'three/addons/objects/Reflector.js';
-import { HALL_ROOM, HALL_STAGE, HALL_STRUCTURE_BAYS, HALL_SCENERY_OBSTACLES } from './hall-layout';
+import { HALL_ROOM, HALL_STAGE, HALL_STAGE_CHAIRS, HALL_STRUCTURE_BAYS, HALL_SCENERY_OBSTACLES } from './hall-layout';
 
 /** Original, reference-informed scenery. No models, photographs or fonts are fetched. */
 export function createHallScenery() {
@@ -251,8 +251,20 @@ export function createHallScenery() {
   const stageBackdrop=box(stage, 0, 4.2, HALL_STAGE.backdropZ, 16, 6.8, .2, green);
   stageBackdrop.name='hall-stage-backdrop'; stageBackdrop.userData.cameraOccluder=true;
   const markBackdropFace=(object:T.Object3D)=>{if(object instanceof T.Mesh)object.userData.cameraOccluder=true;};
-  sign(stage, ['SMALL TEAMS.', 'OUTSIZED IDEAS.'], 0, 4.7, HALL_STAGE.backdropZ + .15, 14.5, 4.2, '#304336', '#f4efdb').traverse(markBackdropFace);
-  sign(stage, ['F26  /  THE FOUNDER EXHIBITION'], 0, 1.55, HALL_STAGE.backdropZ + .2, 14, .75, '#304336', '#e1bd68').traverse(markBackdropFace);
+  const stageSign = sign(stage, ['YC F26 DEMO DAY'], 0, 4.7, HALL_STAGE.backdropZ + .15, 14.5, 4.2, '#304336', '#ff8542');
+  stageSign.name = 'demo-day-stage-sign';
+  stageSign.traverse(markBackdropFace);
+  const stageSeating = new T.Group();
+  stageSeating.name = 'stage-seating';
+  root.add(stageSeating);
+  const seatCushion = material('#737c67');
+  for (const { x, z } of HALL_STAGE_CHAIRS) {
+    box(stageSeating, x, .52, z, .62, .12, .52, seatCushion);
+    box(stageSeating, x, .87, z + .26, .62, .66, .12, oak);
+    for (const dx of [-.25, .25]) for (const dz of [-.2, .2]) {
+      box(stageSeating, x + dx, .25, z + dz, .055, .5, .055, iron);
+    }
+  }
   box(stage, -5.6, 1.25, HALL_STAGE.z + .5, 1, 1.8, .8, wood, true);
   // Wall-mounted wayfinding stays clear of the exterior camera corridor.
   const directory = new T.Group(); directory.name = 'hall-directory';

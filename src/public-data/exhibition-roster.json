@@ -633,7 +633,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20Axonnic",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Axonnic"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Axonnic",
+      "summary": "Captures muscle signals during physical tasks to train robots and other AI systems to understand human movement.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/axonnic",
+      "summarySourceField": "long_description"
     },
     {
       "id": "bayworks",
@@ -698,7 +701,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20Biomes",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Biomes"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Biomes",
+      "summary": "Helps deploy AI systems.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/biomes",
+      "summarySourceField": "description"
     },
     {
       "id": "blinka",
@@ -1240,7 +1246,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20Decent",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Decent"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Decent",
+      "summary": "An AI-enabled health insurance brokerage that helps employers compare and manage health plans year-round.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/decent-com",
+      "summarySourceField": "long_description"
     },
     {
       "id": "deepmark",
@@ -1283,7 +1292,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20Degla%20Inc",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Degla%20Inc"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Degla%20Inc",
+      "summary": "Builds drones that follow spoken instructions and adapt to what they encounter using onboard AI.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/degla-inc",
+      "summarySourceField": "long_description"
     },
     {
       "id": "deploy",
@@ -1588,7 +1600,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20Faraday",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Faraday"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Faraday",
+      "summary": "Builds AI agents that connect to industrial software and machines and learn how to automate operations.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/faraday",
+      "summarySourceField": "long_description"
     },
     {
       "id": "fire-wallet",
@@ -2365,7 +2380,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20Kiwi",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Kiwi"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Kiwi",
+      "summary": "Gives go-to-market teams and their AI agents a shared, traceable source of business data.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/kiwi",
+      "summarySourceField": "long_description"
     },
     {
       "id": "lantern-ai",
@@ -2463,7 +2481,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20Light%20Anchor",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Light%20Anchor"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Light%20Anchor",
+      "summary": "Builds and operates consumer brands using AI agents for marketing, operations, and product development.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/light-anchor",
+      "summarySourceField": "long_description"
     },
     {
       "id": "limnion",
@@ -2572,7 +2593,7 @@
     {
       "id": "maritime",
       "name": "Maritime",
-      "summary": "Managed cloud infrastructure for AI agents.",
+      "summary": "Managed cloud infrastructure that provisions and runs sandboxes for AI agents.",
       "ycProfileUrl": "https://www.ycombinator.com/companies/maritime",
       "sourceUrl": "https://www.ycombinator.com/companies/maritime",
       "websiteUrl": "https://maritime.sh/",
@@ -2589,7 +2610,9 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20Maritime",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Maritime"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Maritime",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/maritime",
+      "summarySourceField": "long_description"
     },
     {
       "id": "melty-gg",
@@ -2698,7 +2721,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20Mnemonic%20Labs",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Mnemonic%20Labs"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Mnemonic%20Labs",
+      "summary": "Builds AI world models for quantitative trading.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/mnemonic-labs",
+      "summarySourceField": "long_description"
     },
     {
       "id": "munito-ai",
@@ -2741,7 +2767,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20Native",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Native"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Native",
+      "summary": "An AI marketing assistant that runs campaigns, tracks competitors, and works from a business’s inbox.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/native",
+      "summarySourceField": "long_description"
     },
     {
       "id": "neomatter",
@@ -2833,7 +2862,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20Nodus%20Compute",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Nodus%20Compute"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Nodus%20Compute",
+      "summary": "Virtualizes GPU infrastructure so companies can share spare capacity across AI workloads.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/nodus-compute",
+      "summarySourceField": "long_description"
     },
     {
       "id": "nxtcure-labs",
@@ -3032,7 +3064,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20OpenScaffold",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20OpenScaffold"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20OpenScaffold",
+      "summary": "Builds working enterprise software from business requirements and connects it to existing systems and data.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/openscaffold",
+      "summarySourceField": "long_description"
     },
     {
       "id": "opera",
@@ -3266,7 +3301,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20Perceptual%20Labs",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Perceptual%20Labs"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Perceptual%20Labs",
+      "summary": "Researches how editing the internal weights of AI models can change their behavior.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/perceptual-labs",
+      "summarySourceField": "long_description"
     },
     {
       "id": "peritai",
@@ -3818,7 +3856,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20River",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20River"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20River",
+      "summary": "An AI assistant that works across apps, browser, files, and phone to carry out projects on a separate computer.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/rivereditor",
+      "summarySourceField": "long_description"
     },
     {
       "id": "rodeo-robotics",
@@ -4315,7 +4356,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20STASIS",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20STASIS"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20STASIS",
+      "summary": "Builds smart glasses that track eye movements and blood flow to measure cognitive performance, fatigue, and sleep.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/stasis",
+      "summarySourceField": "long_description"
     },
     {
       "id": "streamline-systems",
@@ -4650,7 +4694,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20Tilo",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Tilo"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Tilo",
+      "summary": "A Linux operating system where people and AI agents can work together in one shared workspace.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/tilo",
+      "summarySourceField": "long_description"
     },
     {
       "id": "tire-swing",
@@ -4693,7 +4740,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20Topos",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Topos"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Topos",
+      "summary": "An applied AI lab that builds systems of AI agents that work together as swarms.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/topos",
+      "summarySourceField": "long_description"
     },
     {
       "id": "trepo",
@@ -5016,7 +5066,10 @@
         }
       ],
       "investUrl": "sms:+14155055672?&body=I%20want%20to%20invest%20in%20Vorelios",
-      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Vorelios"
+      "jobsUrl": "sms:+14155055672?&body=I%20want%20a%20job%20at%20Vorelios",
+      "summary": "Develops AI that uses physics to solve engineering problems autonomously.",
+      "summarySourceUrl": "https://www.ycombinator.com/companies/vorelios",
+      "summarySourceField": "long_description"
     },
     {
       "id": "vorflux",

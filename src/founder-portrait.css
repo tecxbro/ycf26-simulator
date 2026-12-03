@@ -11,8 +11,8 @@
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 26%;
+  object-fit: contain;
+  object-position: center;
 }
 
 .founder-portrait__placeholder {
@@ -97,7 +97,8 @@
 }
 
 .company-founder-tile .founder-portrait {
-  height: 5.5rem;
+  height: auto;
+  aspect-ratio: 1;
   margin-bottom: 0.4rem;
   border-radius: 6px;
 }

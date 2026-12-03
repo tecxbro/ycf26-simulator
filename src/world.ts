@@ -35,7 +35,7 @@ export type WorldState = { place:VenueId|'hall'; x:number; z:number; floorY?:num
 export type WorldApi = { pause:(value:boolean)=>void; acknowledgeArrival:()=>void; enter:()=>void; setTarget:(id:string|null)=>void; goToCompany:(id:string|null)=>boolean; setRemotePlayers?:(players:readonly PresencePlayer[])=>void; input:(x:number,y:number)=>void; interact:()=>void; destroy:()=>void };
 export function selectionIdForExhibitionHit(target:{kind?:string;companyId:string;founderId?:string}){return `company:${target.companyId}`;}
 const geo = new T.BoxGeometry(1,1,1);
-export function createWorld(host:HTMLElement,onState:(s:WorldState)=>void,onPerson:(id:string)=>void,onPhotoBooth:()=>void=()=>{},onTransition:(event:VenueTransition)=>void=()=>{},onAssetError:(message:string)=>void=()=>{}):WorldApi {
+export function createWorld(host:HTMLElement,onState:(s:WorldState)=>void,onPerson:(id:string)=>void,onPhotoBooth:()=>void=()=>{},onTransition:(event:VenueTransition)=>void=()=>{},onAssetError:(message:string)=>void=()=>{},onFootstep:()=>void=()=>{}):WorldApi {
   const renderer=new T.WebGLRenderer({antialias:true,alpha:false,powerPreference:'high-performance'});
   renderer.setPixelRatio(Math.min(devicePixelRatio,1.5)); renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;
   renderer.setClearColor('#d9e4df');renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.2;
@@ -70,6 +70,7 @@ export function createWorld(host:HTMLElement,onState:(s:WorldState)=>void,onPers
   const hand=createArrivalHand();scene.add(hand.group);
   let place:VenueId='street',position={...STREET_SPAWN},obstacles:Obstacle[]=[],paused=true,nearby:string|null=null,yaw=INITIAL_STREET_VIEW.yaw,elevation=INITIAL_STREET_VIEW.elevation,zoom=INITIAL_STREET_VIEW.zoom,target:string|null=null,joy={x:0,y:0},last=0,elapsed=0,arrivalTime=0,doorArmed=true,frames=0,fps=60,report=0,raf=0,arrivalAcknowledged=false,lastArrivalActive=true;
   let routeCameraCompanyId:string|null=null;
+  let stepDistance=0;
   const remotePlayerVisuals=new Map<string,RemotePlayerVisual>();
   let remotePlayerSnapshot:readonly PresencePlayer[]=[];
   function createRemoteAvatar(name:string){
@@ -187,7 +188,7 @@ export function createWorld(host:HTMLElement,onState:(s:WorldState)=>void,onPers
     if(event.venueId!=='street'&&!venueDefinitions.some(v=>v.id===event.venueId))return;
     if(event.venueId==='street'&&previous==='street')return;
     routeCameraCompanyId=null;
-    place=event.venueId;position={...event.spawn};
+    place=event.venueId;position={...event.spawn};stepDistance=0;
     const entrance=previous==='street'?undefined:streetEntranceForVenue(previous);
     doorLatch=place==='street'?{...entrance!.approach}:{...activeInterior()!.exit};
     yaw=place==='street'?Math.atan2(entrance!.outward.x,entrance!.outward.z):0;
@@ -197,6 +198,7 @@ export function createWorld(host:HTMLElement,onState:(s:WorldState)=>void,onPers
     doorArmed=doorArmedAfterTransition(event.portalId)||yc580DoorArmedAfterTransition(previous,place);nearby=null;rebuild();onTransition(event);
   }
   function goToCompany(companyId:string|null):boolean{
+    stepDistance=0;
     target=null;routeCameraCompanyId=null;route.visible=false;marker.visible=false;
     if(companyId===null){
       blur();place='street';position={...STREET_SPAWN};yaw=INITIAL_STREET_VIEW.yaw;elevation=INITIAL_STREET_VIEW.elevation;zoom=INITIAL_STREET_VIEW.zoom;nearby=null;doorLatch={...STREET_DOOR};doorArmed=true;player.rotation.y=0;rebuild();
@@ -261,6 +263,8 @@ export function createWorld(host:HTMLElement,onState:(s:WorldState)=>void,onPers
       const dx=(ix*Math.cos(yaw)-iz*Math.sin(yaw))*speed*dt,dz=(-ix*Math.sin(yaw)-iz*Math.cos(yaw))*speed*dt;
       const movementObstacles=[...obstacles,...exhibition.getRuntimeColliders(place,venueFloorY(place,position)??0)];
       position=moveInVenue(place,position,dx,dz,movementObstacles);
+      stepDistance+=Math.hypot(position.x-before.x,position.z-before.z);
+      if(stepDistance>=1.26){stepDistance%=1.26;onFootstep();}
       const floor=venueFloorY(place,position)??0;
       if(Math.hypot(dx,dz)>.001){routeCameraCompanyId=null;player.rotation.y=Math.atan2(dx,dz);player.position.y=floor+(motionPreference.matches?0:Math.sin(elapsed*15)*.045);const legs=player.userData.legs as T.Mesh[];legs[0].rotation.x=motionPreference.matches?0:Math.sin(elapsed*13)*.3;legs[1].rotation.x=-legs[0].rotation.x;}else player.position.y=floor;
     }
