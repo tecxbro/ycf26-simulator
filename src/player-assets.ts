@@ -7,7 +7,7 @@ export function configurePlayerAssetLoading(manager: LoadingManager) {
 
   if (prefix) {
     manager.setURLModifier(url =>
-      url.startsWith('/assets/') || url.startsWith('/exhibitor-art/') ? prefix + url : url,
+      /^\/(assets|exhibitor-art|founder-portraits)\//.test(url) ? prefix + url : url,
     );
   }
 }
