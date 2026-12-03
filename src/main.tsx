@@ -1,6 +1,8 @@
 import {useState} from 'react';
 import {createRoot} from 'react-dom/client';
+import {DefaultLoadingManager} from 'three';
 import {App} from './app';
+import {configurePlayerAssetLoading} from './player-assets';
 import './style.css';
 import './arrival.css';
 import './yc580-entry.css';
@@ -23,5 +25,6 @@ function EmbeddedPlayer(){
   </main>;
 }
 
-const embedded=['/player.html','/embed','/embed/'].includes(window.location.pathname);
+const embedded=document.documentElement.hasAttribute('data-embedded-player');
+if(embedded)configurePlayerAssetLoading(DefaultLoadingManager);
 createRoot(document.getElementById('root')!).render(embedded?<EmbeddedPlayer/>:<App/>);

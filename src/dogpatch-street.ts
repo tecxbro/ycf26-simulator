@@ -1,3 +1,4 @@
+import {configurePlayerAssetLoading} from './player-assets';
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
@@ -324,6 +325,7 @@ export function createDogpatchStreet(options: StreetOptions = {}): DogpatchStree
           options.onFacadeAssetError?.(message);
         };
         const manager=new T.LoadingManager(undefined,undefined,failedUrl=>reportFacadeLoadError(`Failed to load 580 facade resource: ${failedUrl}`));
+        configurePlayerAssetLoading(manager);
         assetTasks.push(new GLTFLoader(manager).loadAsync(url).then(({ scene: model }) => {
           if (disposed) { disposeLoadedAsset(model); return; }
           model.updateMatrixWorld(true);
