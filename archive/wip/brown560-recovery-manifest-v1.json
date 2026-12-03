@@ -1,0 +1,518 @@
+{
+  "title": "Brown560 WIP sanitized recovery manifest v1",
+  "status": "review-only; not integrated into V16/live; existing brown560 model unchanged",
+  "created_utc": "2026-12-03T01:33:00.162497+00:00",
+  "safety_summary": {
+    "original_zip_hashes_verified_against_publisher_manifest": true,
+    "raw_external_reference_images_and_source-comparison_images_excluded": true,
+    "provider-hosted_asset_URL_members_excluded": true,
+    "credential_like_patterns_in_sanitized_text_and_GLTF_JSON": 0,
+    "signed_URL_pattern_matches_in_sanitized_text_and_GLTF_JSON": 0,
+    "URL_strings_in_sanitized_members": 0,
+    "GLB_external_resource_uris": 0,
+    "no_new_models_or_paid_runs": true
+  },
+  "archives": [
+    {
+      "original": "brown560-yc-deliverables-v4.zip",
+      "expected": "e105a9a770fbf0162825e62fab64fd35c8c49a42236bf987def9f722ddda6c37",
+      "verified_original_sha256": "e105a9a770fbf0162825e62fab64fd35c8c49a42236bf987def9f722ddda6c37",
+      "original_size_bytes": 37846564,
+      "sanitized": "brown560-yc-deliverables-v4-sanitized-recovery-v1.zip",
+      "sanitized_sha256": "cc6d4d3e372f92af387c6422d5f970f417cb7dcabc259a1443e7873fee37efe2",
+      "sanitized_size_bytes": 26383439,
+      "notes": "Original genuine Fal v4 GLB with exact-file renders. Review only: about five axes, arched lower windows and pale materials remain; no gameplay fit or clearance certification.",
+      "member_records": [
+        {
+          "path": "brown560-fal-output-v4.glb",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "3808a7c8335ed4b16f0e5ea3bc608f77242bf9a413bc9e8c3dcfbc284b0aeb7a",
+          "recovery_member_sha256": "3808a7c8335ed4b16f0e5ea3bc608f77242bf9a413bc9e8c3dcfbc284b0aeb7a"
+        },
+        {
+          "path": "quality-review-v4.md",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "19e373e89baf34653f915d055c848e75666c97ecb2b779c800282662f82e69ad",
+          "recovery_member_sha256": "19e373e89baf34653f915d055c848e75666c97ecb2b779c800282662f82e69ad"
+        },
+        {
+          "path": "render_cycles.py",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "16ea5972114fb404e6b9ef0ae98862f1777276927351b238ff4e5b68db72e4b6",
+          "recovery_member_sha256": "16ea5972114fb404e6b9ef0ae98862f1777276927351b238ff4e5b68db72e4b6"
+        },
+        {
+          "path": "inspect_entry.py",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "ae7f4a221e426cc115c0091a7ec31734e0007cf17f170f568ef18fba8d56c5f4",
+          "recovery_member_sha256": "ae7f4a221e426cc115c0091a7ec31734e0007cf17f170f568ef18fba8d56c5f4"
+        },
+        {
+          "path": "renders/v4/brown560-front-cycles.png",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "cd0ed120a1aa1a742f97d8ff83ded9795499ec5a55024e61458044d02ba1c87e",
+          "recovery_member_sha256": "cd0ed120a1aa1a742f97d8ff83ded9795499ec5a55024e61458044d02ba1c87e"
+        },
+        {
+          "path": "renders/v4/brown560-three-quarter-cycles.png",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "850c92b825bcd108d04bde8be9a6d21cf0910a62f9ffcf36be9782869058a138",
+          "recovery_member_sha256": "850c92b825bcd108d04bde8be9a6d21cf0910a62f9ffcf36be9782869058a138"
+        },
+        {
+          "path": "renders/v4/brown560-entry-cycles.png",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "8429b9d33f8069e0a63f0e39908f9823d99b1a918803f342d5e16a4dbea0c2a7",
+          "recovery_member_sha256": "8429b9d33f8069e0a63f0e39908f9823d99b1a918803f342d5e16a4dbea0c2a7"
+        },
+        {
+          "path": "renders/v4/render.log",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "af3e1e7f2ad99abf44ee2f5a8dcbc08d11acf379bf7fbf019d22db85ad56ce30",
+          "recovery_member_sha256": "af3e1e7f2ad99abf44ee2f5a8dcbc08d11acf379bf7fbf019d22db85ad56ce30"
+        },
+        {
+          "path": "renders/v4/entry-rays.log",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "1df5430b748f59a07aa071d0ed79ece93e4fc07c2ef8871fc6125b5d2fd5878a",
+          "recovery_member_sha256": "1df5430b748f59a07aa071d0ed79ece93e4fc07c2ef8871fc6125b5d2fd5878a"
+        },
+        {
+          "path": "README-v4.md",
+          "action": "excluded",
+          "reason": "Provider request/result metadata or Fal-hosted asset URL member excluded; URL values are not redistributed."
+        },
+        {
+          "path": "generation-request-v4.json",
+          "action": "excluded",
+          "reason": "Provider request/result metadata or Fal-hosted asset URL member excluded; URL values are not redistributed."
+        },
+        {
+          "path": "generation-request-v4-attempt1.json",
+          "action": "excluded",
+          "reason": "Provider request/result metadata or Fal-hosted asset URL member excluded; URL values are not redistributed."
+        },
+        {
+          "path": "fal-submission-v4.json",
+          "action": "excluded",
+          "reason": "Provider request/result metadata or Fal-hosted asset URL member excluded; URL values are not redistributed."
+        },
+        {
+          "path": "fal-submission-v4-attempt1.json",
+          "action": "excluded",
+          "reason": "Provider request/result metadata or Fal-hosted asset URL member excluded; URL values are not redistributed."
+        },
+        {
+          "path": "fal-result-v4.json",
+          "action": "excluded",
+          "reason": "Provider request/result metadata or Fal-hosted asset URL member excluded; URL values are not redistributed."
+        },
+        {
+          "path": "fal-result-v4-attempt1.json",
+          "action": "excluded",
+          "reason": "Provider request/result metadata or Fal-hosted asset URL member excluded; URL values are not redistributed."
+        },
+        {
+          "path": "source-comparison-v4.png",
+          "action": "excluded",
+          "reason": "Comparison image contains an external source screenshot; excluded."
+        },
+        {
+          "path": "create_source_comparison.py",
+          "action": "excluded",
+          "reason": "Comparison image contains an external source screenshot; excluded."
+        },
+        {
+          "path": "reference/",
+          "action": "excluded",
+          "reason": "Raw external reference screenshot/input directory excluded; no source images are redistributed."
+        },
+        {
+          "path": "reference/560-20th-entry-sep-2026.png",
+          "action": "excluded",
+          "reason": "Raw external reference screenshot/input directory excluded; no source images are redistributed."
+        },
+        {
+          "path": "reference/eastward-560-and-580-sep-2026.png",
+          "action": "excluded",
+          "reason": "Raw external reference screenshot/input directory excluded; no source images are redistributed."
+        },
+        {
+          "path": "renders/v4/",
+          "action": "excluded",
+          "reason": "Not required in the concise sanitized recovery set; retained only exact GLBs, pure renders, safe provenance/scripts and QA logs."
+        },
+        {
+          "path": "renders/v4/fal-preview.webp",
+          "action": "excluded",
+          "reason": "Provider preview is not an exact-file game deliverable; excluded."
+        }
+      ],
+      "sanitized_members": [
+        "brown560-fal-output-v4.glb",
+        "quality-review-v4.md",
+        "render_cycles.py",
+        "inspect_entry.py",
+        "renders/v4/brown560-front-cycles.png",
+        "renders/v4/brown560-three-quarter-cycles.png",
+        "renders/v4/brown560-entry-cycles.png",
+        "renders/v4/render.log",
+        "renders/v4/entry-rays.log"
+      ],
+      "glb_hashes": [
+        {
+          "filename": "brown560-fal-output-v4.glb",
+          "sha256": "3808a7c8335ed4b16f0e5ea3bc608f77242bf9a413bc9e8c3dcfbc284b0aeb7a",
+          "external_resource_uris": 0
+        }
+      ]
+    },
+    {
+      "original": "brown560-v4-material-derivative-v2.zip",
+      "expected": "7e284b347ca98170da005001bf8dc938ed9da5b17426e2dc519a0552f1eb0d3f",
+      "verified_original_sha256": "7e284b347ca98170da005001bf8dc938ed9da5b17426e2dc519a0552f1eb0d3f",
+      "original_size_bytes": 60863784,
+      "sanitized": "brown560-v4-material-derivative-v2-sanitized-recovery-v1.zip",
+      "sanitized_sha256": "2867c1477c7e967ffa628180f88deb87a7a132382e7089bc5319a78b5cfd748f",
+      "sanitized_size_bytes": 46309441,
+      "notes": "Material-only derivative and exact-file renders. Geometry remains the five-axis v4 layout with arched lower windows; stone remains lighter than intended. Review only; no gameplay fit or clearance certification.",
+      "member_records": [
+        {
+          "path": "brown560-fal-output-v4.glb",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "3808a7c8335ed4b16f0e5ea3bc608f77242bf9a413bc9e8c3dcfbc284b0aeb7a",
+          "recovery_member_sha256": "3808a7c8335ed4b16f0e5ea3bc608f77242bf9a413bc9e8c3dcfbc284b0aeb7a"
+        },
+        {
+          "path": "brown560-fal-output-v4-material-v2.glb",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "67e50af203797bbdeaee18be3bd8356a639a3976709a038aac0bcc756d840421",
+          "recovery_member_sha256": "67e50af203797bbdeaee18be3bd8356a639a3976709a038aac0bcc756d840421"
+        },
+        {
+          "path": "material-derivative-v2.json",
+          "action": "sanitized",
+          "reason": "Removed provider request/endpoint identifiers; retained source/output hashes and material/QA metadata.",
+          "source_member_sha256": "92f32813734eb74eb5dd614cd1a60982abe4be32e84a47a51669ff7ea9120bb4",
+          "recovery_member_sha256": "1d6eb941166bc21148bd52678f5288c6d8518cb9ed20c65a2f0f4bfce79877c7"
+        },
+        {
+          "path": "recolor_diffuse_targeted_v4.py",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "837c60c4de368bb93821a7acda25fb771111e2882c655b4240b0ba954393474b",
+          "recovery_member_sha256": "837c60c4de368bb93821a7acda25fb771111e2882c655b4240b0ba954393474b"
+        },
+        {
+          "path": "create_material_derivative_v4.py",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "9a253bcc269922b12b86c6dc1b5faa5168cc34a787562b2d035d605ee0902df6",
+          "recovery_member_sha256": "9a253bcc269922b12b86c6dc1b5faa5168cc34a787562b2d035d605ee0902df6"
+        },
+        {
+          "path": "inspect_mesh_v4.py",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "83bf3aa49eebcc8f3a4e343f8efc1966fd15c5927bc50820650bd158bb3d1a23",
+          "recovery_member_sha256": "83bf3aa49eebcc8f3a4e343f8efc1966fd15c5927bc50820650bd158bb3d1a23"
+        },
+        {
+          "path": "renders/material-v2/brown560-front-cycles.png",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "50d8e0447f9f1ebc77e1d68b7c15b86871ab852a226a686dc818e76025c417ee",
+          "recovery_member_sha256": "50d8e0447f9f1ebc77e1d68b7c15b86871ab852a226a686dc818e76025c417ee"
+        },
+        {
+          "path": "renders/material-v2/brown560-three-quarter-cycles.png",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "571608822fd35678877676c25e15f4d368ccdc311325de083d8c3c059958598b",
+          "recovery_member_sha256": "571608822fd35678877676c25e15f4d368ccdc311325de083d8c3c059958598b"
+        },
+        {
+          "path": "renders/material-v2/brown560-entry-cycles.png",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "8f856f54e650b8a531a22831d29f3f27de7d9cf063ac1b9c7ffbbc78bd4e3862",
+          "recovery_member_sha256": "8f856f54e650b8a531a22831d29f3f27de7d9cf063ac1b9c7ffbbc78bd4e3862"
+        },
+        {
+          "path": "renders/material-v2/render.log",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "2c4f1de4e367e9d89c85f174ce17dd34288b0bbb2dc14b3bac7866b944f519b9",
+          "recovery_member_sha256": "2c4f1de4e367e9d89c85f174ce17dd34288b0bbb2dc14b3bac7866b944f519b9"
+        },
+        {
+          "path": "README-targeted-v1.md",
+          "action": "excluded",
+          "reason": "Narrative references omitted source screenshots/comparison assets; omitted to avoid stale or raw-reference-linked package contents."
+        },
+        {
+          "path": "quality-review-targeted-v1.md",
+          "action": "excluded",
+          "reason": "Narrative references omitted source screenshots/comparison assets; omitted to avoid stale or raw-reference-linked package contents."
+        },
+        {
+          "path": "generation-request-v4.json",
+          "action": "excluded",
+          "reason": "Provider request/result metadata or Fal-hosted asset URL member excluded; URL values are not redistributed."
+        },
+        {
+          "path": "fal-submission-v4.json",
+          "action": "excluded",
+          "reason": "Provider request/result metadata or Fal-hosted asset URL member excluded; URL values are not redistributed."
+        },
+        {
+          "path": "fal-result-v4.json",
+          "action": "excluded",
+          "reason": "Provider request/result metadata or Fal-hosted asset URL member excluded; URL values are not redistributed."
+        },
+        {
+          "path": "source-comparison-v4.png",
+          "action": "excluded",
+          "reason": "Comparison image contains an external source screenshot; excluded."
+        },
+        {
+          "path": "source-comparison-targeted-v1.png",
+          "action": "excluded",
+          "reason": "Comparison image contains an external source screenshot; excluded."
+        },
+        {
+          "path": "reference/eastward-560-and-580-sep-2026.png",
+          "action": "excluded",
+          "reason": "Raw external reference screenshot/input directory excluded; no source images are redistributed."
+        },
+        {
+          "path": "reference/560-20th-entry-sep-2026.png",
+          "action": "excluded",
+          "reason": "Raw external reference screenshot/input directory excluded; no source images are redistributed."
+        },
+        {
+          "path": "create_source_comparison.py",
+          "action": "excluded",
+          "reason": "Comparison image contains an external source screenshot; excluded."
+        },
+        {
+          "path": "edit_targeted_v4.py",
+          "action": "excluded",
+          "reason": "Not required in the concise sanitized recovery set; retained only exact GLBs, pure renders, safe provenance/scripts and QA logs."
+        }
+      ],
+      "sanitized_members": [
+        "brown560-fal-output-v4.glb",
+        "brown560-fal-output-v4-material-v2.glb",
+        "material-derivative-v2.json",
+        "recolor_diffuse_targeted_v4.py",
+        "create_material_derivative_v4.py",
+        "inspect_mesh_v4.py",
+        "renders/material-v2/brown560-front-cycles.png",
+        "renders/material-v2/brown560-three-quarter-cycles.png",
+        "renders/material-v2/brown560-entry-cycles.png",
+        "renders/material-v2/render.log"
+      ],
+      "glb_hashes": [
+        {
+          "filename": "brown560-fal-output-v4.glb",
+          "sha256": "3808a7c8335ed4b16f0e5ea3bc608f77242bf9a413bc9e8c3dcfbc284b0aeb7a",
+          "external_resource_uris": 0
+        },
+        {
+          "filename": "brown560-fal-output-v4-material-v2.glb",
+          "sha256": "67e50af203797bbdeaee18be3bd8356a639a3976709a038aac0bcc756d840421",
+          "external_resource_uris": 0
+        }
+      ]
+    },
+    {
+      "original": "brown560-nine-axis-front-v1-deliverables.zip",
+      "expected": "0b79f6466c484da21452d185a17d973397bdb3848c6768c8c26d7612d61c466a",
+      "verified_original_sha256": "0b79f6466c484da21452d185a17d973397bdb3848c6768c8c26d7612d61c466a",
+      "original_size_bytes": 33588337,
+      "sanitized": "brown560-nine-axis-front-v1-sanitized-recovery-v1.zip",
+      "sanitized_sha256": "ea9d3c11be0542f94999771dd77ffd07b44b66fd029a8611bcaf0b3318c210ba",
+      "sanitized_size_bytes": 31728451,
+      "notes": "Nine middle/attic axes are an explicitly source-estimated approximation, with eight rectangular lower windows and open central portal. Internal repeat seams retain one-face boundary edges; materials remain stylized. Illustrative 1.7 m image is not gameplay evidence; no fit or clearance certification.",
+      "member_records": [
+        {
+          "path": "brown560-fal-output-v4-nine-axis-front-v1.glb",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "6fc42795c214b42dbcc91b7f7195e57f88913a3240cb1cbfe25d32c771852063",
+          "recovery_member_sha256": "6fc42795c214b42dbcc91b7f7195e57f88913a3240cb1cbfe25d32c771852063"
+        },
+        {
+          "path": "geometry-provenance-nine-axis-front-v1.json",
+          "action": "sanitized",
+          "reason": "Removed local source-comparison screenshot path/hash metadata; retained geometry, source-GLB and QA provenance.",
+          "source_member_sha256": "c7683e88be0ed72341ceb5e8c4f8f5b238a3d71783bb98381d75a088b1542a15",
+          "recovery_member_sha256": "b934a1c2ad49297225c38902a3ceba02a58d7346eb09bc0d9929b3e0a97febdd"
+        },
+        {
+          "path": "repeat_front_bay_strips.py",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "6aeb380c4a5fe0eee7df4bbb6e7eb4afb0fbd276fc40128f1de563119684a6a2",
+          "recovery_member_sha256": "6aeb380c4a5fe0eee7df4bbb6e7eb4afb0fbd276fc40128f1de563119684a6a2"
+        },
+        {
+          "path": "audit_repeat_bay_seams.py",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "3fe0b63e279fe434f4eb2e9e9fbb8483c5bc9afe38e84478e6f52a46aa32a70e",
+          "recovery_member_sha256": "3fe0b63e279fe434f4eb2e9e9fbb8483c5bc9afe38e84478e6f52a46aa32a70e"
+        },
+        {
+          "path": "render_cycles.py",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "16ea5972114fb404e6b9ef0ae98862f1777276927351b238ff4e5b68db72e4b6",
+          "recovery_member_sha256": "16ea5972114fb404e6b9ef0ae98862f1777276927351b238ff4e5b68db72e4b6"
+        },
+        {
+          "path": "inspect_entry.py",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "ae7f4a221e426cc115c0091a7ec31734e0007cf17f170f568ef18fba8d56c5f4",
+          "recovery_member_sha256": "ae7f4a221e426cc115c0091a7ec31734e0007cf17f170f568ef18fba8d56c5f4"
+        },
+        {
+          "path": "frontage-full-ortho.png",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "6922da485f0b0fe7fc473b2d91ce6ef06d398d94b1be3999b25d5e2a21b45128",
+          "recovery_member_sha256": "6922da485f0b0fe7fc473b2d91ce6ef06d398d94b1be3999b25d5e2a21b45128"
+        },
+        {
+          "path": "player-height-illustrative-1p7m.png",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "f0c29701fe7d6b36f6edd07966825ddacbdbe84786607e9196036ad3562b85aa",
+          "recovery_member_sha256": "f0c29701fe7d6b36f6edd07966825ddacbdbe84786607e9196036ad3562b85aa"
+        },
+        {
+          "path": "brown560-front-cycles.png",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "8a190d1508a1a6602b0d50ace2a9b6f4a374d33e91c1ecf014997d38a02ee8a4",
+          "recovery_member_sha256": "8a190d1508a1a6602b0d50ace2a9b6f4a374d33e91c1ecf014997d38a02ee8a4"
+        },
+        {
+          "path": "brown560-three-quarter-cycles.png",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "122b74e7052f3601f3efee9edcf16581ca9e1837a4edc3522de5795a571b1354",
+          "recovery_member_sha256": "122b74e7052f3601f3efee9edcf16581ca9e1837a4edc3522de5795a571b1354"
+        },
+        {
+          "path": "brown560-entry-cycles.png",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "690c6dabd5b28708a7a1045655ed5096124b024174ea4141865d51287a3e0582",
+          "recovery_member_sha256": "690c6dabd5b28708a7a1045655ed5096124b024174ea4141865d51287a3e0582"
+        },
+        {
+          "path": "nine-axis-front-strip-test-v1.log",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "e289bf17e64e9ab693eadf2ae943d78210cb3d8a99e27b6bfe808c725eaa2575",
+          "recovery_member_sha256": "e289bf17e64e9ab693eadf2ae943d78210cb3d8a99e27b6bfe808c725eaa2575"
+        },
+        {
+          "path": "nine-axis-front-test-v1-render.log",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "59bf598b92eb305a43a7f12a0aa25490a45ab7e83454bb049fd171e8538f7942",
+          "recovery_member_sha256": "59bf598b92eb305a43a7f12a0aa25490a45ab7e83454bb049fd171e8538f7942"
+        },
+        {
+          "path": "nine-axis-front-test-v1-entry-rays.log",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "531c74e98d8d3182e70ad288b28727d48b74443dfcc2fc443ea6dc5eaae573ea",
+          "recovery_member_sha256": "531c74e98d8d3182e70ad288b28727d48b74443dfcc2fc443ea6dc5eaae573ea"
+        },
+        {
+          "path": "nine-axis-front-test-v1-seam-audit.log",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "d87352f4eaa9afa0db6573ca0c1bdd3782d41edcc11a04a70101f8d35d17ce0e",
+          "recovery_member_sha256": "d87352f4eaa9afa0db6573ca0c1bdd3782d41edcc11a04a70101f8d35d17ce0e"
+        },
+        {
+          "path": "nine-axis-front-v1-render.log",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "ec2d2c1b2017b69e80c8952d83fc15712aa156467ec27991c63404a20a5cf594",
+          "recovery_member_sha256": "ec2d2c1b2017b69e80c8952d83fc15712aa156467ec27991c63404a20a5cf594"
+        },
+        {
+          "path": "axis-inspection.log",
+          "action": "included",
+          "reason": "Safe game-related asset, exact-file render, QA log, script or metadata selected for recovery.",
+          "source_member_sha256": "16c5d8c3cfa4ca19d09b3dce68411c5453a3bf9b9525d42a171111a49997001d",
+          "recovery_member_sha256": "16c5d8c3cfa4ca19d09b3dce68411c5453a3bf9b9525d42a171111a49997001d"
+        },
+        {
+          "path": "nine-axis-front-v1-report.md",
+          "action": "excluded",
+          "reason": "Narrative references omitted source screenshots/comparison assets; omitted to avoid stale or raw-reference-linked package contents."
+        },
+        {
+          "path": "create_topology_comparison.py",
+          "action": "excluded",
+          "reason": "Comparison-generation script depends on omitted external reference input; excluded."
+        },
+        {
+          "path": "render_deliverable_views.py",
+          "action": "excluded",
+          "reason": "Comparison-generation script depends on omitted external reference input; excluded."
+        },
+        {
+          "path": "frontage-source-result-comparison.png",
+          "action": "excluded",
+          "reason": "Comparison image contains an external source screenshot; excluded."
+        }
+      ],
+      "sanitized_members": [
+        "brown560-fal-output-v4-nine-axis-front-v1.glb",
+        "geometry-provenance-nine-axis-front-v1.json",
+        "repeat_front_bay_strips.py",
+        "audit_repeat_bay_seams.py",
+        "render_cycles.py",
+        "inspect_entry.py",
+        "frontage-full-ortho.png",
+        "player-height-illustrative-1p7m.png",
+        "brown560-front-cycles.png",
+        "brown560-three-quarter-cycles.png",
+        "brown560-entry-cycles.png",
+        "nine-axis-front-strip-test-v1.log",
+        "nine-axis-front-test-v1-render.log",
+        "nine-axis-front-test-v1-entry-rays.log",
+        "nine-axis-front-test-v1-seam-audit.log",
+        "nine-axis-front-v1-render.log",
+        "axis-inspection.log"
+      ],
+      "glb_hashes": [
+        {
+          "filename": "brown560-fal-output-v4-nine-axis-front-v1.glb",
+          "sha256": "6fc42795c214b42dbcc91b7f7195e57f88913a3240cb1cbfe25d32c771852063",
+          "external_resource_uris": 0
+        }
+      ]
+    }
+  ]
+}
