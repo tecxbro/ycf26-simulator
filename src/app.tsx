@@ -48,8 +48,16 @@ function CompanyActions({company}:{company:NormalizedExhibitionRecord}){
 }
 function VenueAction({result,onStreetFood}:{result:VenueActionResult;onStreetFood:(id?:string)=>void}){
   switch(result.kind){
-    case 'partner-profile':return <><h2>{result.profile.name}</h2><p className="person-role">{result.profile.role}</p><p className="about-text">A source-listed YC partner profile, not a conversation or a likeness.</p><a href={result.profile.source} target="_blank" rel="noreferrer">View official YC profile ↗</a></>;
-    case 'external-link':return <><h2>{result.label}</h2><p className="about-text">This opens the LemonSlice website.</p><a href={result.url} target="_blank" rel="noreferrer">Visit LemonSlice website ↗</a></>;
+    case 'partner-profile':return <>
+      <h2>{result.profile.name}</h2><p className="person-role">{result.profile.role}</p>
+      {result.profile.id==='tom-blomfield'&&<section aria-label="Practice conversation">
+        <h3>Practice conversation</h3>
+        <details><summary>What is Devin Dash?</summary><p>Devin Dash is the counter here in the cafeteria where you can learn about Devin, an AI software engineer that can write, run, and test code.</p></details>
+        <details><summary>How do I try Devin Dash?</summary><p>Walk up to the Devin Dash counter in this room to open its information panel. The panel links to Devin if you want to explore further.</p></details>
+      </section>}
+      <a href={result.profile.source} target="_blank" rel="noopener noreferrer">View official YC profile</a>
+    </>;
+    case 'external-link':return <><h2>{result.label}</h2><a href={result.url} target="_blank" rel="noopener noreferrer">Open simulator</a></>;
     case 'devin-info':return <><h2>Meet Devin</h2><p className="about-text">Devin is an autonomous software engineer that can write, run, and test code.</p><p className="about-text">This counter is informational only. It does not place orders or collect personal details.</p><a href={result.url} target="_blank" rel="noopener noreferrer">Explore Devin ↗</a></>;
     case 'street-food-menu':return <><h2>Devin Dash</h2><p className="about-text">Choose a snack.</p><div className="preview-actions">{result.options.map(o=><button key={o.id} onClick={()=>onStreetFood(o.id)}>{o.label}</button>)}</div></>;
     case 'street-food-selection':return <><h2>Your tray</h2><p className="about-text" role="status">{result.message}</p><button className="primary" onClick={()=>onStreetFood()}>Choose another item</button></>;
@@ -65,6 +73,7 @@ export function App({makeWorld=createWorld}:{makeWorld?:typeof createWorld}){
   const [worldReady,setWorldReady]=useState(false),[routeRequest,setRouteRequest]=useState(()=>{const companyId=typeof window==='undefined'?null:companyIdFromLocation(window.location,companyBooths);return {companyId,pending:companyId!==null};});
   const worldArrivalActive=useRef(state.arriving),lastReportedPlace=useRef<string>('street');
   const lastApproachedCompanyId=useRef<string|null>(null);
+  const openedDevinDash=useRef(false);
   const suppressNextCompanyAutoOpen=useRef(false);
   const reportWorldState=useCallback((next:WorldState)=>{
     const venueId:PresenceVenue|undefined=next.place==='hall'?'iron-works':isPresenceVenue(next.place)?next.place:undefined;
@@ -103,6 +112,15 @@ export function App({makeWorld=createWorld}:{makeWorld?:typeof createWorld}){
     if(shouldAutoOpenCompany(companyId,previous,state.arriving,modalOpen,suppressNextCompanyAutoOpen.current))selectPerson(`company:${companyId}`);
   },[modalOpen,state.arriving,state.nearby,state.place]);
   useEffect(()=>{
+    if(state.place!=='yc-560'||state.nearby!=='yc580:devin-dash'){
+      openedDevinDash.current=false;
+      return;
+    }
+    if(openedDevinDash.current||state.arriving||modalOpen)return;
+    openedDevinDash.current=true;
+    setVenueAction(resolveYC580Action('devin-dash'));
+  },[modalOpen,state.arriving,state.nearby,state.place]);
+  useEffect(()=>{
     const endpoint=presenceEndpointForProtocol(presenceEndpoint,window.location.protocol);
     if(!endpoint)return;
     const client=createPresenceClient({endpoint,onPlayers:players=>api.current?.setRemotePlayers?.(players)});
@@ -133,7 +151,7 @@ export function App({makeWorld=createWorld}:{makeWorld?:typeof createWorld}){
   const nearbyCompanyId=companyIdForInteraction(state.nearby),nearbyBooth=nearbyCompanyId?companyBooths.get(nearbyCompanyId):undefined;
   const nearbyFounderNames=nearbyBooth?.record.founders.flatMap(founder=>typeof founder.name==='string'&&founder.name.trim()?[founder.name.trim()]:[])??[];
   const nearbyAction=place==='yc-560'?YC580_HOTSPOTS.find(h=>`yc580:${h.actionId}`===state.nearby):undefined;
-  const nearbyLemonSliceWebsite=nearbyAction?.actionId==='interview-simulator';
+  const nearbyPartnerSimulator=nearbyAction?.actionId==='interview-simulator';
   const nearbyStreetFood=place==='street'&&state.nearby?.startsWith('street-food:')?STREET_FOOD_STANDS.find(stand=>stand.actionId===state.nearby):undefined;
   const nearbyPhotoBooth=PHOTO_BOOTH_ENABLED&&place==='street'&&state.nearby==='photo-booth';
   const matching=searchExhibition(query),ironWorksCount=[...companyBooths.values()].filter(b=>b.venueId==='iron-works').length;
@@ -161,7 +179,7 @@ export function App({makeWorld=createWorld}:{makeWorld?:typeof createWorld}){
     {webgl&&<>
       {!modalOpen&&<NeighborhoodMap {...state} collapsed={!!state.nearby} onExpand={openMap}/>}
       {nearbyBooth&&<div className="nearby company-nearby" data-company-id={nearbyBooth.companyId}><button className="nearby-compact" onClick={()=>selectPerson(`company:${nearbyBooth.companyId}`)} aria-label={`Open ${nearbyBooth.record.name} company and founders`}><span>{nearbyBooth.record.name}</span><span>Company & founders ↗</span></button><span className="eyebrow"><span className="booth-approach-cue" aria-hidden="true"/> {venueLabel(nearbyBooth.venueId)} / COMPANY BOOTH</span><strong>{nearbyBooth.record.name}</strong><p className="nearby-summary">{nearbyFounderNames.length?`Founders: ${nearbyFounderNames.join(' · ')}`:'Founder details unavailable in this build.'}</p><div><button onClick={()=>selectPerson(`company:${nearbyBooth.companyId}`)}>View company, founders & actions ↗</button></div></div>}
-      {(nearbyAction||nearbyStreetFood)&&<div className={nearbyAction?.actionId==='devin-dash'?'nearby nearby-devin-dash':'nearby'}><button className="nearby-compact" onClick={()=>state.nearby&&selectPerson(state.nearby)}><span>{nearbyStreetFood?.name??venueLabel(place)}</span><span>{nearbyStreetFood?.label??nearbyAction?.label}</span></button><span className="eyebrow">{venueLabel(place)}</span><strong>{nearbyStreetFood?.label??nearbyAction?.label}</strong><div><button onClick={()=>state.nearby&&selectPerson(state.nearby)}>{nearbyStreetFood?'Open Devin Dash':nearbyLemonSliceWebsite?'Open LemonSlice website':'Open interaction'}{nearbyStreetFood?'':' ↗'}</button></div></div>}
+      {(nearbyAction||nearbyStreetFood)&&<div className={nearbyAction?.actionId==='devin-dash'?'nearby nearby-devin-dash':'nearby'}><button className="nearby-compact" onClick={()=>state.nearby&&selectPerson(state.nearby)}><span>{nearbyStreetFood?.name??venueLabel(place)}</span><span>{nearbyStreetFood?.label??nearbyAction?.label}</span></button><span className="eyebrow">{venueLabel(place)}</span><strong>{nearbyStreetFood?.label??nearbyAction?.label}</strong><div><button onClick={()=>state.nearby&&selectPerson(state.nearby)}>{nearbyStreetFood?'Open Devin Dash':nearbyPartnerSimulator?'Open simulator':'Open interaction'}{nearbyStreetFood?'':' ↗'}</button></div></div>}
       {nearbyPhotoBooth&&<div className="nearby photo-booth-nearby" aria-label="Photo booth nearby"><button className="nearby-compact" aria-label="Enter the YC Demo Day retro photo booth" onClick={openPhotoBooth}><span>Retro photo booth</span><span>Step inside ↗</span></button><span className="eyebrow">INSTANT PORTRAIT / F26</span><strong>Retro photo booth</strong><p>Make a YC Demo Day keepsake on this device.</p><div><button onClick={openPhotoBooth}>Step inside <span>↗</span></button></div><small>Camera stays off until you opt in</small></div>}
       {doorwayCue&&<button type="button" className="yc580-door-cue" onClick={()=>api.current?.interact()}>{doorwayCue}</button>}
       {!state.arriving&&<div className="touch-controls"><div className="joystick" role="group" aria-label="Touch movement joystick" onPointerDown={e=>{e.currentTarget.setPointerCapture(e.pointerId);const r=e.currentTarget.getBoundingClientRect();api.current?.input(Math.max(-1,Math.min(1,(e.clientX-r.left-r.width/2)/38)),Math.max(-1,Math.min(1,(e.clientY-r.top-r.height/2)/38)));}} onPointerMove={e=>{if(!e.currentTarget.hasPointerCapture(e.pointerId))return;const r=e.currentTarget.getBoundingClientRect();api.current?.input(Math.max(-1,Math.min(1,(e.clientX-r.left-r.width/2)/38)),Math.max(-1,Math.min(1,(e.clientY-r.top-r.height/2)/38)));}} onPointerUp={()=>api.current?.input(0,0)} onPointerCancel={()=>api.current?.input(0,0)} onLostPointerCapture={()=>api.current?.input(0,0)}><span>↑<br/>← <b>●</b> →<br/>↓</span></div>{!doorwayCue&&<button className="touch-action" onClick={()=>api.current?.interact()} aria-label={actionLabel}>↗</button>}</div>}
@@ -174,6 +192,6 @@ export function App({makeWorld=createWorld}:{makeWorld?:typeof createWorld}){
     {PHOTO_BOOTH_ENABLED&&panel==='photo-booth'&&<Modal title="YC DEMO DAY / RETRO PHOTO BOOTH" mapAction={openMap} close={close} wide><PhotoBooth/></Modal>}
     {panel==='directory'&&<Modal title="THE EXHIBITION / COMPANY DIRECTORY" mapAction={openMap} close={close} wide><h2>Company directory.</h2><p className="muted">{exhibitionCompanies.length} companies · 40 at 580 · 40 at 560 · {ironWorksCount} at Iron Works.<br/>{sourceFounderCount} source-listed founders across {sourceFounderCompanyCount} companies. Missing records stay unavailable.</p><label className="search"><span>⌕</span><input placeholder="Search companies or founders…" aria-label="Search companies or founders" value={query} onChange={e=>setQuery(e.target.value)}/><span>{matching.length}</span></label><div className="directory-list">{matching.map(c=>{const b=companyBooths.get(c.id)!;return <article className="company-row" key={c.id}><span className="table-number">{b.table}</span><div className="company-info"><h3>{c.name}</h3><small>{venueLabel(c.venueId)}</small><p>{c.summary}</p><small>{c.summaryLabel}</small><div className="founder-links">{c.founders.map(founderButton)}</div><button data-company-id={c.id} onClick={()=>{directoryReturn.current=`company:${c.id}`;setPanel(null);selectPerson(`company:${c.id}`);}}>View company ↗</button></div></article>;})}</div>{matching.length===0&&<p className="empty">No matches. Try a company or a source-listed founder’s name.</p>}<p className="directory-note">Private supplied roster, not a live YC directory. Generic neutral figures, not likenesses. Venue and table assignments are fictional.</p></Modal>}
     {companyProfile&&<Modal title="COMPANY BOOTH" mapAction={openMap} close={closeCompany}><h2>{companyProfile.name}</h2><h3>Founders</h3>{companyProfile.founders.length?<div className="company-founder-grid">{companyProfile.founders.map(companyFounderTile)}</div>:<p className="muted">Founder details unavailable in this build.</p>}<CompanyActions company={companyProfile}/></Modal>}
-    {venueAction&&<Modal title={venueAction.kind==='external-link'?'LEMONSLICE WEBSITE':venueAction.kind==='devin-info'?`${venueLabel(place)} / DEVIN DASH`:venueAction.kind==='street-food-menu'||venueAction.kind==='street-food-selection'?`${venueAction.standName} / DEVIN DASH`:venueLabel(place)} mapAction={openMap} close={()=>setVenueAction(null)}><VenueAction result={venueAction} onStreetFood={id=>{if(venueAction.kind==='street-food-menu'||venueAction.kind==='street-food-selection')setVenueAction(resolveStreetFoodAction(venueAction.standId,id));}}/></Modal>}
+    {venueAction&&<Modal title={venueAction.kind==='external-link'?'YC PARTNER SIMULATOR':venueAction.kind==='devin-info'?`${venueLabel(place)} / DEVIN DASH`:venueAction.kind==='street-food-menu'||venueAction.kind==='street-food-selection'?`${venueAction.standName} / DEVIN DASH`:venueLabel(place)} mapAction={openMap} close={()=>setVenueAction(null)}><VenueAction result={venueAction} onStreetFood={id=>{if(venueAction.kind==='street-food-menu'||venueAction.kind==='street-food-selection')setVenueAction(resolveStreetFoodAction(venueAction.standId,id));}}/></Modal>}
   </main>;
 }

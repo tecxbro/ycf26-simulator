@@ -209,8 +209,7 @@ test('published booth approaches and directory founder links keep company-first 
   await act(async()=>emitState({place:'yc-560',x:5.7,z:-11.6,nearby:'yc580:devin-dash',fps:60,arriving:false}));
   assert.ok(document.querySelector('.nearby')?.textContent?.includes('Learn about Devin at Devin Dash'));
   assert.equal(document.querySelector('.touch-action')?.getAttribute('aria-label'),'Learn about Devin at Devin Dash');
-  await click(document.querySelector('.nearby-compact') as HTMLElement);
-  assert.equal(paused,true);
+  assert.equal(paused,true,'walking up to Devin Dash opens the information panel');
   const cafeteriaInfo=document.querySelector('[role="dialog"]')!;
   assert.equal(cafeteriaInfo.getAttribute('aria-label'),`${VENUE_LABELS['yc-560']} / DEVIN DASH`);
   assert.equal(cafeteriaInfo.querySelector('h2')?.textContent,'Meet Devin');
@@ -225,6 +224,18 @@ test('published booth approaches and directory founder links keep company-first 
   assert.equal(devinLink.getAttribute('rel'),'noopener noreferrer');
   await click(document.querySelector('[aria-label="Close dialog"]') as HTMLElement);
   assert.equal(paused,false);assert.equal(document.activeElement?.tagName,'CANVAS');
+  assert.equal(document.querySelector('[role="dialog"]'),null,'closing the counter does not reopen it until the player leaves');
+  await act(async()=>emitState({place:'yc-560',x:4.65,z:-11.2,nearby:'yc580:partner:tom-blomfield',fps:60,arriving:false}));
+  await click(document.querySelector('.nearby-compact') as HTMLElement);
+  const tom=document.querySelector('[role="dialog"]')!;
+  assert.equal(tom.querySelector('h2')?.textContent,'Tom Blomfield');
+  await click(tom.querySelector('summary') as HTMLElement);
+  assert.equal(tom.querySelector('details')?.open,true);
+  assert.match(tom.querySelector('details[open]')?.textContent??'',/Devin Dash is the counter/);
+  await click(document.querySelector('[aria-label="Close dialog"]') as HTMLElement);
+  await act(async()=>emitState({place:'yc-560',x:5.7,z:-11.6,nearby:'yc580:devin-dash',fps:60,arriving:false}));
+  assert.equal(document.querySelector('[role="dialog"] h2')?.textContent,'Meet Devin');
+  await click(document.querySelector('[aria-label="Close dialog"]') as HTMLElement);
   await act(async()=>emitState({place:'street',x:12.25,z:-1.55,nearby:'street-food:little-tortilla',fps:60,arriving:false}));
   assert.ok(document.querySelector('.nearby')?.textContent?.includes('LITTLE TORTILLA'));
   assert.equal(document.querySelector('.touch-action')?.getAttribute('aria-label'),'Open Devin Dash at LITTLE TORTILLA');
@@ -380,7 +391,7 @@ test('expanded area map opens a local guide with typed, venue-aware directions',
     await click(dialog.querySelector('button[type="submit"]') as HTMLElement);
     assert.match(dialog.querySelector('[role="log"]')?.textContent??'',/already inside brown 560/);
     assert.match(dialog.querySelector('[role="log"]')?.textContent??'',/Devin Dash is an informational counter and does not place orders/);
-    assert.match(dialog.querySelector('[role="log"]')?.textContent??'',/YC Partner Simulator kiosk opens the Lemon Slice website/s);
+    assert.match(dialog.querySelector('[role="log"]')?.textContent??'',/Use the YC Partner Simulator kiosk to open the simulator/s);
     await act(async()=>document.dispatchEvent(new dom.window.KeyboardEvent('keydown',{key:'Escape',bubbles:true,cancelable:true})));
     assert.equal(document.querySelector('[role="dialog"]'),null);
     assert.equal(paused,false);

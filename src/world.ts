@@ -22,13 +22,14 @@ import {RUNTIME_VENUES,moveInVenue,venueFloorY} from './runtime-venues';
 import {prioritizeYc580Door,yc580DoorArmedAfterTransition} from './yc580-entry';
 import {doorwayMarkersForPlace} from './doorway-markers';
 import {createYc560Scenery} from './venues/yc560-scenery';
-import {createYC580Interior,YC580_HOTSPOTS} from './venues/yc580';
+import {createYC580Interior,findYC580Hotspot,YC580_HOTSPOTS} from './venues/yc580';
 import {ExhibitionRenderer} from './exhibition-module/renderer';
 import {exhibitionLayouts,exhibitionArtwork,companyBooths,guideDestination} from './exhibition-data';
 import {createProceduralAvatar} from './player-avatar';
+import {createNameplate,disposeNameplate} from './nameplate';
 import {acquireCompanyMerchPrint,disposeMerch,resolveCompanyMerchDesign} from './merch';
 import {isPresenceVenue,type PresencePlayer} from './presence-contract';
-import {syncRemotePlayers,type RemotePlayerVisual} from './remote-players';
+import {animateRemotePlayers,syncRemotePlayers,type RemotePlayerVisual} from './remote-players';
 import {BOOTH_APPROACH_POLICY,findNearbyBoothApproach,findOccupiedBoothApproach} from './exhibition-module/layout';
 export type WorldState = { place:VenueId|'hall'; x:number; z:number; floorY?:number; nearby:string|null; fps:number; arriving:boolean; heading?:number; streetEntrance?:{x:number;z:number}; nearbyVenueId?:InteriorVenueId };
 export type WorldApi = { pause:(value:boolean)=>void; acknowledgeArrival:()=>void; enter:()=>void; setTarget:(id:string|null)=>void; goToCompany:(id:string|null)=>boolean; setRemotePlayers?:(players:readonly PresencePlayer[])=>void; input:(x:number,y:number)=>void; interact:()=>void; destroy:()=>void };
@@ -71,19 +72,28 @@ export function createWorld(host:HTMLElement,onState:(s:WorldState)=>void,onPers
   let routeCameraCompanyId:string|null=null;
   const remotePlayerVisuals=new Map<string,RemotePlayerVisual>();
   let remotePlayerSnapshot:readonly PresencePlayer[]=[];
-  function createRemoteAvatar(){
+  function createRemoteAvatar(name:string){
     const visitor=new T.Group(),shirt='#558c83',pants='#344a45';
     box(visitor,0,1.13,0,.65,.72,.36,shirt);
     box(visitor,-.43,1.1,0,.17,.63,.2,shirt);
     box(visitor,.43,1.1,0,.17,.63,.2,shirt);
     box(visitor,0,1.63,0,.36,.36,.36,'#cda985');
-    box(visitor,-.18,.4,0,.22,.8,.25,pants);
-    box(visitor,.18,.4,0,.22,.8,.25,pants);
+    visitor.userData.legs=[-.18,.18].map(x=>{
+      const leg=new T.Group();leg.position.set(x,.8,0);visitor.add(leg);
+      box(leg,0,-.4,0,.22,.8,.25,pants);
+      return leg;
+    });
+    visitor.add(createNameplate(name));
     return visitor;
   }
+  function disposeRemoteAvatar(avatar:T.Object3D){
+    const nameplate=avatar.getObjectByName('nameplate');
+    if(nameplate instanceof T.Sprite)disposeNameplate(nameplate);
+  }
+  const remoteFloor=(visitor:PresencePlayer)=>venueFloorY(visitor.venueId,visitor)??0;
   function updateRemotePlayers(){
     const currentVenue=isPresenceVenue(place)?place:'street';
-    syncRemotePlayers(remotePlayersGroup,remotePlayerVisuals,remotePlayerSnapshot,currentVenue,createRemoteAvatar,visitor=>venueFloorY(visitor.venueId,{x:visitor.x,z:visitor.z})??0);
+    syncRemotePlayers(remotePlayersGroup,remotePlayerVisuals,remotePlayerSnapshot,currentVenue,createRemoteAvatar,remoteFloor,disposeRemoteAvatar);
   }
   function setRemotePlayers(players:readonly PresencePlayer[]){remotePlayerSnapshot=players;updateRemotePlayers();}
   const venueDefinitions=RUNTIME_VENUES;
@@ -301,19 +311,23 @@ export function createWorld(host:HTMLElement,onState:(s:WorldState)=>void,onPers
     if(place!=='street'){
       const occupiedBooth=findOccupiedBoothApproach(exhibitionLayouts.get(place)?.booths??[],position,floorY);
       if(occupiedBooth&&nearby!=='door')nearby=`company:${occupiedBooth.companyId}`;
-      if(place==='yc-560')for(const h of YC580_HOTSPOTS)if(Math.abs(h.position.y-floorY)<.5&&Math.hypot(h.position.x-position.x,h.position.z-position.z)<=h.radius)nearby=`yc580:${h.actionId}`;
+      if(place==='yc-560'){
+        const hotspot=findYC580Hotspot({...position,y:floorY});
+        if(hotspot)nearby=`yc580:${hotspot.actionId}`;
+      }
     }
     nearby=prioritizeYc580Door(place,nearby,doorDistance);
     const motion=ambientMotion(elapsed,motionPreference.matches);pin.rotation.y=motion.rotation;pin.position.y=motion.pinY;ring.scale.setScalar(motion.ringScale);
     if(report>.12){fps=Math.round(frames/report);exhibition.update({venueId:place,...position});frames=0;report=0;updateRoute(floorY);}
     streetLife?.update(elapsed,position,!paused&&place==='street');
+    animateRemotePlayers(remotePlayerVisuals,dt,elapsed,remoteFloor,motionPreference.matches);
     renderer.render(scene,camera);
     if(reportState){onState({place,x:position.x,z:position.z,floorY,heading:player.rotation.y,nearby,fps,arriving:arrival.active,streetEntrance:place==='street'?undefined:streetEntranceForVenue(place).approach,nearbyVenueId:nearby==='door'?nearbyVenue?.id:undefined});lastArrivalActive=arrival.active;}
   }raf=requestAnimationFrame(loop);
   return {
     pause(value){paused=value;blur();},acknowledgeArrival(){arrivalAcknowledged=true;},enter:interaction,setTarget(id){routeCameraCompanyId=null;target=id;},goToCompany,setRemotePlayers,input(x,y){joy=worldInputReady()?{x,y}:{x:0,y:0};},interact:interaction,
     destroy(){
-      cancelAnimationFrame(raf);cameraBoom.clear();exhibition.dispose();disposeVenueModules();streetLife?.dispose();streetLife=null;streetDetail?.group.removeFromParent();streetDetail?.dispose();streetDetail=null;streetVegetation?.dispose();streetVegetation=null;
+      cancelAnimationFrame(raf);remotePlayerVisuals.forEach(({object})=>disposeRemoteAvatar(object));cameraBoom.clear();exhibition.dispose();disposeVenueModules();streetLife?.dispose();streetLife=null;streetDetail?.group.removeFromParent();streetDetail?.dispose();streetDetail=null;streetVegetation?.dispose();streetVegetation=null;
       hallCafe?.dispose();hallCafe=undefined;hallScenery?.root.removeFromParent();hallScenery?.dispose();hallScenery=undefined;
       window.removeEventListener('resize',resize);window.removeEventListener('keydown',keydown);window.removeEventListener('keyup',keyup);window.removeEventListener('blur',blur);
       canvas.removeEventListener('pointerdown',down);canvas.removeEventListener('pointermove',move);canvas.removeEventListener('pointerup',up);canvas.removeEventListener('pointercancel',cancel);canvas.removeEventListener('wheel',wheel);

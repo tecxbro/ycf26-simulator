@@ -17,13 +17,17 @@ export const STREET_LIFE_OBSTACLES:StreetObstacle[] = [
 export type PedestrianSpec = {
   id:string; x:number; z:number; shirt:string; trousers:string; skin:string;
   hair:string; style:'cap'|'curls'|'bob'|'bun'; accessory:'bag'|'cup'|'headphones'|'none';
-  height:number; route?:{x:number;z:number}; yaw?:number;
+  height:number; name?:string; route?:{x:number;z:number}; yaw?:number;
 };
-/** These characters are fictional, not founders, real hosts, or tracked visitors. */
+/** Street characters and their walking routes. */
 export const PEDESTRIANS:readonly PedestrianSpec[] = [
-  {id:'ochre-walker',x:-25,z:-8.7,shirt:'#d4a14c',trousers:'#3c4858',skin:'#8d543d',hair:'#242b31',style:'curls',accessory:'bag',height:1.02,route:{x:-7,z:-8.7}},
-  {id:'lilac-walker',x:2,z:8.65,shirt:'#a08eb6',trousers:'#3c4c40',skin:'#e2ae82',hair:'#653f2c',style:'bun',accessory:'headphones',height:.93,route:{x:28,z:8.65}},
-  {id:'blue-walker',x:36,z:-8.6,shirt:'#658bb4',trousers:'#5b4a40',skin:'#b77651',hair:'#292c30',style:'cap',accessory:'none',height:1.06,route:{x:48,z:-8.6}},
+  {id:'ochre-walker',name:'Mira',x:-25,z:-8.7,shirt:'#d4a14c',trousers:'#3c4858',skin:'#8d543d',hair:'#242b31',style:'curls',accessory:'bag',height:1.02,route:{x:-7,z:-8.7}},
+  {id:'lilac-walker',name:'Adrian',x:2,z:8.65,shirt:'#a08eb6',trousers:'#3c4c40',skin:'#e2ae82',hair:'#653f2c',style:'bun',accessory:'headphones',height:.93,route:{x:28,z:8.65}},
+  {id:'blue-walker',name:'Riley',x:36,z:-8.6,shirt:'#658bb4',trousers:'#5b4a40',skin:'#b77651',hair:'#292c30',style:'cap',accessory:'none',height:1.06,route:{x:48,z:-8.6}},
+  {id:'olive-walker',name:'Jules',x:9,z:-7.65,shirt:'#82905f',trousers:'#34483f',skin:'#c89673',hair:'#302922',style:'cap',accessory:'bag',height:1.03,route:{x:19,z:-7.65}},
+  {id:'rust-walker',name:'Nico',x:-46,z:-7.6,shirt:'#b56852',trousers:'#3e4554',skin:'#82543f',hair:'#2c2928',style:'curls',accessory:'none',height:.98,route:{x:-35,z:-7.6}},
+  {id:'sage-walker',name:'Tess',x:-18,z:7.5,shirt:'#708e81',trousers:'#4e555f',skin:'#bd8b65',hair:'#5a3d33',style:'bob',accessory:'cup',height:1.01,route:{x:-7,z:7.5}},
+  {id:'coral-walker',name:'Sam',x:34,z:7.55,shirt:'#cf8573',trousers:'#344854',skin:'#b48163',hair:'#442b24',style:'bun',accessory:'none',height:.98,route:{x:47,z:7.55}},
   {id:'taco-friend-one',x:6.5,z:-1.9,shirt:'#e1ac6f',trousers:'#4e5957',skin:'#674433',hair:'#29272b',style:'bob',accessory:'cup',height:.96,yaw:-.5},
   {id:'taco-friend-two',x:8.2,z:-1.6,shirt:'#7c92ab',trousers:'#3a424b',skin:'#d4a17b',hair:'#584335',style:'curls',accessory:'bag',height:1.05,yaw:2.5},
   {id:'dumpling-friend',x:21.4,z:-1.9,shirt:'#be8a9a',trousers:'#364a4f',skin:'#8c593f',hair:'#28272e',style:'bun',accessory:'cup',height:1,yaw:Math.PI},

@@ -5,7 +5,7 @@ import {test} from 'node:test';
 import {Group} from 'three';
 import {createPresenceClient,isPresenceTeleport,presenceEndpointForProtocol} from '../src/presence-client';
 import {isPresencePlayer,type PresencePlayer,type PresenceVenue} from '../src/presence-contract';
-import {syncRemotePlayers,type RemotePlayerVisual} from '../src/remote-players';
+import {animateRemotePlayers,remotePlayerName,syncRemotePlayers,type RemotePlayerVisual} from '../src/remote-players';
 import {createPresenceServer} from '../scripts/presence-server.ts';
 
 const firstId='11111111-1111-4111-8111-111111111111';
@@ -235,4 +235,25 @@ test('remote avatar snapshots snap to positions and remain hidden outside their 
   syncRemotePlayers(root,visuals,[yc560],'yc-560',createAvatar,floor);
   assert.equal(visuals.has(firstId),false);
   assert.equal(root.children.length,1);
+});
+
+test('remote players keep a name and animate short movements between updates',()=>{
+  const root=new Group();
+  const visuals=new Map<string,RemotePlayerVisual>();
+  const names:string[]=[];
+  const createAvatar=(name:string)=>{
+    names.push(name);
+    const avatar=new Group();
+    avatar.userData.legs=[new Group(),new Group()];
+    return avatar;
+  };
+  const floor=()=>0;
+  syncRemotePlayers(root,visuals,[player(firstId,'street',0,0)],'street',createAvatar,floor);
+  syncRemotePlayers(root,visuals,[player(firstId,'street',2,0)],'street',createAvatar,floor);
+  const avatar=visuals.get(firstId)!.object;
+  assert.deepEqual(names,[remotePlayerName(firstId)]);
+  assert.equal(avatar.position.x,0);
+  animateRemotePlayers(visuals,.1,.1,floor,false);
+  assert.ok(avatar.position.x>0&&avatar.position.x<2);
+  assert.notEqual(avatar.userData.legs[0].rotation.x,0);
 });

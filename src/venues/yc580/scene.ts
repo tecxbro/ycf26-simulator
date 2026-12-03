@@ -414,8 +414,7 @@ export function createYC580Interior(): YC580Interior {
   const boothDisplay = box(scene, 8.26, upperY + 1.85, -6.8, 1.12, 0.65, 0.025, '#79a5a0', { roughness: 0.3 });
   boothDisplay.name = 'office-hours-screen-display';
   boothDisplay.rotation.y = Math.PI / 2;
-  sign(scene, 'OFFICE HOURS SIMULATOR', 8.26, upperY + 2.55, -6.8, 3.2, 0.38, '#b55228', 'west');
-  sign(scene, 'LEMONSLICE', 8.26, upperY + 2.96, -6.8, 3.2, 0.3, '#2e3638', 'west');
+  sign(scene, 'YC PARTNER SIMULATOR', 8.26, upperY + 2.55, -6.8, 3.2, 0.38, '#b55228', 'west');
   const boothAction = new T.Group();
   boothAction.name = 'office-hours-booth';
   boothAction.userData.hotspotId = 'yc580-interview-simulator';

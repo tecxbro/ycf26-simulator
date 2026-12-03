@@ -19,7 +19,7 @@ function cafeteriaDirections(place:GuidePlace){
   const destination=place==='yc-560'
     ?'You are already inside brown 560.'
     :'Head to brown 560, the YC building beside white industrial 580.';
-  return `${destination} Take the enclosed interior stairs: upstairs right passes the YC-logo-and-sofa lounge and leads to the cafeteria; upstairs left leads to the large company hall. Devin Dash is an informational counter and does not place orders. The YC Partner Simulator kiosk opens the Lemon Slice website. This is a fictional game route, not a real floor plan.`;
+  return `${destination} Take the enclosed interior stairs: upstairs right passes the YC-logo-and-sofa lounge and leads to the cafeteria; upstairs left leads to the large company hall. Devin Dash is an informational counter and does not place orders. Use the YC Partner Simulator kiosk to open the simulator. This is a fictional game route, not a real floor plan.`;
 }
 
 function locationOverview(place:GuidePlace){
@@ -29,7 +29,7 @@ function locationOverview(place:GuidePlace){
     'yc-580':'You are inside white industrial 580. Brown YC 560 is next door, and Iron Works faces 560 across 20th Street.',
     'iron-works':'You are inside Iron Works, across 20th Street from brown 560. White industrial 580 is beside 560.',
   } satisfies Record<GuidePlace,string>;
-  const next=' In brown 560, upstairs left opens to the large company hall; upstairs right goes through the small YC-logo-and-sofa lounge to the cafeteria with the informational-only Devin Dash counter. The YC Partner Simulator kiosk opens the Lemon Slice website.';
+  const next=' In brown 560, upstairs left opens to the large company hall; upstairs right goes through the small YC-logo-and-sofa lounge to the cafeteria with the informational-only Devin Dash counter. Use the YC Partner Simulator kiosk to open the simulator.';
   return `${locations[place]}${next} Use the area map to orient yourself. The interior routes are fictional game directions.`;
 }
 

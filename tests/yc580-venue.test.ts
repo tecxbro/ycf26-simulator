@@ -11,6 +11,7 @@ import {
   canStandAt,
   createYC580Interior,
   emitYC580PortalTransition,
+  findYC580Hotspot,
   floorHeightAt,
   moveYC580Position,
   resolveYC580Action,
@@ -72,9 +73,9 @@ test('exposes a stable venue and hotspot schema for integration', () => {
     assert.ok(Number.isFinite(hotspot.position.x) && Number.isFinite(hotspot.position.y) && Number.isFinite(hotspot.position.z));
     assert.notEqual(resolveYC580Action(hotspot.actionId).kind, 'unknown-action');
   }
-  const lemonSlice = resolveYC580Action('interview-simulator');
-  assert.equal(lemonSlice.kind, 'external-link');
-  if (lemonSlice.kind === 'external-link') assert.equal(lemonSlice.label, 'LemonSlice website');
+  const simulator = resolveYC580Action('interview-simulator');
+  assert.equal(simulator.kind, 'external-link');
+  if (simulator.kind === 'external-link') assert.equal(simulator.label, 'YC Partner Simulator');
   assert.equal(resolveYC580Action('devin-dash').kind, 'devin-info');
 });
 
@@ -189,7 +190,7 @@ test('generates a 3D scene with hotspot metadata and private-photo-free signs', 
   interior.scene.traverse((object) => {
     if (typeof object.userData.labelText === 'string') labels.push(object.userData.labelText);
   });
-  assert.ok(labels.includes('OFFICE HOURS SIMULATOR'));
+  assert.ok(!labels.includes('OFFICE HOURS SIMULATOR'));
   assert.ok(labels.includes('YC PARTNER SIMULATOR'));
   assert.ok(labels.includes('COMPANY HALL'));
   assert.ok(labels.includes('YC LOUNGE'));
@@ -233,8 +234,10 @@ test('generates a 3D scene with hotspot metadata and private-photo-free signs', 
     if (object.userData.labelText === 'CAFETERIA') cafeteriaPlaque = object;
     if (object.name === 'yc560-lounge-logo-backdrop') loungeLogoBackdrop = object;
     if (object.name === 'yc560-official-logo') loungeLogo = object;
-    if (object.userData.labelText === 'YC PARTNER SIMULATOR') partnerSimulatorPlaque = object;
-    if (object.userData.labelText === 'OFFICE HOURS SIMULATOR') interviewPlaque = object;
+    if (object.userData.labelText === 'YC PARTNER SIMULATOR') {
+      if (object.position.x < 4) partnerSimulatorPlaque = object;
+      else interviewPlaque = object;
+    }
     if ((object.name === 'entry-acoustic-panel' || object.name === 'entry-acoustic-panel-rib') && object.position.x > 0 && object.position.z > 11.6 && object.position.z < 14) blockedDoorwayPanels += 1;
     if (object instanceof T.Mesh && object.position.y > 4.2 && object.scale.x >= 25 && object.scale.z >= 24) exhibitRoofMeshes += 1;
   });
@@ -352,10 +355,10 @@ test('uses small verified current partner profiles without fictional dialogue', 
   if (profile.kind === 'partner-profile') assert.equal(profile.profile.name, 'Diana Hu');
 });
 
-test('routes LemonSlice to its website and keeps Devin Dash informational', () => {
-  const lemonSlice = resolveYC580Action('interview-simulator');
-  assert.equal(lemonSlice.kind, 'external-link');
-  if (lemonSlice.kind === 'external-link') assert.equal(lemonSlice.label, 'LemonSlice website');
+test('labels the YC Partner Simulator and keeps Devin Dash informational', () => {
+  const simulator = resolveYC580Action('interview-simulator');
+  assert.equal(simulator.kind, 'external-link');
+  if (simulator.kind === 'external-link') assert.equal(simulator.label, 'YC Partner Simulator');
   assert.deepEqual(resolveYC580Action('devin-dash'), {
     kind: 'devin-info', url: 'https://devin.ai/',
   });
@@ -366,6 +369,12 @@ test('routes LemonSlice to its website and keeps Devin Dash informational', () =
   });
   assert.ok(signText.includes('MEET DEVIN'));
   assert.ok(!signText.includes('PICK A SNACK'));
+});
+
+test('chooses Tom and Devin Dash by distance when their interaction ranges overlap', () => {
+  assert.equal(findYC580Hotspot({x:4.65,y:3.2,z:-11.2})?.actionId, 'partner:tom-blomfield');
+  assert.equal(findYC580Hotspot({x:5.7,y:3.2,z:-11.6})?.actionId, 'devin-dash');
+  assert.equal(findYC580Hotspot({x:5.7,y:0,z:-11.6}), undefined);
 });
 
 test('disposes module-owned geometry, generated textures, and materials', () => {

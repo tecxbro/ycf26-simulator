@@ -3,6 +3,7 @@ import {FOOD_TRUCKS,PEDESTRIANS,TBPN_DESK,advancePedestrianTime,canJoinStreetDes
 import {humanBodyObstacle,streetBodyFootprint} from './human-collision';
 import {createTBPNHosts,TBPN_HOSTS,type TBPNHostAvatarFactory} from './tbpnHosts';
 import {createProceduralAvatar,PLAYER_AVATAR_SHAPE} from './player-avatar';
+import {createNameplate,disposeNameplate} from './nameplate';
 
 type Options = {parent:T.Group; host:HTMLElement;hostAvatarFactory?:TBPNHostAvatarFactory};
 type Label = {mesh:T.Mesh; set:(lines:string[])=>void};
@@ -173,6 +174,7 @@ export function createStreetLife({parent,host,hostAvatarFactory}:Options) {
   beam(staticRoot,new T.Vector3(4,4,-5.9),new T.Vector3(12.2,4,-5.9),.035,'#514a40');
   for(let i=0;i<10;i++){const x=4.4+i*.8;box(staticRoot,x,3.9,-5.9,.025,.2,.025,'#514a40');ball(staticRoot,x,3.77,-5.9,.075,.11,.075,'#f8cc78');}
 
+  const nameplates:T.Sprite[]=[];
   const people:{spec:PedestrianSpec;group:T.Group;legs:T.Group[];arm:T.Group;collider:ReturnType<typeof humanBodyObstacle>;pedestrianIndex?:number;routeTime:number}[]=[];
   const personWorldPosition=new T.Vector3(),personWorldForward=new T.Vector3();
   function updatePersonCollider(group:T.Group,collider:ReturnType<typeof humanBodyObstacle>,scale:number){
@@ -194,6 +196,7 @@ export function createStreetLife({parent,host,hostAvatarFactory}:Options) {
     if(spec.accessory==='bag'){box(g,.08,1.2,-.22,.39,.46,.2,'#bf9a6d');box(g,.19,1.27,.17,.06,.57,.035,'#bf9a6d');}
     if(spec.accessory==='cup'){arm.rotation.x=-.9;cup(arm,0,-.42,.13);}
     if(spec.accessory==='headphones'){for(const x of [-.23,.23])ball(g,x,1.73,0,.055,.115,.09,'#243a49');box(g,0,1.95,0,.43,.045,.065,'#243a49');}
+    if(spec.name){const nameplate=createNameplate(spec.name);nameplates.push(nameplate);g.add(nameplate);}
     const collider=humanBodyObstacle(initialPose,initialPose.yaw,streetBodyFootprint(spec.height));
     people.push({spec,group:g,legs,arm,collider,pedestrianIndex,routeTime:0});return g;
   }
@@ -251,6 +254,6 @@ export function createStreetLife({parent,host,hostAvatarFactory}:Options) {
       });
       hostSlots.update(simulationTime,joined);
     },
-    dispose(){if(disposed)return;disposed=true;button.removeEventListener('click',interact);dock.remove();hostSlots.dispose();root.removeFromParent();instances.forEach(m=>m.dispose());textures.forEach(t=>t.dispose());materials.forEach(m=>m.dispose());geometries.forEach(g=>g.dispose());},
+    dispose(){if(disposed)return;disposed=true;button.removeEventListener('click',interact);dock.remove();hostSlots.dispose();nameplates.forEach(disposeNameplate);root.removeFromParent();instances.forEach(m=>m.dispose());textures.forEach(t=>t.dispose());materials.forEach(m=>m.dispose());geometries.forEach(g=>g.dispose());},
   };
 }

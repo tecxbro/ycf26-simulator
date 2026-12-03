@@ -9,14 +9,14 @@ test('cafeteria directions stay attributed to brown 560 from the street and insi
   assert.match(fromStreet,/upstairs left leads to the large company hall/);
   assert.match(fromStreet,/cafeteria/);
   assert.match(fromStreet,/Devin Dash is an informational counter and does not place orders/);
-  assert.match(fromStreet,/YC Partner Simulator kiosk opens the Lemon Slice website/);
+  assert.match(fromStreet,/Use the YC Partner Simulator kiosk to open the simulator/);
   assert.match(fromStreet,/fictional game route/);
   assert.doesNotMatch(fromStreet,/white industrial 580[^.]*cafeteria/);
 
   const inside560=answerGuideMessage('How do I find the cafeteria?', 'yc-560');
   assert.match(inside560,/already inside brown 560/);
   assert.match(inside560,/YC Partner Simulator/);
-  assert.match(answerGuideMessage('Is LemonSlice connected?', 'yc-560'),/YC Partner Simulator kiosk opens the Lemon Slice website/);
+  assert.match(answerGuideMessage('Is LemonSlice connected?', 'yc-560'),/Use the YC Partner Simulator kiosk to open the simulator/);
 });
 
 test('building replies distinguish industrial 580, brown 560 and Iron Works',()=>{
