@@ -31,6 +31,7 @@ test('only the approved public assets are tracked under public/assets', () => {
     'yc560/yc-logo-official.png',
     'yc560/yc560-coffee-table-fitted-v01.glb',
     'yc560/yc560-lounge-sofa-fitted-v01.glb',
+    'yc580/white580-successor-doorway-open-v01.glb',
   ]);
   const assets = path.join(root, 'public/assets');
   const files: string[] = [];

@@ -25,7 +25,7 @@ npm run package:offline
 ## Publication constraints
 
 - Do not add credentials, PATs, account/profile exports, authenticated or signed URLs, private hosting configuration, unrelated contacts, raw private archives/manifests/history, or personal files.
-- Do not include the white-580 Street View input, rejected Rodin 580 output, cleanup derivatives, associated URLs, or the YC580 doorway model.
+- Do not include the white-580 Street View input, rejected Rodin 580 output, cleanup derivatives, or associated URLs. The exact finished runtime model `public/assets/yc580/white580-successor-doorway-open-v01.glb` is authorized; do not add source imagery or alternate models.
 - Keep public game media and its path/hash inventory in `public/project-assets-manifest.json`; the asset authorization and ODbL attribution are recorded in `ASSET-LICENSES.md`.
 - `npm run package:offline` packages only the sanitized `dist/` tree. Do not reuse a private builder or include private presence-service configuration.
 - Read `PUBLICATION-RECOVERY-INVENTORY.md` for exact included counts and remaining unavailable/restricted materials.

@@ -301,7 +301,7 @@ test('every partner, interview and Devin Dash interaction is in the cafeteria an
   }
 });
 
-test('public assets match the approved model and station-art inventory and checksums', () => {
+test('public assets match the approved model, doorway, and station-art inventory and checksums', () => {
   const assets = new URL('../public/assets/', import.meta.url);
   assert.deepEqual(readdirSync(new URL('fal/', assets)).sort(), ['street-rosette.glb']);
   assert.deepEqual(readdirSync(new URL('station/', assets)).sort(), ['tbpn-logo.svg']);
@@ -313,6 +313,7 @@ test('public assets match the approved model and station-art inventory and check
     'yc560-coffee-table-fitted-v01.glb',
     'yc560-lounge-sofa-fitted-v01.glb',
   ]);
+  assert.deepEqual(readdirSync(new URL('yc580/', assets)).sort(), ['white580-successor-doorway-open-v01.glb']);
   assert.equal(existsSync(new URL('yc560/asset-provenance.json', assets)), false);
   const retained = [
     ['fal/street-rosette.glb', 'd613c74aa404d2d3241d3fae6ba564c0e9600cdec2ddeff8e6cdbf1188180271'],
@@ -323,6 +324,7 @@ test('public assets match the approved model and station-art inventory and check
     ['yc560/yc-logo-official.png', '0d758a75fb08e21fbf29ef3acbd7c25d74d2670e9ea33eba7303f884bd3ea152'],
     ['yc560/yc560-coffee-table-fitted-v01.glb', 'afc3b78c61f44b17c2c0a61701a9c2368dcc1cfdf1fbf0ed0a2088eadfd41973'],
     ['yc560/yc560-lounge-sofa-fitted-v01.glb', 'b988c1c0bee30be0e2a15406d84548134ea7e3ed2f520c6338a842f0fa4f9ba2'],
+    ['yc580/white580-successor-doorway-open-v01.glb', '2272964bd314b5b91c4aabb99c1a80fad44b10810d3111d42beda59b93a60364'],
   ];
   for (const [path, sha256] of retained) {
     const bytes = readFileSync(new URL(path, assets));

@@ -3541,6 +3541,11 @@
       "path": "public/assets/yc560/yc560-lounge-sofa-fitted-v01.glb",
       "bytes": 718180,
       "sha256": "b988c1c0bee30be0e2a15406d84548134ea7e3ed2f520c6338a842f0fa4f9ba2"
+    },
+    {
+      "path": "public/assets/yc580/white580-successor-doorway-open-v01.glb",
+      "bytes": 16259908,
+      "sha256": "2272964bd314b5b91c4aabb99c1a80fad44b10810d3111d42beda59b93a60364"
     }
   ]
 }

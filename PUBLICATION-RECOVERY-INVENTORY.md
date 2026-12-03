@@ -10,14 +10,14 @@ This source snapshot starts at public follow-up commit `5a872b8b73156337c842cf3a
 - 458 local founder portrait assets with local asset references and official YC profile identity fields. No Bookface/avatar/source URLs are retained.
 - 236 referenced company banners, including the six corrected posters. Readability was not validated by the handoff; this is a presentation-status note, not a redistribution restriction.
 - Three company product images and three hardware-panel images extracted from the presence-enabled distribution by exact asset path only; its private hosting configuration was not copied.
-- Eight game media files from `public/assets/**` other than the specifically restricted YC580 asset; this total includes the generated rosette and coffee-table models documented in `ASSET-LICENSES.md`. Three product-image exports and three panel exports are included under `public/project-assets/`.
+- Nine game media files from `public/assets/**`, including the finished, owner-authorized YC580 doorway model; this total includes the generated rosette and coffee-table models documented in `ASSET-LICENSES.md`. The white-580 Street View input, rejected Rodin output, cleanup derivatives, and associated URLs remain excluded. Three product-image exports and three panel exports are included under `public/project-assets/`.
 - ODbL neighborhood data with attribution. `public/project-assets-manifest.json` records path, byte length, and SHA-256 for included media.
 - Presence source is included (`src/presence-client.ts`, `src/presence-contract.ts`, `src/remote-players.ts`, `scripts/presence-server.ts`). The offline HTML disables presence under `file:`; multiplayer is not available in the standalone file. A web-hosted build needs a running service and explicit `VITE_PRESENCE_ENDPOINT`. No private endpoint is included.
 
 ## Not included
 
 - Source ZIPs, private manifests, raw roster/portrait/banner/provenance databases, private page captures, account exports, credentials, authenticated URLs, private hosting configuration, and unrelated contact material.
-- The white-580 Street View input, rejected Rodin output, cleanup derivatives, associated URLs, and the YC580 doorway model.
+- The white-580 Street View input, rejected Rodin output, cleanup derivatives, and associated URLs.
 - Two replaced-company portrait rows and one other founder record with no packaged local image were excluded, leaving 458 local portraits.
 - The prior Risklytics record and its banner/portrait assets; the Nutation replacement uses only the supplied public record and approved game action pair.
 
