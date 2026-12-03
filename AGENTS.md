@@ -30,6 +30,6 @@ The public roster is intentionally empty, so no company route resolves in this s
 
 ## Known snapshot gaps
 
-This is the as-of-now V16 behavior, not the pending interaction correction. Broad founder proximity can still auto-open founder-first content, and direct founder clicks can also be founder-first; exact circle-only interaction is not met. The requested website-only destination change is not included. Do not silently fix either behavior as part of sanitization; a later, separately reviewed patch is required.
+The public follow-up gates 3D startup interactions on the orange booth circle and opens the company-first card; founder hits in the 3D world select that card. The accessible non-WebGL directory remains directly selectable without circle gating. The LemonSlice kiosk opens its website.
 
 The paired presence/scale protocol is not part of this build. It remains local-only.

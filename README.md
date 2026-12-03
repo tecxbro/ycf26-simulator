@@ -16,10 +16,10 @@ For local development, `npm run dev` binds to `127.0.0.1`. After a build, `npm r
 
 See [AGENTS.md](AGENTS.md) for deep-link behavior, data boundaries, and clean-checkout instructions.
 
-## Known V16 limitations
+## Current interaction behavior and known V16 limitations
 
-- The archived V16 interaction behavior does not meet the exact circle-only requirement: broad nearby-founder proximity can still open founder-first content, and direct founder clicks can still be founder-first. This snapshot documents the gap; it does not implement the pending fix.
-- A requested company website-only destination change is not included; the V16 unavailable-state copy remains.
+- 3D startup interactions are gated by the orange booth circle and open the company-first card. The accessible non-WebGL directory remains directly selectable without circle gating.
+- The LemonSlice kiosk opens its website.
 - The integration handoff verified startup through street arrival only; full gameplay was not verified here. A separate paired presence/scale protocol is outside this source snapshot.
 
 The public dataset has no company slugs, so company deep links are supported by code but do not resolve in this empty-data build.
