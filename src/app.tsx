@@ -90,10 +90,8 @@ export function App({makeWorld=createWorld,embedded=false}:{makeWorld?:typeof cr
   const directoryReturn=useRef<string|null>(null),host=useRef<HTMLDivElement>(null),api=useRef<WorldApi|null>(null),presence=useRef<ReturnType<typeof createPresenceClient>|null>(null);
   const audio=useRef<ReturnType<typeof createGameAudio>|null>(null);
   const [muted,setMuted]=useState(()=>{
-    try{
-      const saved=localStorage.getItem(soundPreferenceKey);
-      return saved===null?embedded:saved==='true';
-    }catch{return embedded;}
+    try{return localStorage.getItem(soundPreferenceKey)==='true';}
+    catch{return false;}
   });
   const [panel,setPanel]=useState<Panel>(null),[webgl,setWebgl]=useState(true),[query,setQuery]=useState(''),[facadeError,setFacadeError]=useState<string|null>(null);
   const [companyProfile,setCompanyProfile]=useState<NormalizedExhibitionRecord|null>(null),[venueAction,setVenueAction]=useState<VenueActionResult|null>(null);
@@ -120,11 +118,14 @@ export function App({makeWorld=createWorld,embedded=false}:{makeWorld?:typeof cr
   useEffect(()=>{
     const gameAudio=createGameAudio(muted);
     audio.current=gameAudio;
+    if(embedded)gameAudio.unlock();
     window.addEventListener('pointerdown',gameAudio.unlock,true);
+    window.addEventListener('pointerup',gameAudio.unlock,true);
     window.addEventListener('keydown',gameAudio.unlock,true);
     document.addEventListener('visibilitychange',gameAudio.visibilityChanged);
     return ()=>{
       window.removeEventListener('pointerdown',gameAudio.unlock,true);
+      window.removeEventListener('pointerup',gameAudio.unlock,true);
       window.removeEventListener('keydown',gameAudio.unlock,true);
       document.removeEventListener('visibilitychange',gameAudio.visibilityChanged);
       audio.current=null;
@@ -263,7 +264,6 @@ export function App({makeWorld=createWorld,embedded=false}:{makeWorld?:typeof cr
       {doorwayCue&&<button type="button" className="yc580-door-cue" onClick={()=>api.current?.interact()}>{doorwayCue}</button>}
       {!state.arriving&&<div className="touch-controls"><div className="joystick" role="group" aria-label="Touch movement joystick" onPointerDown={e=>{e.currentTarget.setPointerCapture(e.pointerId);const r=e.currentTarget.getBoundingClientRect();api.current?.input(Math.max(-1,Math.min(1,(e.clientX-r.left-r.width/2)/38)),Math.max(-1,Math.min(1,(e.clientY-r.top-r.height/2)/38)));}} onPointerMove={e=>{if(!e.currentTarget.hasPointerCapture(e.pointerId))return;const r=e.currentTarget.getBoundingClientRect();api.current?.input(Math.max(-1,Math.min(1,(e.clientX-r.left-r.width/2)/38)),Math.max(-1,Math.min(1,(e.clientY-r.top-r.height/2)/38)));}} onPointerUp={()=>api.current?.input(0,0)} onPointerCancel={()=>api.current?.input(0,0)} onLostPointerCapture={()=>api.current?.input(0,0)}><span>↑<br/>← <b>●</b> →<br/>↓</span></div>{!doorwayCue&&<button className="touch-action" onClick={()=>api.current?.interact()} aria-label={actionLabel}>↗</button>}</div>}
     </>}
-    {embedded&&<a className="open-full-game" href="/" target="_blank" rel="noopener noreferrer">Open full game</a>}
     {state.arriving&&webgl&&<div className="arrival-status" role="status" aria-live="polite">Arriving on Dogpatch street…</div>}
     </div>
 

@@ -75,46 +75,4 @@
 }
 
 .game-embed { min-height: 0; }
-.open-full-game {
-  position: absolute;
-  right: 12px;
-  bottom: 8px;
-  z-index: 12;
-  display: inline-flex;
-  min-height: 36px;
-  align-items: center;
-  padding: 0 0.65rem;
-  border: 1px solid #d7d9c7;
-  border-radius: 8px;
-  background: #fffbee;
-  color: #294337;
-  text-decoration: none;
-  font-size: 0.8rem;
-}
-@media (pointer: coarse) {
-  .open-full-game { min-height: 44px; }
-}
 .game-embed .scrim { padding: min(16px, 3vw); }
-
-.game-launch {
-  display: grid;
-  place-items: center;
-  padding: 10px 12px 52px;
-  background: #294337 url('/share/yc-f26-gameplay.jpg') center / cover;
-}
-.game-launch-panel {
-  width: min(100%, 21rem);
-  padding: clamp(0.75rem, 3vw, 1.4rem);
-  border: 1px solid #fffdf7;
-  border-radius: 12px;
-  background: #fffbeef7;
-  color: #294337;
-}
-.game-launch-panel h1 {
-  margin: 0 0 0.4rem;
-  font-family: Georgia, serif;
-  font-size: clamp(1.55rem, 5vw, 2.4rem);
-  font-weight: 400;
-}
-.game-launch-panel p { margin: 0 0 0.8rem; font-size: 0.875rem; line-height: 1.35; }
-.game-launch-panel button { min-height: 44px; padding-block: 0.55rem; }

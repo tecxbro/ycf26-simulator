@@ -426,8 +426,8 @@ test('company search replaces the booth Map control and moves to a matching boot
     await act(async()=>root.render(createElement(AppComponent!,{makeWorld,embedded:true})));
     await act(async()=>report({place:'street',x:0,z:0,nearby:null,fps:60,arriving:false}));
     assert.ok(document.querySelector('.game-embed .game-tools input[type="search"]'));
-    assert.equal(document.querySelector('.game-embed .sound-toggle')?.getAttribute('aria-pressed'),'false');
-    assert.equal(document.querySelector('.open-full-game')?.getAttribute('target'),'_blank');
+    assert.equal(document.querySelector('.game-embed .sound-toggle')?.getAttribute('aria-pressed'),'true');
+    assert.equal(document.querySelector('.open-full-game'),null);
     await act(async()=>select('company:rodeo-robotics'));
     const company=document.querySelector('[role="dialog"]')!;
     assert.equal(company.querySelector('.neighborhood-map-toggle'),null);

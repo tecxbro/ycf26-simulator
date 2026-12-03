@@ -18,7 +18,6 @@ export function createGameAudio(initiallyMuted: boolean) {
   let loop: number | undefined;
   let beat = 0;
   let nextBeat = 0;
-  let opening: Promise<void> | null = null;
   const lastEffect = new Map<GameSound, number>();
 
   function tone(bus: GainNode, note: number, time: number, duration: number, volume: number, type: OscillatorType, attack = .02) {
@@ -60,7 +59,7 @@ export function createGameAudio(initiallyMuted: boolean) {
   }
 
   function unlock() {
-    if (muted || document.hidden || typeof AudioContext === 'undefined') return;
+    if (muted || document.hidden || loop !== undefined || typeof AudioContext === 'undefined') return;
     try {
       if (!context) {
         context = new AudioContext();
@@ -77,14 +76,13 @@ export function createGameAudio(initiallyMuted: boolean) {
         }
       }
       const audio = context;
-      if (!opening && loop === undefined) {
-        opening = audio.resume().then(() => {
-          if (context !== audio || muted || document.hidden) return;
-          nextBeat = audio.currentTime + .06;
-          queueMusic();
-          loop = window.setInterval(queueMusic, 85);
-        }).catch(() => {}).finally(() => { opening = null; });
-      }
+      // An autoplay-blocked resume can stay pending until input unlocks audio.
+      void audio.resume().then(() => {
+        if (context !== audio || muted || document.hidden || loop !== undefined) return;
+        nextBeat = audio.currentTime + .06;
+        queueMusic();
+        loop = window.setInterval(queueMusic, 85);
+      }).catch(() => {});
     } catch {
       // Keep input available in browsers that disable audio.
     }
