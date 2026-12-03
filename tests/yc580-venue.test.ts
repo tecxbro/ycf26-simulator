@@ -301,20 +301,36 @@ test('every partner, interview and Devin Dash interaction is in the cafeteria an
   }
 });
 
-test('public assets contain only the two provenance-reviewed generated models', () => {
+test('public assets match the approved model and station-art inventory and checksums', () => {
   const assets = new URL('../public/assets/', import.meta.url);
-  assert.deepEqual(readdirSync(new URL('fal/', assets)), ['street-rosette.glb']);
-  assert.deepEqual(readdirSync(new URL('yc560/', assets)), ['yc560-coffee-table-fitted-v01.glb']);
+  assert.deepEqual(readdirSync(new URL('fal/', assets)).sort(), ['street-rosette.glb']);
+  assert.deepEqual(readdirSync(new URL('station/', assets)).sort(), ['tbpn-logo.svg']);
+  assert.deepEqual(readdirSync(new URL('yc560/', assets)).sort(), [
+    'cafe-coffee-machine-portable.glb',
+    'cafe-tray-return-portable.glb',
+    'yc-logo-official.ico',
+    'yc-logo-official.png',
+    'yc560-coffee-table-fitted-v01.glb',
+    'yc560-lounge-sofa-fitted-v01.glb',
+  ]);
   assert.equal(existsSync(new URL('yc560/asset-provenance.json', assets)), false);
   const retained = [
     ['fal/street-rosette.glb', 'd613c74aa404d2d3241d3fae6ba564c0e9600cdec2ddeff8e6cdbf1188180271'],
+    ['station/tbpn-logo.svg', '1d1fca5d9592ce41189ed6e83950a712da7519f56e0a9ae02416064161a9835a'],
+    ['yc560/cafe-coffee-machine-portable.glb', '0174fb2468a47da824a1b20fa57a34fbc7efcfb7e2a9f0852fb28460630d6280'],
+    ['yc560/cafe-tray-return-portable.glb', '3829a0c5ec0c6a250340ac8fc8868b897e170ff0bfac8dc5da88e4e96dcb2668'],
+    ['yc560/yc-logo-official.ico', '402519a37fed7880aea64ce37c210cd32c33be9b468fb2668ffcd6faec51260d'],
+    ['yc560/yc-logo-official.png', '0d758a75fb08e21fbf29ef3acbd7c25d74d2670e9ea33eba7303f884bd3ea152'],
     ['yc560/yc560-coffee-table-fitted-v01.glb', 'afc3b78c61f44b17c2c0a61701a9c2368dcc1cfdf1fbf0ed0a2088eadfd41973'],
+    ['yc560/yc560-lounge-sofa-fitted-v01.glb', 'b988c1c0bee30be0e2a15406d84548134ea7e3ed2f520c6338a842f0fa4f9ba2'],
   ];
   for (const [path, sha256] of retained) {
     const bytes = readFileSync(new URL(path, assets));
-    assert.equal(bytes.readUInt32LE(0), 0x46546c67);
-    assert.equal(bytes.readUInt32LE(4), 2);
-    assert.equal(bytes.readUInt32LE(8), bytes.length);
+    if (path.endsWith('.glb')) {
+      assert.equal(bytes.readUInt32LE(0), 0x46546c67);
+      assert.equal(bytes.readUInt32LE(4), 2);
+      assert.equal(bytes.readUInt32LE(8), bytes.length);
+    }
     assert.equal(createHash('sha256').update(bytes).digest('hex'), sha256);
   }
 });

@@ -1,26 +1,92 @@
-import test from 'node:test';
+import test,{after,before} from 'node:test';
 import assert from 'node:assert/strict';
 import {JSDOM} from 'jsdom';
 import {act} from 'react';
 import {createElement} from 'react';
-import {App} from '../src/app';
 import {STREET_ENTRANCES} from '../src/dogpatch-street';
 import {companies} from '../src/data';
 import {PHOTO_BOOTH_ENABLED} from '../src/featureFlags';
-import {companyBooths} from '../src/exhibition-data';
+import {companyBooths,exhibitionCompanies} from '../src/exhibition-data';
+import {buildCompanyBoothIndex,createExhibitionLayouts} from '../src/exhibition-module/layout';
 import {VENUE_LABELS} from '../src/venue-navigation';
 import type {WorldApi,WorldState} from '../src/world';
 import {ambientMotion} from '../src/motion';
 import {acceptsWorldKey,arrivalFrame,crossedVenueEntrance,doorStep,isOrbitDragStarted,orbitAngles,CAMERA_ELEVATION} from '../src/navigation';
 
-test('booth approach opens the company first while direct founder profiles retain isolated local actions',{skip:companyBooths.size===0?'optional private roster fixture absent from public snapshot':false},async()=>{
+const uiTestCompanyId='ui-test-company';
+const uiTestFounderOneId='ui-test-founder-one';
+const uiTestFounderTwoId='ui-test-founder-two';
+const uiTestDirectoryCompanyId='ui-test-directory-company';
+const uiTestDirectoryFounderId='ui-test-founder-directory';
+const uiTestInvestUrl='sms:+15555550100?body=Fixture%20investment';
+const uiTestJobUrl='sms:+15555550101?body=Fixture%20job';
+let AppComponent:typeof import('../src/app').App|null=null;
+let fixtureDom:JSDOM|null=null;
+const uiFixtureBooths=buildCompanyBoothIndex(createExhibitionLayouts([
+  {
+    id:uiTestCompanyId,
+    name:'Fixture Company',
+    summary:'Synthetic company for company-first UI coverage.',
+    founders:[
+      {id:uiTestFounderOneId,name:'Fixture Founder One',role:'Founder'},
+      {id:uiTestFounderTwoId,name:'Fixture Founder Two',role:'Founder'},
+    ],
+    websiteUrl:'https://fixture.example/company',
+    investUrl:uiTestInvestUrl,
+    jobsUrl:uiTestJobUrl,
+    venueId:'iron-works',
+  },
+  {
+    id:'ui-test-empty-company',
+    name:'Fixture Empty Company',
+    summary:'Synthetic company without founder records.',
+    founders:[],
+    websiteUrl:'https://empty.fixture.example/company',
+    investUrl:uiTestInvestUrl,
+    jobsUrl:uiTestJobUrl,
+    venueId:'iron-works',
+  },
+  {
+    id:uiTestDirectoryCompanyId,
+    name:'Preload Fixture Company',
+    summary:'Synthetic company for directory search coverage.',
+    founders:[{id:uiTestDirectoryFounderId,name:'Fixture Founder 1080',role:'Founder'}],
+    websiteUrl:'https://directory.fixture.example/company',
+    investUrl:uiTestInvestUrl,
+    jobsUrl:uiTestJobUrl,
+    venueId:'iron-works',
+  },
+]));
+
+before(async()=>{
+  for(const [companyId,booth] of uiFixtureBooths){
+    assert.equal(companyBooths.has(companyId),false);
+    companyBooths.set(companyId,booth);
+    exhibitionCompanies.push(booth.record);
+  }
+  fixtureDom=new JSDOM('<!doctype html><div id="test-root"></div>',{url:'http://localhost'});
+  Object.assign(globalThis,{window:fixtureDom.window,document:fixtureDom.window.document,HTMLElement:fixtureDom.window.HTMLElement,IS_REACT_ACT_ENVIRONMENT:true});
+  Object.assign(globalThis,{ResizeObserver:class {observe(){}disconnect(){}}});
+  AppComponent=(await import('../src/app')).App;
+});
+
+after(()=>{
+  fixtureDom?.window.close();
+  for(const [companyId,booth] of uiFixtureBooths){
+    companyBooths.delete(companyId);
+    const index=exhibitionCompanies.indexOf(booth.record);
+    if(index>=0)exhibitionCompanies.splice(index,1);
+  }
+});
+
+test('published booth approaches and directory founder links keep company-first SMS actions',async()=>{
   const dom=new JSDOM('<!doctype html><div id="test-root"></div>',{url:'http://localhost'});
   const popupCalls:Array<[string,string,string]>=[];
   dom.window.open=((url?:string|URL,target?:string,features?:string)=>{popupCalls.push([String(url??''),target??'',features??'']);return null;}) as typeof dom.window.open;
   Object.assign(globalThis,{window:dom.window,document:dom.window.document,HTMLElement:dom.window.HTMLElement,IS_REACT_ACT_ENVIRONMENT:true});
   Object.assign(globalThis,{ResizeObserver:class {observe(){}disconnect(){}}});
   const {createRoot}=await import('react-dom/client');
-  const samBooth=[...companyBooths.values()].find(booth=>booth.record.founders.some(founder=>founder.id==='Fixture Founder 620'))!;
+  const samBooth=companyBooths.get(uiTestCompanyId)!;
   const samWebsite=samBooth.record.websiteUrl;
   const expectedSamFounderNames=samBooth.record.founders.flatMap(founder=>typeof founder.name==='string'?[founder.name]:[]);
   const companyFounderNames=(element:ParentNode)=>Array.from(element.querySelectorAll<HTMLElement>('.company-founder-tile')).map(tile=>tile.querySelector('button,.company-founder-name')?.textContent?.replace(/\s*↗$/,'').trim());
@@ -37,50 +103,28 @@ test('booth approach opens the company first while direct founder profiles retai
   let root=createRoot(document.getElementById('test-root')!);
   const button=(text:string)=>Array.from(document.querySelectorAll('button')).find(b=>b.textContent?.includes(text))!;
   const click=async(element:HTMLElement)=>{assert.ok(element);await act(async()=>{element.focus();element.click();});};
-  await act(async()=>{root.render(createElement(App,{makeWorld}));});
+  await act(async()=>{root.render(createElement(AppComponent!,{makeWorld}));});
   assert.equal(document.querySelector('[role="dialog"]'),null,'no role or menu barrier');
   assert.equal(document.activeElement?.tagName,'CANVAS');
-  await act(async()=>selectFromWorld('Fixture Founder 620'));
-  assert.deepEqual(popupCalls,[],'founder avatar selection does not open a company website');
+  await act(async()=>selectFromWorld(uiTestFounderOneId));
+  assert.deepEqual(popupCalls,[],'founder selection does not open an external destination');
   const samCard=document.querySelector('[role="dialog"]')!;
-  assert.equal(samCard.getAttribute('aria-label'),'Fixture Founder 1000');
-  assert.equal(samCard.querySelector('.modal-head .eyebrow')?.textContent,'Fixture Founder 1000');
-  assert.deepEqual(Array.from(samCard.querySelectorAll<HTMLElement>('[data-founder-action]')).map(button=>button.textContent?.trim()),['Invest in this','Get a job','Website']);
-  const samInvest=samCard.querySelector('[data-founder-action="invest"]') as HTMLButtonElement;
-  const samJob=samCard.querySelector('[data-founder-action="job"]') as HTMLButtonElement;
-  assert.equal(samInvest.getAttribute('aria-pressed'),'false');assert.equal(samInvest.disabled,false);assert.equal(samInvest.type,'button');assert.equal(samInvest.hasAttribute('href'),false);
-  assert.equal(samJob.getAttribute('aria-pressed'),'false');assert.equal(samJob.disabled,false);assert.equal(samJob.type,'button');assert.equal(samJob.hasAttribute('href'),false);
-  assert.equal(samCard.querySelector('[data-founder-action="website"]')?.getAttribute('href'),samWebsite);
-  assert.equal(samCard.querySelector('.founder-portrait__placeholder'),null);
-  assert.ok(samCard.querySelector('.founder-portrait__image'));
+  assert.equal(samCard.getAttribute('aria-label'),'COMPANY BOOTH');
+  assert.equal(samCard.querySelector('h2')?.textContent,samBooth.record.name);
+  assert.deepEqual(companyFounderNames(samCard),expectedSamFounderNames);
+  assert.equal(samCard.querySelectorAll('.company-founder-tile').length,2);
+  assert.ok(samCard.querySelectorAll('.founder-portrait__placeholder').length>0,'synthetic founders retain the neutral portrait fallback');
   assert.equal(samCard.querySelector('.person-role,.person-summary,.notice,details'),null);
-  assert.equal(samCard.textContent?.replace(/\s/g,''),"FixtureFounderOne×Hi,I'mFixtureFounderOne.InvestinthisGetajobWebsite");
-  await click(samInvest);assert.equal(samInvest.getAttribute('aria-pressed'),'true');
-  await click(samInvest);assert.equal(samInvest.getAttribute('aria-pressed'),'false');
-  await click(samInvest);assert.equal(samInvest.getAttribute('aria-pressed'),'true');
-  await click(samJob);assert.equal(samJob.getAttribute('aria-pressed'),'true');
-  await click(samJob);assert.equal(samJob.getAttribute('aria-pressed'),'false');
-  await act(async()=>selectFromWorld('Fixture Founder 257'));
-  const jamesCard=document.querySelector('[role="dialog"]')!;
-  assert.equal(jamesCard.getAttribute('aria-label'),'Fixture Founder 875');
-  assert.equal(jamesCard.querySelector('[data-founder-action="invest"]')?.getAttribute('aria-pressed'),'false');
-  assert.equal(jamesCard.querySelector('[data-founder-action="job"]')?.getAttribute('aria-pressed'),'false');
-  await click(jamesCard.querySelector('[data-founder-action="job"]') as HTMLElement);
-  assert.equal(jamesCard.querySelector('[data-founder-action="job"]')?.getAttribute('aria-pressed'),'true');
-  await act(async()=>selectFromWorld('Fixture Founder 620'));
-  const returnedSamCard=document.querySelector('[role="dialog"]')!;
-  assert.equal(returnedSamCard.querySelector('[data-founder-action="invest"]')?.getAttribute('aria-pressed'),'true');
-  assert.equal(returnedSamCard.querySelector('[data-founder-action="job"]')?.getAttribute('aria-pressed'),'false');
-  await act(async()=>selectFromWorld('Fixture Founder 257'));
-  const returnedJamesCard=document.querySelector('[role="dialog"]')!;
-  assert.equal(returnedJamesCard.querySelector('[data-founder-action="invest"]')?.getAttribute('aria-pressed'),'false');
-  assert.equal(returnedJamesCard.querySelector('[data-founder-action="job"]')?.getAttribute('aria-pressed'),'true');
-  assert.equal(returnedJamesCard.textContent?.replace(/\s/g,''),"FixtureFounderTwo×Hi,I'mFixtureFounderTwo.InvestinthisGetajobWebsite");
-  await act(async()=>{selectFromWorld(`company-cover:${samBooth.companyId}`);assert.equal(popupCalls.length,1,'website opens synchronously in the selection callback');});
-  assert.deepEqual(popupCalls,[[samWebsite,'_blank','noopener,noreferrer']]);
-  assert.equal(document.querySelector('[role="dialog"]'),null,'cover route navigates without opening a profile modal');
+  await act(async()=>selectFromWorld(uiTestFounderTwoId));
+  assert.equal(document.querySelector('[role="dialog"]')?.getAttribute('aria-label'),'COMPANY BOOTH');
+  await click(document.querySelector('[aria-label="Close dialog"]') as HTMLElement);
+  await act(async()=>{selectFromWorld(`company-cover:${samBooth.companyId}`);assert.equal(popupCalls.length,0,'company cover selection does not open an external destination');});
+  assert.deepEqual(popupCalls,[],'company cover opens the company-first card without navigating');
+  assert.equal(document.querySelector('[role="dialog"]')?.getAttribute('aria-label'),'COMPANY BOOTH');
+  assert.equal(document.querySelector('[role="dialog"] h2')?.textContent,samBooth.record.name);
+  await click(document.querySelector('[aria-label="Close dialog"]') as HTMLElement);
   await act(async()=>selectFromWorld(`company:${samBooth.companyId}`));
-  assert.equal(popupCalls.length,1,'table/company route does not open the website');
+  assert.equal(popupCalls.length,0,'table/company route does not open an external destination');
   const samCompanyCard=document.querySelector('[role="dialog"]')!;
   assert.equal(samCompanyCard.getAttribute('aria-label'),'COMPANY BOOTH');
   assert.equal(samCompanyCard.querySelector('h2')?.textContent,samBooth.record.name);
@@ -91,38 +135,30 @@ test('booth approach opens the company first while direct founder profiles retai
   const founderTiles=Array.from(samCompanyCard.querySelectorAll<HTMLElement>('.company-founder-tile'));
   assert.equal(founderTiles.length,expectedSamFounderNames.length);
   assert.ok(founderTiles.every(tile=>tile.querySelector('.founder-portrait__image,.founder-portrait__placeholder')),'each source founder has a verified portrait or neutral placeholder');
-  assert.ok(founderTiles[0]?.querySelector('.founder-portrait__image'),'the known Sam portrait uses the existing verified renderer');
-  assert.deepEqual(Array.from(samCompanyCard.querySelectorAll<HTMLElement>('[data-company-action]')).map(item=>item.textContent?.replace(/\s*↗$/,'').trim()),['Invest in this','Get a job','Website']);
-  const companyInvest=samCompanyCard.querySelector('[data-company-action="invest"]') as HTMLButtonElement;
-  const companyJob=samCompanyCard.querySelector('[data-company-action="job"]') as HTMLButtonElement;
+  assert.ok(founderTiles.every(tile=>!tile.querySelector('button,a')),'company-card founder tiles stay informational');
+  assert.deepEqual(Array.from(samCompanyCard.querySelectorAll<HTMLElement>('[data-company-action]')).map(item=>item.textContent?.replace(/\s*↗$/,'').trim()),['I want to invest','I want a job','Website']);
+  const companyInvest=samCompanyCard.querySelector('[data-company-action="invest"]') as HTMLAnchorElement;
+  const companyJob=samCompanyCard.querySelector('[data-company-action="job"]') as HTMLAnchorElement;
   const companyWebsite=samCompanyCard.querySelector('[data-company-action="website"]') as HTMLAnchorElement;
-  assert.equal(companyInvest.disabled,false);assert.equal(companyInvest.getAttribute('aria-pressed'),'false');
-  assert.equal(companyJob.disabled,false);assert.equal(companyJob.getAttribute('aria-pressed'),'false');
+  assert.equal(companyInvest.getAttribute('href'),uiTestInvestUrl);assert.equal(companyInvest.getAttribute('target'),null);assert.equal(companyInvest.rel,'noopener noreferrer');
+  assert.equal(companyJob.getAttribute('href'),uiTestJobUrl);assert.equal(companyJob.getAttribute('target'),null);assert.equal(companyJob.rel,'noopener noreferrer');
   assert.equal(companyWebsite.href,new URL(samWebsite).href);assert.equal(companyWebsite.target,'_blank');assert.equal(companyWebsite.rel,'noopener noreferrer');
-  assert.match(samCompanyCard.querySelector('[role="status"]')?.textContent??'',/reversible, session-only interest toggles; no investment or application is submitted/i);
-  await click(companyInvest);assert.equal(companyInvest.getAttribute('aria-pressed'),'true');
-  await click(companyJob);assert.equal(companyJob.getAttribute('aria-pressed'),'true');
-  assert.match(samCompanyCard.querySelector('[role="status"]')?.textContent??'',/Investment interest noted.*Job interest noted.*no investment or application is submitted/i);
-  assert.match(samCompanyCard.querySelector('[role="status"]')?.textContent??'',/Click Invest in this again to undo/);
-  await click(companyInvest);await click(companyJob);
-  assert.equal(companyInvest.getAttribute('aria-pressed'),'false');assert.equal(companyJob.getAttribute('aria-pressed'),'false');
-  const samFounderProfileLink=samCompanyCard.querySelector('[data-founder-id="Fixture Founder 620"]') as HTMLElement;
-  await click(samFounderProfileLink);
-  assert.equal(document.querySelector('[role="dialog"]')?.getAttribute('aria-label'),'Fixture Founder 1000','company founder tiles preserve individual profile navigation');
-  assert.ok(document.querySelector('[role="dialog"] .founder-portrait__image'));
   await click(document.querySelector('[aria-label="Close dialog"]') as HTMLElement);
-  assert.equal(document.querySelector('[role="dialog"]')?.getAttribute('aria-label'),'THE EXHIBITION / COMPANY DIRECTORY','closing a founder profile still returns to the directory');
-  await click(document.querySelector('[aria-label="Close dialog"]') as HTMLElement);
-  await act(async()=>selectFromWorld(`company:${samBooth.companyId}`));
-  await click(document.querySelector('[aria-label="Close dialog"]') as HTMLElement);
+  assert.equal(document.querySelector('[role="dialog"]'),null);
   await act(async()=>selectFromWorld('company-cover:missing-company'));
-  assert.equal(popupCalls.length,1,'unknown company IDs do not guess a destination');
+  assert.equal(popupCalls.length,0,'unknown company IDs do not guess a destination');
+  assert.equal(document.querySelector('[role="dialog"]'),null);
   const unsafeCompanyId='unsafe-cover-fixture';
   companyBooths.set(unsafeCompanyId,{...samBooth,companyId:unsafeCompanyId,record:{...samBooth.record,id:unsafeCompanyId,websiteUrl:'javascript:alert(1)'}});
   try{
     await act(async()=>selectFromWorld(`company-cover:${unsafeCompanyId}`));
-    assert.equal(popupCalls.length,1,'unsafe company URLs do not navigate');
+    const unsafeWebsite=document.querySelector('[role="dialog"] [data-company-action="website"]') as HTMLButtonElement;
+    assert.equal(unsafeWebsite.tagName,'BUTTON');
+    assert.equal(unsafeWebsite.disabled,true);
+    assert.equal(unsafeWebsite.hasAttribute('href'),false);
+    assert.equal(popupCalls.length,0,'unsafe company URLs do not navigate');
   }finally{companyBooths.delete(unsafeCompanyId);}
+  await click(document.querySelector('[aria-label="Close dialog"]') as HTMLElement);
   assert.equal(Array.from(document.querySelectorAll('button')).some(item=>item.textContent?.includes('Directory')),false,'normal walking HUD has no player-facing directory action');
   await act(async()=>emitState({place:'iron-works',x:6,z:0,nearby:null,fps:60,arriving:false}));
   const touchAction=document.querySelector('.touch-action') as HTMLElement;
@@ -135,9 +171,7 @@ test('booth approach opens the company first while direct founder profiles retai
   assert.equal(paused,true);
   await act(async()=>{document.dispatchEvent(new dom.window.KeyboardEvent('keydown',{key:'Escape',bubbles:true,cancelable:true}));});
   assert.equal(paused,false);assert.equal(document.activeElement?.tagName,'CANVAS','Escape from expanded map restores keyboard-enabled world');
-  const unresolvedBooths=[...companyBooths.values()].filter(b=>b.record.founders.length===0);
-  assert.ok(unresolvedBooths.length>0,'at least one company booth has no founder records');
-  const firstNoFounder=unresolvedBooths[0]!;
+  const firstNoFounder=uiFixtureBooths.get('ui-test-empty-company')!;
   await act(async()=>selectFromWorld(`company:${firstNoFounder.companyId}`));
   assert.equal(document.querySelector('[role="dialog"]')?.getAttribute('aria-label'),'COMPANY BOOTH');
   assert.equal(document.querySelector('[role="dialog"] h2')?.textContent,firstNoFounder.record.name);
@@ -146,7 +180,7 @@ test('booth approach opens the company first while direct founder profiles retai
   assert.equal(document.querySelectorAll('[data-company-action]').length,3);
   await click(document.querySelector('[aria-label="Close dialog"]') as HTMLElement);
   assert.equal(paused,false);assert.equal(document.activeElement?.tagName,'CANVAS');
-  const firstApproachedFounderId='Fixture Founder 620',secondApproachedFounderId='Fixture Founder 257';
+  const firstApproachedFounderId=uiTestFounderOneId,secondApproachedFounderId=uiTestFounderTwoId;
   const boothFounderIds=samBooth.record.founders.flatMap(item=>typeof item==='object'&&item!==null&&'id' in item&&typeof item.id==='string'?[item.id]:[]);
   assert.ok(boothFounderIds.includes(firstApproachedFounderId)&&boothFounderIds.includes(secondApproachedFounderId),'the booth contains both tested founders');
   await act(async()=>emitState({place:'iron-works',x:6,z:0,nearby:firstApproachedFounderId,fps:60,arriving:false}));
@@ -155,7 +189,7 @@ test('booth approach opens the company first while direct founder profiles retai
   assert.equal(document.querySelector('[role="dialog"] h2')?.textContent,samBooth.record.name);
   assert.deepEqual(companyFounderNames(document.querySelector('[role="dialog"]')!),expectedSamFounderNames);
   assert.equal(document.querySelector('[role="dialog"] .founder-greeting'),null,'approach does not replace the company with a founder-only card');
-  assert.deepEqual(Array.from(document.querySelectorAll('[role="dialog"] [data-company-action]')).map(item=>item.textContent?.replace(/\s*↗$/,'').trim()),['Invest in this','Get a job','Website']);
+  assert.deepEqual(Array.from(document.querySelectorAll('[role="dialog"] [data-company-action]')).map(item=>item.textContent?.replace(/\s*↗$/,'').trim()),['I want to invest','I want a job','Website']);
   await click(document.querySelector('[aria-label="Close dialog"]') as HTMLElement);
   assert.equal(paused,false);assert.equal(document.activeElement?.tagName,'CANVAS');
   await act(async()=>emitState({place:'iron-works',x:6.1,z:0,nearby:firstApproachedFounderId,fps:60,arriving:false}));
@@ -209,22 +243,23 @@ test('booth approach opens the company first while direct founder profiles retai
   assert.equal(paused,false);assert.equal(document.activeElement?.tagName,'CANVAS');
   await act(async()=>root.unmount());
 
-  // A browser without WebGL retains directory context and the exact founder trigger.
+  // A browser without WebGL restores directory context to the linked company action.
   root=createRoot(document.getElementById('test-root')!);
   const warn=console.warn;console.warn=()=>{};
-  try{await act(async()=>{root.render(createElement(App,{makeWorld:()=>{throw Error('WebGL unavailable');}}));});}finally{console.warn=warn;}
+  try{await act(async()=>{root.render(createElement(AppComponent!,{makeWorld:()=>{throw Error('WebGL unavailable');}}));});}finally{console.warn=warn;}
   await click(button('Explore the directory'));
   const input=document.querySelector('input')!;
   assert.equal(acceptsWorldKey(input,'w',false),false,'typing in search never moves the avatar');
   assert.equal(acceptsWorldKey(input,'w',true),false,'dialogs pause movement');
   await act(async()=>{Object.getOwnPropertyDescriptor(dom.window.HTMLInputElement.prototype,'value')!.set!.call(input,'Preload');input.dispatchEvent(new dom.window.Event('input',{bubbles:true}));});
   const leo=Array.from(document.querySelectorAll<HTMLElement>('[data-founder-id]')).find(b=>b.textContent?.includes('Fixture Founder 1080'))!;
-  const id=leo.dataset.founderId;
+  assert.equal(leo.dataset.founderId,uiTestDirectoryFounderId);
   await click(leo);
-  assert.equal(document.querySelector('.modal-head .eyebrow')?.textContent,'Fixture Founder 1080');
+  assert.equal(document.querySelector('.modal-head .eyebrow')?.textContent,'COMPANY BOOTH');
+  assert.equal(document.querySelector('[role="dialog"] h2')?.textContent,'Preload Fixture Company');
   await click(document.querySelector('[aria-label="Close dialog"]') as HTMLElement);
   assert.ok(document.querySelector('[aria-label="THE EXHIBITION / COMPANY DIRECTORY"]'));
-  assert.equal((document.activeElement as HTMLElement).dataset.founderId,id,'close returns to the triggering founder result');
+  assert.equal((document.activeElement as HTMLElement).dataset.companyId,uiTestDirectoryCompanyId,'close returns focus to the linked company action');
   assert.equal((document.querySelector('input') as HTMLInputElement).value,'Preload');
   await act(async()=>root.unmount());dom.window.close();
 });
@@ -291,7 +326,7 @@ test('street photo booth opens from its prompt or E',{skip:!PHOTO_BOOTH_ENABLED}
   const root=createRoot(document.getElementById('test-root')!);
   const button=(label:string)=>Array.from(document.querySelectorAll('button')).find(item=>item.textContent?.includes(label))!;
   const click=async(element:HTMLElement)=>{assert.ok(element);await act(async()=>{element.focus();element.click();});};
-  await act(async()=>root.render(createElement(App,{makeWorld})));
+  await act(async()=>root.render(createElement(AppComponent!,{makeWorld})));
   await act(async()=>stateUpdate({place:'street',x:8,z:6.5,nearby:'photo-booth',fps:60,arriving:false}));
   assert.ok(document.querySelector('.photo-booth-nearby')?.textContent?.includes('YC Demo Day'));
   const compactEntry=document.querySelector<HTMLButtonElement>('.photo-booth-nearby .nearby-compact');
@@ -327,7 +362,7 @@ test('expanded area map opens a local guide with typed, venue-aware directions',
   const root=createRoot(document.getElementById('test-root')!);
   const click=async(element:HTMLElement)=>{assert.ok(element);await act(async()=>{element.focus();element.click();});};
   try{
-    await act(async()=>root.render(createElement(App,{makeWorld})));
+    await act(async()=>root.render(createElement(AppComponent!,{makeWorld})));
     assert.equal(Array.from(document.querySelectorAll('button')).some(button=>button.textContent?.includes('Ask the guide')),false,'guide entry does not add another persistent HUD control');
     await click(document.querySelector('[aria-label="Expand neighborhood map"]') as HTMLElement);
     assert.equal(paused,true);
