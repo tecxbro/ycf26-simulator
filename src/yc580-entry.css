@@ -1,0 +1,2 @@
+.yc580-door-cue{position:absolute;left:50%;bottom:127px;transform:translateX(-50%);z-index:11;max-width:min(90%,34rem);padding:13px 18px;border:1px solid #f9fff0;border-radius:12px;background:#294337ee;color:#fffbee;font-size:12px;font-weight:650;line-height:1.5;text-align:center;box-shadow:0 10px 40px #29433722;pointer-events:none}
+@media(max-width:700px){.yc580-door-cue{bottom:calc(112px + env(safe-area-inset-bottom));max-width:calc(100% - 32px)}}

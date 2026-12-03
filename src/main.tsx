@@ -1,0 +1,11 @@
+import {createRoot} from 'react-dom/client';
+import {App} from './app';
+import './style.css';
+import './arrival.css';
+import './yc580-entry.css';
+import './founder-portrait.css';
+import './neighborhood/map.css';
+import './photo-booth.css';
+import './streetLife.css';
+import './wayfinding.css';
+createRoot(document.getElementById('root')!).render(<App/>);

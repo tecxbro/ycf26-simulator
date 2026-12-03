@@ -1,0 +1,13 @@
+node_modules
+dist/
+releases/
+*.log
+artifacts/
+.env*
+!.env.example
+private/
+inputs/
+*.local
+osm-reference.osm
+sources/ironWorksCafe-layout.json
+sources/street-geography.json

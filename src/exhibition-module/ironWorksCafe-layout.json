@@ -1,0 +1,66 @@
+{
+  "module": "src/ironWorksCafe.ts",
+  "coordinateSpace": "final hall world coordinates",
+  "designStatus": "provisional original gameplay design; not a photo-faithful reconstruction",
+  "referenceContext": [
+    "The public Maps listing capture verifies the Little Sweet business/address at 555 20th St Unit 1, but does not verify its interior or hall access.",
+    "The supplied Mission Bay-labeled café image does not establish the Dogpatch Unit 1 interior; plaster, wood, jars, and tablet are original interpretive design cues."
+  ],
+  "collisionRadius": 0.38,
+  "placementOnlyExclusions": [
+    {
+      "minX": 11.3,
+      "maxX": 23,
+      "minZ": 0.1,
+      "maxZ": 11.9,
+      "reason": "cafe room footprint; placement exclusion only, not a movement blocker"
+    },
+    {
+      "minX": 9.3,
+      "maxX": 11.3,
+      "minZ": 4,
+      "maxZ": 8,
+      "reason": "west doorway approach corridor; placement exclusion only, not a movement blocker"
+    }
+  ],
+  "physicalBlockers": [
+    { "x": 17.5, "z": 0.34, "w": 10.2, "d": 0.32, "name": "north-plaster-wall" },
+    { "x": 17.5, "z": 11.66, "w": 10.2, "d": 0.32, "name": "south-plaster-wall" },
+    { "x": 22.72, "z": 1.78, "w": 0.34, "d": 3.05, "name": "east-wall-north-return" },
+    { "x": 22.72, "z": 8.55, "w": 0.34, "d": 6.35, "name": "east-wall-south-return" },
+    { "x": 11.55, "z": 3.35, "w": 0.3, "d": 0.26, "name": "west-entry-north-pier" },
+    { "x": 11.55, "z": 8.65, "w": 0.3, "d": 0.26, "name": "west-entry-south-pier" },
+    { "x": 13.08, "z": 2.7, "w": 1.42, "d": 1.18, "name": "north-table" },
+    { "x": 14.8, "z": 2.7, "w": 0.58, "d": 0.68, "name": "north-seat" },
+    { "x": 13.08, "z": 9.3, "w": 1.42, "d": 1.18, "name": "south-table" },
+    { "x": 14.8, "z": 9.3, "w": 0.58, "d": 0.68, "name": "south-seat" },
+    { "x": 18.48, "z": 6, "w": 1.46, "d": 5.42, "name": "service-counter-base" },
+    { "x": 22.52, "z": 6.55, "w": 0.28, "d": 4.62, "name": "backbar-display-wall" }
+  ],
+  "targets": {
+    "hallSpawn": { "x": 0, "z": 11 },
+    "cafeDoorway": { "x": 11.3, "z": 6 },
+    "cafeApproach": { "x": 16, "z": 6 },
+    "orderTablet": {
+      "object": { "x": 17.59, "z": 6 },
+      "playerApproach": { "x": 17.02, "z": 6 }
+    },
+    "counter": { "center": { "x": 18.48, "z": 6 }, "playerApproach": { "x": 17.02, "z": 6 } },
+    "northSeat": {
+      "object": { "x": 14.8, "z": 2.7 },
+      "playerApproach": { "x": 15.58, "z": 2.7 }
+    },
+    "southSeat": {
+      "object": { "x": 14.8, "z": 9.3 },
+      "playerApproach": { "x": 15.58, "z": 9.3 }
+    },
+    "mnemonicBooth": { "x": 6, "z": 0 },
+    "mnemonicApproach": { "x": 6, "z": 3.5 },
+    "hallExitApproach": { "x": 0, "z": 13 }
+  },
+  "notes": [
+    "Placement-only exclusions are not returned as movement blockers; only physicalBlockers are café-owned collision AABBs.",
+    "Decorative headers, rugs, counter surface, tablet, jar shelf, and column collar have no movement blockers.",
+    "Route tests cover the module against retained base booth/planter proxies and the specified column; the actual 119-booth placement pass is still external."
+  ]
+}
