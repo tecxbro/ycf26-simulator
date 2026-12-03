@@ -1,26 +1,28 @@
 import {readFileSync} from 'node:fs';
 
-const routeManifest = JSON.parse(readFileSync(new URL('./company-routes.json', import.meta.url), 'utf8'));
-if (routeManifest.schemaVersion !== 1 || !Array.isArray(routeManifest.routes) || routeManifest.routes.length !== 238) {
-  throw new Error('Private company route allowlist must contain exactly 238 routes.');
+const publicRoster = JSON.parse(readFileSync(new URL('../src/public-data/exhibition-roster.json', import.meta.url), 'utf8'));
+if (publicRoster.schemaVersion !== 1 || !Array.isArray(publicRoster.records)) {
+  throw new Error('Public exhibition roster must use schema version 1 and contain a records array.');
 }
 
 const companyPaths = new Set();
-for (const route of routeManifest.routes) {
+for (const record of publicRoster.records) {
   if (
-    typeof route.companyId !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(route.companyId) ||
-    route.path !== `/${route.companyId}` || typeof route.companyName !== 'string' || !route.companyName.trim() ||
-    companyPaths.has(route.path)
+    typeof record?.id !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(record.id)
   ) {
-    throw new Error('Private company route allowlist contains an invalid or duplicate route.');
+    throw new Error('Public exhibition roster contains an invalid company route.');
   }
-  companyPaths.add(route.path);
+  const companyPath = `/${record.id}`;
+  if (companyPaths.has(companyPath)) {
+    throw new Error('Public exhibition roster contains a duplicate company route.');
+  }
+  companyPaths.add(companyPath);
 }
 
 export default {
   appType: 'mpa',
   plugins: [{
-    name: 'private-known-company-route-fallback',
+    name: 'known-company-route-fallback',
     configurePreviewServer(server) {
       server.middlewares.use((request, _response, next) => {
         if (request.method !== 'GET' && request.method !== 'HEAD') return next();
